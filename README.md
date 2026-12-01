@@ -1,101 +1,139 @@
-# Prog & Jazz Discovery — Weekly Playlist Skill
+# Prog & Jazz Discovery
 
-A [Hermes Agent](https://hermes-agent.nousresearch.com) skill (works with any tool-calling AI agent) that builds a **weekly Spotify playlist of ~38 tracks from newer and lesser-known progressive rock, jazz-fusion, and fringe artists** — a self-running, editorially-driven replacement for a lapsed music-magazine subscription.
+A weekly music-discovery pipeline that publishes a **Spotify playlist of ~38 tracks
+from newer and lesser-known progressive rock, jazz-fusion, and fringe artists**,
+plus a long-form written edition — the *Now Spinning* site at
+**[music.hively.dev](https://music.hively.dev)**.
 
-Every Monday it harvests new-release candidates from curated genre sources, distributes them across six lanes with enforced diversity quotas, applies an obscurity gate, verifies every track against the Spotify catalog, builds and sequences the playlist, records per-track attribution for auditing, and delivers the link with highlight blurbs.
+It is a self-running, editorially driven replacement for a lapsed music-magazine
+subscription: the public web already publishes everything the magazine curated
+(weekly track columns, release roundups, best-of lists); this pipeline wires those
+sources into a repeatable system with memory, enforced diversity, and a written
+record of *why* every track was picked.
 
-**Deliberately not personalized.** No listening history, no engagement signals, no related-artists-as-preference — the system exists to _subvert_ algorithmic lock-in, not recreate it. Selection is 100% editorial. (See DESIGN.md for the full rationale.)
+**Deliberately not personalized.** No listening history, no engagement signals,
+no related-artists-as-preference. The system exists to subvert algorithmic
+lock-in, not recreate it. Selection is editorial, governed by an explicit rubric
+([`docs/quality/RUBRIC.md`](docs/quality/RUBRIC.md)) and the owner's stated
+preferences — never inferred ones.
 
-## Why this exists
+## Status
 
-Genre magazines (Prog, in this case) are the traditional discovery engine for new bands — but subscriptions lapse. The public web already publishes everything the magazine curates (weekly track columns, release roundups, best-of lists); this skill wires those feeds into a repeatable pipeline with memory and enforced diversity, so discovery keeps happening without anyone paying for it or remembering to do it.
+**Rebuilding (December 2026).** Thirteen editions were published August–October
+2026 (386 tracks, 58 artists); they remain live as the archive at
+[music.hively.dev](https://music.hively.dev). The pipeline then went through two
+runtime eras that failed in instructive ways (below), was cancelled, and is now
+being rebuilt in this repository. A trial edition of the rebuild comes first;
+**no weekly schedule is armed** until the trial runs clean and the owner says go.
 
-## What's in the box
+## The pipeline — stages 0–8
 
-| File                   | Purpose                                                                                                                                                                                  |
-| ---------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `SKILL.md`             | The skill itself — drop into `~/.hermes/skills/media/` (or your agent's skill dir)                                                                                                       |
-| `scripts/pipeline.py`  | Does ALL Spotify mechanics: scene rotation (with modes), batched track verification, rule enforcement, atomic playlist publish, self-test. The agent never loops Spotify searches itself |
-| `site/build_site.py`   | The "Now Spinning" static-site generator — one vinyl-aesthetic page per edition, a front page, and an Explore index. Deployed at music.hively.dev                                        |
-| `site/qa.py`           | QA gate for the build — exit 0 = safe to deploy. Accepts `--data`/`--out` overrides for testing against `site/examples/`                                                                 |
-| `site/examples/`       | Real edition data (`edition.json` + `tracks.json` per date) so the generator can be exercised without the live workspace                                                                 |
-| `templates/state.json` | Clean v3 starting state (scene wheel with modes + angles, exclusion list) — copy to `~/.hermes/prog-discovery/state.json`                                                                |
-| `DESIGN.md`            | The why: Week-1 postmortem, lane rationale, decisions and their reasons                                                                                                                  |
-| `README.md`            | This file                                                                                                                                                                                |
+Each stage reads a file, writes a file, and can be re-run alone. No stage lives
+inside another stage's conversation, and a failed stage fails loudly and early.
 
-## The Monday flow (all four phases)
+| Stage | What happens | Who |
+| ----- | ------------ | --- |
+| 0. Preflight | Deterministic readiness checks (Spotify reachable, repo reachable, this week's scene resolved, state snapshotted) before the run window opens | Script |
+| 1. Harvest + explore | Feed-first harvest from the standing source list, then the agent follows leads outward — label and artist pages, Bandcamp, ProgArchives, reviews, scene context | Agent |
+| 2. Research + judge + curate | Shortlisted tracks get evidence dossiers; the agent judges them against the rubric, ranks them comparatively inside their lane, and survives a skeptic pass | Agent, inside deterministic fences |
+| 3. Verify | Every curated track resolved to a catalog-verified Spotify URI; verification never overwrites the curated draft | Script + Spotify |
+| 4. Publish | Playlist published atomically — state updates only after the live track count matches what was sent | Script |
+| 5. Write the edition | Blurbs, tags, scene deep-dive, editor's note — every claim traceable to a dossier | Agent |
+| 6. Build + QA | The static site renders the full archive; the QA gate must exit 0 before anything deploys | Script |
+| 7. Deploy | Deploy with delete semantics, then a live HTTP check of the new edition | Script |
+| 8. Handoff | A receipt (playlist, counts, scene, QA result, anything skipped or failed) that a human can check in a minute | Agent |
 
-1. **Playlist** — `pipeline.py scene` (prints the week's scene + its **mode**), harvest per the mode, `verify` (rejects repeats, warns on cooldown artists, fetches followers/popularity, counts caps), `publish` (refuses on cap violations; records scene/scene_mode/scene_reason).
-2. **Research** — pin the source article URL per track; scene research follows the mode (genealogy / who's active now / timeline / sound markers); HEAD-check artist links.
-3. **Site edition** — write `site/data/<date>/{tracks,edition}.json` (edition carries `lanes` per URI, `scene_mode`, blurbs, tags, theme), then `build_site.py` + `qa.py`; deploy **only on qa exit 0** with `rsync -a --delete out/ /var/www/music/`.
-4. **Deliver** — playlist URL, counts, scene + mode, blurbs, edition URL.
+## The agent-engineering story
 
-## How selection works (v3: lanes + scene modes)
+The design constraint is the interesting part: **an LLM agent does the open-ended
+work — exploring sources, researching artists, judging tracks — while
+deterministic code owns everything that must not be improvised**: Spotify API
+mechanics, caps and quotas, repeat protection, atomic publish, QA gates. The
+agent's judgment is not a black box; it leaves artifacts in this repo — candidate
+ledgers, evidence dossiers, rubric tiers, keep/reject decision records,
+sequencing rationale.
 
-~38 tracks across six lanes with enforced slot quotas — the weights ARE the quotas:
+This shape was learned from failure, twice:
 
-| Lane        | Slots | What lives here                                                                                                                                         |
-| ----------- | ----- | ------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| core-prog   | 12    | Symphonic, prog-metal, avant — the magazine's heart                                                                                                     |
-| jazz-fusion | 9     | Fusion, jazztronica, Canterbury-adjacent                                                                                                                |
-| fringe      | 9     | Psych, post-rock, kraut-descended, experimental — _adjacent_ to prog/jazz, not inside either box                                                        |
-| scene       | 4     | Rotating featured scene — each wheel entry carries a **mode** (lineage / living / moment / microgenre) that shapes the harvest and the site's Deep Dive |
-| archive     | 2     | Pre-2015 obscure bands you likely missed                                                                                                                |
-| wildcard    | 2     | Editor's two most exciting finds of the week, from any source                                                                                           |
+- **Era 1 (a general-purpose agent runtime, Aug–Oct 2026):** roughly half the
+  editions needed rescue. A Spotify 429 at publish time meant a ~12-hour
+  back-off; one edition failed outright. What worked — deterministic mechanics,
+  editorial-only LLM — was kept.
+- **Era 2 (a dedicated agent framework, Nov 2026):** zero clean runs in a month.
+  The scheduler only fired while a client was connected, a verify step
+  overwrote the curated draft it was supposed to check, a circuit breaker
+  tripped on normal lint-and-fix iteration, and the runtime never came back
+  after a host reboot. The pipeline was cancelled on 2026-11-25.
 
-Cross-cutting rules (the first three are **enforced by pipeline.py**, not just written down): tracks never repeat (verify rejects), no artist within 8 weeks (verify warns, publish records `{artist: last_week}`), max 4 tracks per fine tag (publish refuses, exit 4), per-source caps from the `SOURCE_CAPS` dict (publish refuses). Obscurity gate: skip >500k followers; `verify` prints each artist's followers + popularity so the gate is applied to data. Ten sources feed the lanes with per-source caps so no single feed can dominate — the Week-1 postmortem found one candidate pool had quietly supplied ~70% of a playlist (details in DESIGN.md).
+The rebuild's rules come straight from that post-mortem: stages are separate and
+file-coupled; verification is spread into harvest instead of batched at publish;
+drafts are snapshotted before anything can touch them; there is no circuit
+breaker; a preflight stage runs *before* the window; and no single conversation
+carries a whole run.
 
-**Scene modes (v3):** each wheel entry carries a mode and a one-line angle. `lineage` scenes (Zeuhl & Canterbury, Japanese prog, RIO) are history lessons — picks span the decades, archive lane reaches elsewhere. `living` scenes (Scandinavia, Latin America, Aus/NZ…) are about what that scene is pressing _now_ — one root allowed, ProgArchives used only to find active bands. `moment` (a label, a city-and-year) and `microgenre` (jazztronica, dark jazz, math-rock, kraut revival…) pick whatever defines the story, any age. The mode also shapes the site's Deep Dive panel (family tree / who's-making-this-now / timeline / what-defines-the-sound), and the agent may argue a different mode for a week with a recorded reason. No age ratios or old/new quotas — the mode does the work.
+## Quality system
 
-**Playlist title format:** `Prog & Jazz Discovery — YYYY-MM-DD · <Scene>` — dated, scene visible, no week numbers (the counter lives in state + the playlist description).
+The goal is keeper rate, not track count. The full pack lives in
+[`docs/quality/`](docs/quality/):
 
-## Requirements
+- **[RUBRIC.md](docs/quality/RUBRIC.md)** — the judgment criteria (scene
+  fidelity, discovery value, musical substance, freshness, sequence utility,
+  source credibility), split into hard gates enforced by code and soft scores
+  the agent must defend.
+- **[DOSSIER-TEMPLATE.md](docs/quality/DOSSIER-TEMPLATE.md)** — the evidence
+  dossier every shortlisted candidate needs. No dossier, no pick.
+- **[SKEPTIC-PASS.md](docs/quality/SKEPTIC-PASS.md)** — an adversarial pass that
+  argues against every pick, with vetoes the curator must answer in writing.
+- **[CALIBRATION.md](docs/quality/CALIBRATION.md)** — the 13 published editions
+  as a regression set, labelled by the owner (keeper / fine / cut); rubric
+  changes are backtested against it before they ship.
+- **[SOURCE-SCORECARD.md](docs/quality/SOURCE-SCORECARD.md)** — per-source
+  yield tracking, so every source has to keep earning its place.
 
-- A Hermes install (or any agent that can run Python, fetch web pages, and edit files)
-- Spotify OAuth: `hermes tools enable spotify && hermes auth spotify` (PKCE; the callback listener binds 127.0.0.1 — port-forward or paste the callback URL to the agent if authorizing from another device)
-- A Spotify app at developer.spotify.com with redirect URI `http://127.0.0.1:<port>/spotify/callback` and scopes: playlist read/modify, library read/modify
-- Works on Free; only playback control needs Premium
+## How selection works
 
-## Setup
+~38 tracks across six lanes with enforced slot quotas — the weights *are* the
+quotas:
 
-1. Copy `SKILL.md` into your skills directory.
-2. `mkdir -p ~/.hermes/prog-discovery && cp templates/state.json ~/.hermes/prog-discovery/state.json`
-3. Auth Spotify (above).
-4. Sanity-check the mechanics (creates, verifies, and deletes a throwaway playlist):
+| Lane | Slots | What lives here |
+| ---- | ----- | --------------- |
+| core-prog | 12 | Symphonic, prog-metal, avant — the magazine's heart |
+| jazz-fusion | 9 | Fusion, jazztronica, Canterbury-adjacent |
+| fringe | 9 | Psych, post-rock, kraut-descended, experimental — *adjacent* to prog/jazz, not inside either box |
+| scene | 4 | The week's featured scene from a 16-scene rotating wheel; each scene carries a **mode** (lineage / living / moment / microgenre) that shapes the harvest and the edition's deep-dive |
+| archive | 2 | Pre-2015 obscure bands you likely missed |
+| wildcard | 2 | The editor's two most exciting finds of the week, from any source |
 
-```bash
-python3 scripts/pipeline.py selftest
-```
+Cross-cutting rules, enforced by `scripts/pipeline.py` rather than merely
+written down: tracks never repeat; no artist repeats within 8 weeks; max 4
+tracks per fine tag; per-source caps so no single feed can dominate (the Week-1
+postmortem found one pool had quietly supplied ~70% of a playlist); an obscurity
+gate that skips artists above 500k monthly listeners; at least 60% of picks
+from the current or previous year. Full rationale in
+[`DESIGN.md`](DESIGN.md).
 
-5. Schedule it — pinned to a cheap model; the pipeline design is what makes that safe:
+## Repository map
 
-```bash
-hermes cron create --name prog-discovery-monday \
-  --schedule "0 9 * * 1" \
-  --skill prog-discovery-weekly \
-  --model glm-4.7-flash --provider zai \
-  --prompt "Run the weekly Prog & Jazz Discovery playlist build. Follow the prog-discovery-weekly skill exactly."
-```
+| Path | What it is |
+| ---- | ---------- |
+| `SKILL.md` | The agent-facing procedure for the weekly run |
+| `scripts/pipeline.py` | All Spotify mechanics: scene rotation, batched verification, rule enforcement, atomic publish, self-test |
+| `scripts/test_pipeline.py` | Test suite for the pipeline mechanics |
+| `site/build_site.py` + `site/qa.py` | The *Now Spinning* static-site generator and its QA gate |
+| `site/examples/` | Real edition data so the generator can be exercised without the live workspace |
+| `templates/state.json` | Clean starting state (scene wheel with modes + angles, exclusion list) |
+| `DESIGN.md` | The why: Week-1 postmortem, lane rationale, decisions and their reasons |
+| `docs/quality/` | The judgment layer: rubric, dossier, skeptic pass, calibration, scorecard |
+| `docs/AUDIT-2026-09-02.md`, `docs/POLISH-REPORT-2026-09-02.md` | Sanitized snapshots of the 2026-09-02 site audit and remediation — the engineering record |
 
-6. First Monday, you get a playlist. Swap sources, lanes, or quotas in `SKILL.md` to repurpose for any genre.
+## Attribution
 
-## Hardening notes (learned the hard way)
-
-These exist because real trial runs failed without them:
-
-- **All Spotify mechanics live in `pipeline.py`, not the model.** A small model doing 38 sequential Spotify searches dies of context exhaustion around message 56 (proven in trial 1). The script does verify/publish in two calls total.
-- **Exact query format matters**: search `"Artist Actual Track Title"` — small models will literally search the word "track" otherwise.
-- **Verify the playlist count via API** (`GET /playlists/{id}` → `items.total`) — never trust the add response or the model's self-report. `publish` refuses to update state unless the count matches.
-- **A scheduler "completed" flag is not success.** A run that dies mid-generation still reports completed — trust only the atomic `publish` result.
-- **2026-08 Spotify API reality**: default-Python User-Agent gets 403'd on writes (pipeline sends its own UA); playlist creation is `POST /me/playlists` (the classic `/users/{id}/playlists` path now 403s); playlist GET nests track data at `items.items[].item`; the `/tracks` sub-endpoint 403s.
-- **Atomic state**: week counter and play history update only after the playlist is live and count-verified. Partial runs leave draft.json intact and state untouched.
-
-## Customizing
-
-- Different genre? Swap the source list and lane definitions in `SKILL.md`.
-- Different diversity targets? The lane slot numbers are one table — edit and go.
-- No Capacities/PKM? Delete step 6's note block or point it at a markdown log.
-- The state file is plain JSON — inspect or edit history any time. `attribution.jsonl` (written on each publish) records every track's lane + source, so "where did this week come from" is a one-line query.
+Designed by **Gene Hively** — the system design, rubric, scene wheel, and
+editorial standards are his, as are all product decisions. Built and operated
+with an AI agent (**Arthur**, Muse) under his direction: the agent writes code
+and runs the weekly exploration, research, and curation, and Gene reviews and
+merges all changes. Spotify credentials and deployment live with the operator
+and never enter this repository.
 
 ## License
 

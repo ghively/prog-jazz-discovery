@@ -24,7 +24,7 @@ A replacement for a lapsed music-magazine subscription. Every Monday: build ONE 
 **State:** `~/.hermes/prog-discovery/state.json` (week counter, published playlist history, scene wheel with modes)
 **Pipeline script:** `scripts/pipeline.py` — ALL Spotify mechanics go through it (scene / verify / publish / handoff / pref / selftest). The agent does editorial work only; the script does API loops. This is the v2 core fix for small-model context exhaustion.
 **Site generator:** `site/build_site.py` + `site/qa.py` — turns each published edition into a page at `https://music.hively.dev/<date>/`.
-**Cron:** `prog-discovery-monday`, Mon 09:00 America/Chicago, job id `443c370278cc`, pinned `glm-5.3-flash`/`zai`; enabled toolsets are `spotify`, `web`, `terminal`, `file`, and the scheduler sentinel `no_mcp` (required to prevent all globally enabled MCP servers from being unioned into this job).
+**Cron:** a weekly scheduled run (Mon 09:00 America/Chicago) drives this skill. Scheduler configuration — job id, model pin, toolset isolation — is deployment-specific and lives with the operator, not in this repo.
 
 ## The six lanes (weights ARE slot quotas)
 
@@ -165,7 +165,7 @@ Then:
 cd ~/.hermes/prog-discovery/site && python3 build_site.py && python3 qa.py
 ```
 
-Deploy ONLY on qa exit 0: `rsync -a --delete out/ /var/www/music/` — never `cp -r` (D-5: retired pages must disappear). Confirm with `curl -s https://music.hively.dev/`.
+Deploy ONLY on qa exit 0, with delete semantics (`rsync -a --delete` into the deployment's site directory) — never `cp -r` (D-5: retired pages must disappear). Confirm with `curl -s https://music.hively.dev/`.
 
 ### 8. Machine-verifiable handoff (Phase 4)
 
@@ -194,7 +194,7 @@ To the job origin: playlist URL, count, lane breakdown one-liner, scene + scene_
 ## Pitfalls
 
 - **The pipeline script does the Spotify work.** Do not run 38 spotify_search calls — that killed trial 1 (context exhaustion at msg 56).
-- **Cron isolation requires `no_mcp`.** A native-only `enabled_toolsets` list does not exclude MCP in Hermes 0.21.0; the scheduler unions every globally enabled MCP server unless `no_mcp` is present. Keep job `443c370278cc` at `spotify,web,terminal,file,no_mcp`. Do not attach the generic `spotify` or `capacities` skills: this skill already contains the required workflow, and those documents only inflate the fresh cron prompt.
+- **Cron isolation requires `no_mcp`.** A native-only `enabled_toolsets` list does not exclude MCP in Hermes 0.21.0; the scheduler unions every globally enabled MCP server unless `no_mcp` is present. Keep the weekly job's enabled toolsets at `spotify,web,terminal,file,no_mcp`. Do not attach the generic `spotify` or `capacities` skills: this skill already contains the required workflow, and those documents only inflate the fresh cron prompt.
 - Harvest ≤10 calls, verify/publish = 2 calls; agent turn budget ~20 calls.
 - Never search the same artist twice in one run.
 - Subgenre-tag every pick (`tag` field); pipeline counts and refuses on cap breaches — if publish refuses, trim the named over-cap source/tag, don't relitigate.
@@ -225,7 +225,7 @@ To the job origin: playlist URL, count, lane breakdown one-liner, scene + scene_
 
 ## Changelog
 
-- 3.1.1 (2026-09-08): permanently isolated cron job `443c370278cc` from the global MCP catalog with `no_mcp`, removed redundant skill attachments, and corrected the live model pin to `glm-5.3-flash`/`zai`.
+- 3.1.1 (2026-09-08): permanently isolated the weekly cron job from the global MCP catalog with `no_mcp`, removed redundant skill attachments, and corrected the live model pin to `glm-5.3-flash`/`zai`.
 - 3.1.0 (2026-09-06): machine-verifiable handoff (`handoff.json`, mandatory QA, nonzero failure semantics), deterministic repeat/provenance/consistency gates, and bounded explicit include/exclude/boost preferences with per-edition visibility. Cron success is never inferred from scheduler completion.
 - 3.0.0 (2026-09-02): scene modes (lineage/living/moment/microgenre) per owner decisions — wheel entries carry mode+angle, harvest and Deep Dive follow the mode, agent may argue mode with recorded reason; scene/scene_mode/scene_reason recorded on publish; verify enforces published-edition repeat protection + per-source/per-tag caps + followers/popularity fetch; publish refuses on cap violations (exit 4); candidates carry required `tag`; SOURCE_CAPS dict is the single source of caps (mirrored in the source map); site phases 2-4 documented (D-1); edition.json now carries lanes (D-4) and scene_mode; deploy via rsync --delete (D-5). Written from the 2026-09-02 audit + polish session (docs/POLISH-REPORT-2026-09-02.md).
 - 2.0.2 (2026-08-29): playlist retitling — no week numbers; scene wheel entries carry short display names.
