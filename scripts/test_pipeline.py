@@ -17,9 +17,9 @@ from pathlib import Path
 
 SCRIPTS = Path(__file__).resolve().parent
 PIPELINE = SCRIPTS / "pipeline.py"
-REAL_QA = Path.home() / ".hermes" / "prog-discovery" / "site" / "qa.py"
-if not REAL_QA.exists():  # non-sandboxed checkouts
-    REAL_QA = Path("/home/ghively/.hermes/prog-discovery/site/qa.py")
+REAL_QA = SCRIPTS.parent / "site" / "qa.py"
+if not REAL_QA.exists():  # deployed skill layout (operator's home), no repo checkout
+    REAL_QA = Path.home() / ".hermes" / "prog-discovery" / "site" / "qa.py"
 
 DATE = "2099-01-04"
 PID = "5xK9amplePlaylistId"
@@ -46,7 +46,9 @@ def edition_html(uris, playlist_url):
         f'<div class="modal-back" id="modal-{u.rsplit(":", 1)[-1]}"></div>' for u in uris)
     return (f"<!doctype html><html><head><style></style></head><body>"
             f"{sleeves}{modals}"
-            f'<a href="{playlist_url}">playlist</a></body></html>')
+            f'<a href="{playlist_url}">playlist</a>'
+            f'<div class="scene-notes">Fixture Band Fixture Label Fixture City</div>'
+            f"</body></html>")
 
 
 def front_html():
@@ -66,6 +68,7 @@ def write_site_fixtures(home, *, uris=URIS, artists=ARTISTS, tags=TAGS, lanes=LA
         tracks.append({"name": f"Fixture Track {i + 1}", "uri": u, "duration_ms": 1000,
                        "artists": [artists[i]], "album": f"Album {i + 1}",
                        "release_date": "2099-01-01",
+                       "album_art": f"https://example.invalid/art{i + 1}.jpg",
                        "url": f"https://open.spotify.com/track/{u.rsplit(':', 1)[-1]}"})
     if tracks_extra:
         tracks.extend(tracks_extra)
@@ -81,7 +84,10 @@ def write_site_fixtures(home, *, uris=URIS, artists=ARTISTS, tags=TAGS, lanes=LA
         "tags": {u: tags[i] for i, u in enumerate(uris)},
         "lanes": {u: lanes[i] for i, u in enumerate(uris)},
         "sources": SOURCES,
-        "theme": {"paras": ["fixture theme"]},
+        "theme": {"paras": ["fixture theme"],
+                  "deep": {"now": {"bands": [{"name": "Fixture Band"}],
+                                   "labels": [{"name": "Fixture Label"}],
+                                   "cities": [{"name": "Fixture City"}]}}},
     }
     if edition_mutate:
         edition_mutate(edition)
