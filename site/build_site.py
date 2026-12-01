@@ -176,6 +176,50 @@ a{color:var(--neon2); text-decoration:none}
   text-decoration:none; box-shadow:0 3px 8px rgba(0,0,0,.5); transform:rotate(-1deg);
 }
 .listen-btn:hover{transform:rotate(0) scale(1.04); color:#fff}
+
+/* ============ FANCY: turntable, marquee, sheen, receipt ============ */
+.platter{display:inline-block; vertical-align:middle; margin-right:.9rem; width:52px; height:52px}
+.disc-spin{
+  width:52px; height:52px; border-radius:50%;
+  background:
+    radial-gradient(circle, #c8442e 0 26%, #a33324 27%, transparent 28%),
+    repeating-radial-gradient(circle, #141414 0 2px, #202020 2px 4px);
+  box-shadow:0 4px 10px rgba(0,0,0,.6), inset 0 0 0 2px #000;
+  animation:spin 5.5s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+.bulbs{
+  height:14px; margin:1.1rem auto 0; max-width:44rem;
+  background-image:radial-gradient(circle, #ffd9a0 0 3px, rgba(255,217,160,.25) 5px, transparent 7px);
+  background-size:28px 14px; background-repeat:repeat-x; background-position:center;
+  animation:twinkle 2.6s ease-in-out infinite alternate;
+}
+@keyframes twinkle{from{opacity:.55} to{opacity:1}}
+.sleeve::after{
+  content:""; position:absolute; inset:0; z-index:1; pointer-events:none;
+  background:linear-gradient(115deg, transparent 30%, rgba(255,255,255,.20) 48%, rgba(255,255,255,.03) 55%, transparent 70%);
+  transform:translateX(-120%); transition:transform .7s ease;
+}
+.sleeve:hover::after{transform:translateX(120%)}
+.sleeve .spine{position:relative; z-index:2}
+.divider::before{
+  content:""; position:absolute; top:.42rem; left:50%; transform:translateX(-50%);
+  width:9px; height:9px; border-radius:50%;
+  background:radial-gradient(circle at 35% 35%, #fff8, #0003 70%), var(--wall2);
+  box-shadow:inset 0 1px 2px rgba(0,0,0,.6);
+}
+.shelf-section:nth-of-type(even) .talker{transform:rotate(.7deg)}
+.shelf-section:nth-of-type(odd) .divider{transform:rotate(.5deg)}
+.spotlight .name{text-shadow:3px 3px 0 rgba(200,68,46,.75), 6px 6px 0 rgba(29,111,138,.55), 2px 3px 0 rgba(0,0,0,.55)}
+.receipt{margin:3.6rem auto 0; max-width:30rem; transform:rotate(-.4deg)}
+.receipt-paper{
+  background:linear-gradient(180deg,#f7f1de,#efe6cd); color:#33302a;
+  font-family:'Courier Prime',monospace; font-size:.86rem; line-height:1.6;
+  padding:1.4rem 1.5rem 1.2rem; box-shadow:0 10px 24px rgba(0,0,0,.5);
+  border-top:2px dashed rgba(90,77,58,.5); border-bottom:2px dashed rgba(90,77,58,.5);
+}
+.receipt-paper .r-head{text-align:center; letter-spacing:.28em; font-size:.68rem; color:#6b5b40; margin-bottom:.8rem}
+.receipt-paper .r-foot{text-align:center; letter-spacing:.2em; font-size:.66rem; color:#6b5b40; margin-top:.9rem}
 .crate{
   background:linear-gradient(180deg,#120b05,#0d0703);
   border:2px solid var(--wood); border-radius:3px;
@@ -741,7 +785,8 @@ def page(title, body, desc="", nav_active="", pre_nav=""):
 <div class="wrap">
 <header class="masthead">
   <div class="monday-note hand" style="color:#59e6b3; font-size:1.05rem; transform:rotate(-4deg); text-shadow:0 0 8px rgba(89,230,179,.7)">♪ new edition every monday ♪</div>
-  <div class="tube">NOW SPINNING</div>
+  <div class="tube"><span class="platter"><span class="disc-spin" style="display:block"></span></span>NOW SPINNING</div>
+  <div class="bulbs"></div>
   <div class="under"><span>{TAGLINE.upper()}</span><span class="dot">●</span><span>EST. 2026</span></div>
 </header>
 {pre_nav}
@@ -910,6 +955,14 @@ def build_edition(e, artists):
 </section>''')
         for tr in items:
             modals.append(modal_html(tr, ed, tr["tag"], i, key == "wildcard", date, artists.get(artist_name(tr)))); i += 1
+    if ed.get("signoff"):
+        parts.append(f'''<section class="receipt">
+  <div class="receipt-paper">
+    <div class="r-head">★ NOW SPINNING · EDITION {esc(ed["week"])} ★</div>
+    {esc(ed["signoff"])}
+    <div class="r-foot">— ED. · THANK YOU FOR DIGGING · NO ALGORITHMS, EVER</div>
+  </div>
+</section>''')
     parts.append("".join(modals))
     return page(f'{title_bit} — {SITE_NAME}', "\n".join(parts),
                 desc=f'Liner notes for the {date} edition: {n} tracks, every source linked.', nav_active="log")
