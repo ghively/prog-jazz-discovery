@@ -154,6 +154,28 @@ a{color:var(--neon2); text-decoration:none}
   letter-spacing:.3em; color:var(--ink-soft); margin-top:.2rem;
 }
 .shelf-sub{color:var(--text-dim); font-size:.85rem; font-style:italic; padding-bottom:.5rem}
+.bin-sub{color:var(--text-dim); font-size:.8rem; font-style:italic; padding-bottom:.5rem; letter-spacing:.02em}
+/* shelf talker: the little handwritten card taped to the bin */
+.talker{
+  position:relative; max-width:34rem; margin:.2rem 0 1rem;
+  background:linear-gradient(180deg,#f4ecd7,#eadfc6); color:#3b2f1e;
+  font-family:'Caveat',cursive; font-size:1.28rem; font-weight:500; line-height:1.32;
+  padding:.85rem 1.1rem .7rem; border-radius:3px; transform:rotate(-.5deg);
+  box-shadow:0 4px 10px rgba(0,0,0,.45);
+}
+.talker::before{
+  content:""; position:absolute; top:-9px; left:50%; transform:translateX(-50%) rotate(1.5deg);
+  width:92px; height:20px; background:rgba(240,230,200,.5);
+  border-left:1px dashed rgba(90,77,58,.35); border-right:1px dashed rgba(90,77,58,.35);
+  box-shadow:0 1px 3px rgba(0,0,0,.25);
+}
+.listen-btn{
+  display:inline-block; margin-left:.5rem; padding:.34rem .8rem;
+  background:var(--sticker-red,#c8442e); color:#fff; border-radius:999px;
+  font-family:'Courier Prime',monospace; font-size:.78rem; font-weight:700; letter-spacing:.06em;
+  text-decoration:none; box-shadow:0 3px 8px rgba(0,0,0,.5); transform:rotate(-1deg);
+}
+.listen-btn:hover{transform:rotate(0) scale(1.04); color:#fff}
 .crate{
   background:linear-gradient(180deg,#120b05,#0d0703);
   border:2px solid var(--wood); border-radius:3px;
@@ -205,10 +227,11 @@ a{color:var(--neon2); text-decoration:none}
 .sleeve:hover .tag{transform:rotate(2deg) scale(1.08)}
 .sleeve.vintage .tag{background:var(--sticker-tan); color:#f6ecd6}
 .sleeve .hype{
-  position:absolute; bottom:2.35rem; left:-6px; transform:rotate(-7deg);
-  background:var(--sticker); color:var(--ink);
+  position:absolute; top:10px; left:-7px; transform:rotate(-6deg); z-index:2;
+  background:#f3ead2; color:var(--ink);
+  border:1px dashed rgba(90,77,58,.55); border-radius:2px;
   font-family:'Courier Prime',monospace; font-weight:700; font-size:.66rem;
-  padding:.14rem .42rem; box-shadow:0 2px 4px rgba(0,0,0,.4);
+  padding:.16rem .44rem; box-shadow:0 2px 4px rgba(0,0,0,.4);
 }
 .sleeve.vintage .hype{background:var(--aged); color:#5a4d3a}
 .sleeve .hand-note{
@@ -816,17 +839,23 @@ def build_edition(e, artists):
   <div class="trees">{"".join(trees)}</div>
   <p class="outro">{esc(deep.get("outro", ""))}</p>
 </section>'''
-    shelf_map = {}
-    for tr in tracks:
-        shelf_map.setdefault(shelf_for(tr["tag"]), []).append(tr)
-    order = {"prog-metal": 0, "prog-rock": 1, "post-psych": 2, "jazz-fusion": 3, "jazz": 4, "zeuhl-cant": 5, "fringe": 6}
+    # Crates are the edition's lanes, in playlist order — the bins you flip
+    # through. (The fine-tag shelf taxonomy still drives the Explore page.)
+    LANE_CRATES = [
+        ("core-prog", "Core Prog"),
+        ("jazz-fusion", "Jazz & Fusion"),
+        ("fringe", "The Fringes"),
+        ("archive", "The Archive Bin"),
+        ("wildcard", "Wildcards"),
+    ]
+    NOTE_FOR_LANE = {"core-prog": "prog-metal", "jazz-fusion": "free jazz", "fringe": "fringe"}
     parts = [f'''<div class="edhead">
   <img class="cover" src="{esc(cover)}" alt="playlist cover mosaic">
   <div>
     <div class="kick" style="font-family:'Courier Prime',monospace;font-size:.66rem;letter-spacing:.3em;color:var(--neon2)">EDITION {ed["week"]} · {esc(date)} · {n} TRACKS</div>
     <h2>{esc(title_bit)}</h2>
     <p class="sub">The full log for this week — every entry annotated and sourced.
-    <a href="{esc(ed['playlist_url'])}" style="white-space:nowrap">▶ play the whole edition on Spotify</a></p>
+    <a class="listen-btn" href="{esc(ed['playlist_url'])}">▶ LISTENING POST — play the whole edition</a></p>
     <span class="ednote">{esc(ed["editor_note"].split(". ")[0])}. — ed.</span>
   </div>
 </div>''']
@@ -837,29 +866,50 @@ def build_edition(e, artists):
         sc = [t for t in tracks if t.get("lane") == "scene"]
         spotlight_uris = {t["uri"] for t in sc}
         sleeves = "".join(sleeve_html(t, ed, t["tag"], False) for t in sc)
+        scene_talker = ""
+        for k, v in (ed.get("shelf_notes") or {}).items():
+            if k.strip().lower() == (ed.get("scene") or "").strip().lower() and v:
+                scene_talker = f'<div class="talker" style="margin-top:1rem">{esc(v)}</div>'
+                break
         parts.append(f'''<section class="spotlight" id="spotlight">
   <h2>★ SPOTLIGHT · FEATURED SCENE ★</h2>
   <div class="name">{esc(ed["scene"])}</div>
   <p class="note">Each edition tips the hat to one scene — a geography, a family tree, a moment. This week: {esc(ed["scene"])}.</p>
+  {scene_talker}
   <div class="crate" style="margin-top:1.1rem"><div class="sleeves">{sleeves}</div></div>
 </section>''')
         for tr in sc:
             modals.append(modal_html(tr, ed, tr["tag"], i, False, date, artists.get(artist_name(tr)))); i += 1
     parts.append(deep_block)  # deep dive AFTER the spotlight
-    for key in sorted(shelf_map, key=lambda k: order.get(k, 9)):
-        items = [t for t in shelf_map[key] if t["uri"] not in spotlight_uris]
-        label = SHELF_LABEL[key]
+    notes = ed.get("shelf_notes") or {}
+    lane_map = {}
+    for tr in tracks:
+        if tr["uri"] in spotlight_uris:
+            continue
+        lane_map.setdefault(tr.get("lane") or "fringe", []).append(tr)
+    labels = dict(LANE_CRATES)
+    crate_order = [k for k, _ in LANE_CRATES] + [k for k in lane_map if k not in labels]
+    for key in crate_order:
+        items = lane_map.get(key) or []
+        if not items:
+            continue
+        label = labels.get(key, key.replace("-", " ").title())
         subs = " · ".join(sorted({t["tag"] for t in items}))
-        sleeves = "".join(sleeve_html(t, ed, t["tag"], t.get("lane") == "wildcard") for t in items)
-        parts.append(f'''<section class="shelf-section" id="shelf-{esc(key)}">
+        talker = ""
+        nk = NOTE_FOR_LANE.get(key)
+        if nk and notes.get(nk):
+            talker = f'<div class="talker">{esc(notes[nk])}</div>'
+        sleeves = "".join(sleeve_html(t, ed, t["tag"], key == "wildcard") for t in items)
+        parts.append(f'''<section class="shelf-section" id="crate-{esc(key)}">
   <div class="shelf-head">
     <div class="divider">{esc(label)}<span class="count">{len(items)} TRACKS</span></div>
     <div class="bin-sub">{esc(subs)}</div>
   </div>
+  {talker}
   <div class="crate"><div class="sleeves">{sleeves}</div></div>
 </section>''')
         for tr in items:
-            modals.append(modal_html(tr, ed, tr["tag"], i, tr.get("lane") == "wildcard", date, artists.get(artist_name(tr)))); i += 1
+            modals.append(modal_html(tr, ed, tr["tag"], i, key == "wildcard", date, artists.get(artist_name(tr)))); i += 1
     parts.append("".join(modals))
     return page(f'{title_bit} — {SITE_NAME}', "\n".join(parts),
                 desc=f'Liner notes for the {date} edition: {n} tracks, every source linked.', nav_active="log")
