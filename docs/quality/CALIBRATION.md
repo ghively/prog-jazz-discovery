@@ -5,7 +5,7 @@ an explicit feedback loop, and backtesting before any judgment change ships.
 
 ## The regression set
 
-The **13 editions published August–October 2026** (386 tracks) are the
+The **11 editions published August–November 2026** are the
 calibration set. They are real runs with real outcomes — picks that landed,
 picks that were merely tolerated, and picks that, in hindsight, should have
 been cut.

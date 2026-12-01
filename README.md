@@ -19,8 +19,8 @@ preferences — never inferred ones.
 
 ## Status
 
-**Rebuilding (December 2026).** Thirteen editions were published August–October
-2026 (386 tracks, 58 artists); they remain live as the archive at
+**Rebuilding (December 2026).** Eleven editions were published August–November
+2026; they remain live as the archive at
 [music.hively.dev](https://music.hively.dev). The pipeline then went through two
 runtime eras that failed in instructive ways (below), was cancelled, and is now
 being rebuilt in this repository. A trial edition of the rebuild comes first;
@@ -84,7 +84,7 @@ The goal is keeper rate, not track count. The full pack lives in
   dossier every shortlisted candidate needs. No dossier, no pick.
 - **[SKEPTIC-PASS.md](docs/quality/SKEPTIC-PASS.md)** — an adversarial pass that
   argues against every pick, with vetoes the curator must answer in writing.
-- **[CALIBRATION.md](docs/quality/CALIBRATION.md)** — the 13 published editions
+- **[CALIBRATION.md](docs/quality/CALIBRATION.md)** — the 11 published editions
   as a regression set, labelled by the owner (keeper / fine / cut); rubric
   changes are backtested against it before they ship.
 - **[SOURCE-SCORECARD.md](docs/quality/SOURCE-SCORECARD.md)** — per-source
