@@ -1,0 +1,8 @@
+source: Wikipedia
+title: Canterbury scene - Wikipedia
+url: https://en.wikipedia.org/wiki/Canterbury_scene
+kind: scene
+tracks: Soft Machine; Caravan; Gong; Hatfield and the North; Egg; National Health; Robert Wyatt; Syd Arthur
+saved: 2026-10-12T14:07:37+00:00
+
+The Canterbury scene (or Canterbury sound) is a musical scene that originated in the city of Canterbury, Kent, England during the late 1960s and early 1970s. The Canterbury scene was born from the ashes of The Wilde Flowers, a psych-pop outfit active in the mid to late 60s; after the band broke up in 1969 its members went on to play in Soft Machine, Caravan, Gong, Hatfield and the North, Egg, and National Health, with ever-changing and overlapping personnel. Many prominent British avant-garde or fusion musicians began their career in Canterbury bands, including Hugh Hopper, Steve Hillage, Dave Stewart, Robert Wyatt, Kevin Ayers, Richard Sinclair, Tony Coe, Daevid Allen, and Mike Ratledge. Former Soft Machine bassist Hugh Hopper, who lived in Whitstable, said: "I think it's a rather artificial label, a journalistic thing... I don't mind it, but people like Robert [Wyatt], he in fact hates that idea." Didier Malherbe (of Gong) has defined the scene as having "certain chord changes, in particular the use of minor second chords, certain harmonic combinations, and a great clarity in the aesthetics." In the 21st century, the Canterbury group Syd Arthur have been seen as latter-day practitioners. Dave Stewart has complained at the nomenclature as he and many other musicians identified with the scene never had anything to do with Canterbury, the place.

@@ -1,0 +1,72 @@
+{
+ "schema": "prog-discovery/handoff/v1",
+ "date": "2026-11-02",
+ "week": 13,
+ "playlist_id": "0iUc9FMX1m3Jivuw7SITbw",
+ "playlist_url": "https://open.spotify.com/playlist/0iUc9FMX1m3Jivuw7SITbw",
+ "track_count": 35,
+ "scene": "Jazztronica",
+ "scene_mode": "microgenre",
+ "lane_counts": {
+  "scene": 8,
+  "core-prog": 7,
+  "fringe": 16,
+  "wildcard": 3,
+  "archive": 1
+ },
+ "source_counts": {
+  "Subway": 3,
+  "TOTW": 8,
+  "ACL": 5,
+  "TPM": 4,
+  "ArcticDrones": 3,
+  "Bandcamp": 2,
+  "PRJ": 4,
+  "ProgReport": 2,
+  "postrock": 2,
+  "Wikipedia": 2
+ },
+ "tag_counts": {
+  "jazztronica": 4,
+  "art-rock": 1,
+  "psych-prog": 1,
+  "atmospheric-prog": 1,
+  "electronic": 2,
+  "progressive-metal": 1,
+  "nu-jazz": 3,
+  "shoegaze": 1,
+  "doom": 1,
+  "jazz-fusion": 2,
+  "psychedelic-rock": 1,
+  "prog-metal": 2,
+  "modern-composition": 1,
+  "electro-prog": 1,
+  "classic-rock": 1,
+  "post-rock": 3,
+  "electronic-prog": 1,
+  "progressive-sludge": 1,
+  "ambient": 1,
+  "chamber-prog": 1,
+  "blues-rock": 1,
+  "classic-prog": 1,
+  "swamp-blues": 1,
+  "power-duo": 1,
+  "punk": 1
+ },
+ "effective_preferences": {
+  "source": "user-entered preferences.json \u2014 never Spotify listening history",
+  "include": [],
+  "exclude": [],
+  "boost": [],
+  "counts": {
+   "include": 0,
+   "exclude": 0,
+   "boost": 0
+  }
+ },
+ "site_url": "https://music.hively.dev/2026-11-02/",
+ "qa": {
+  "exit": 0,
+  "ran_at": "2026-11-03T02:41:15+00:00"
+ }
+}

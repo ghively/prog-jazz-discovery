@@ -1,0 +1,625 @@
+{
+ "name": "Prog & Jazz Discovery — 2026-10-12 · Canterbury '70–'75",
+ "description": "",
+ "total": 38,
+ "tracks": [
+  {
+   "uri": "spotify:track:1mov8FlmSqQq8ShObxHGwL",
+   "name": "Evolution",
+   "artist": "Syd Arthur",
+   "artists": [
+    "Syd Arthur"
+   ],
+   "album": "Apricity",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273ccf593258075f1fa62d3ea68",
+   "release_date": "2016-10-21",
+   "duration_ms": 241413,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1mov8FlmSqQq8ShObxHGwL",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:6Xd9zLpANJVd4qqmYokWeJ",
+   "name": "Wide Open",
+   "artist": "Skylake",
+   "artists": [
+    "Skylake"
+   ],
+   "album": "Wide Open",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27312958a3404f230ceb56c2d96",
+   "release_date": "2026-09-24",
+   "duration_ms": 330893,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6Xd9zLpANJVd4qqmYokWeJ",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:2Hl33yjx9Wcufy8XOsUnxb",
+   "name": "Cycles",
+   "artist": "XEELEE",
+   "artists": [
+    "XEELEE"
+   ],
+   "album": "Cycles",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2733b8ff19b6ff15cdcec7c2c3a",
+   "release_date": "2026-10-01",
+   "duration_ms": 706320,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2Hl33yjx9Wcufy8XOsUnxb",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:0TdLswA4ceFkyrUkNlidY1",
+   "name": "Casting Stones",
+   "artist": "Crown Lands",
+   "artists": [
+    "Crown Lands"
+   ],
+   "album": "Casting Stones",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2731e2bdc6715238269908da3b2",
+   "release_date": "2026-10-09",
+   "duration_ms": 218588,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0TdLswA4ceFkyrUkNlidY1",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:3bok7IaX8Kf0ofNfzMNgvB",
+   "name": "Pedestal",
+   "artist": "Boss Keloid",
+   "artists": [
+    "Boss Keloid"
+   ],
+   "album": "Pedestal",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273e6d791f3f8102a692fcf50c4",
+   "release_date": "2026-10-06",
+   "duration_ms": 463393,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3bok7IaX8Kf0ofNfzMNgvB",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:4zsSpfAX2TAe69quAq4xS5",
+   "name": "Asunder",
+   "artist": "TEMIC",
+   "artists": [
+    "TEMIC"
+   ],
+   "album": "Ceiba",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273173fd4ee2abdc6b383022ec0",
+   "release_date": "2026-10-02",
+   "duration_ms": 95098,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4zsSpfAX2TAe69quAq4xS5",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:45v3tw8ih0Zk2DHJhIBt8p",
+   "name": "The Angels and the Playground",
+   "artist": "Drowning Steps",
+   "artists": [
+    "Drowning Steps"
+   ],
+   "album": "The Bravery of a Tireless Mind: Book One",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2738c36a5d2b9abb1d6a0b18a33",
+   "release_date": "2026-10-02",
+   "duration_ms": 949569,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/45v3tw8ih0Zk2DHJhIBt8p",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:5ESx1IgAjhW3fYDXkKiuxX",
+   "name": "The Darkest Winter",
+   "artist": "Hilltops Are for Dreamers",
+   "artists": [
+    "Hilltops Are for Dreamers",
+    "Jesse Heikkinen"
+   ],
+   "album": "The Darkest Winter",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27369c3e7ce56d5efc2705c9ee7",
+   "release_date": "2026-09-25",
+   "duration_ms": 279500,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5ESx1IgAjhW3fYDXkKiuxX",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:5mNRbB3bJoLJs1J2cKvFZ1",
+   "name": "The Waters of Kashgar",
+   "artist": "Splink",
+   "artists": [
+    "Splink"
+   ],
+   "album": "Taklamakan (Narrated Version)",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273318012902bf7e0468fdffaaf",
+   "release_date": "2026-08-31",
+   "duration_ms": 368333,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5mNRbB3bJoLJs1J2cKvFZ1",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:69Re9y96wkHcuAbDLdt4jo",
+   "name": "The Weight Of Ease",
+   "artist": "TRAELS",
+   "artists": [
+    "TRAELS"
+   ],
+   "album": "The Weight Of Ease",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273b740d488c91afbb3d1cccb30",
+   "release_date": "2026-09-18",
+   "duration_ms": 297266,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/69Re9y96wkHcuAbDLdt4jo",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:5Zb02HRs3lExMRbuN5CES9",
+   "name": "Golf Girl",
+   "artist": "Caravan",
+   "artists": [
+    "Caravan"
+   ],
+   "album": "In The Land Of Grey And Pink",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27379558ad2c9feea7986fe5a41",
+   "release_date": "1971-01-01",
+   "duration_ms": 300866,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5Zb02HRs3lExMRbuN5CES9",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:5Ib4wQ84DGKGyJieNF5FZN",
+   "name": "Fugue In D Minor",
+   "artist": "Egg",
+   "artists": [
+    "Egg"
+   ],
+   "album": "Egg",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273dd6c9ad71e2655964608aace",
+   "release_date": "1970",
+   "duration_ms": 169560,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5Ib4wQ84DGKGyJieNF5FZN",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:2h6HZ6Xx1ZB6CAMiiwSVTW",
+   "name": "O'Caroline",
+   "artist": "Matching Mole",
+   "artists": [
+    "Matching Mole"
+   ],
+   "album": "Matching Mole",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2734cb2142e3c01706fbd5d36fc",
+   "release_date": "1972-02-17",
+   "duration_ms": 305840,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2h6HZ6Xx1ZB6CAMiiwSVTW",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:5xtlRCEGc4SIwsYZIQt0uN",
+   "name": "Oh! Wot a Dream - 2003 Remaster",
+   "artist": "Kevin Ayers",
+   "artists": [
+    "Kevin Ayers"
+   ],
+   "album": "Bananamour",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273a6fbff16094271b4936aadf1",
+   "release_date": "1973",
+   "duration_ms": 168799,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5xtlRCEGc4SIwsYZIQt0uN",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:3vF6NsyLWT9GRG30nrivk1",
+   "name": "Sea Song",
+   "artist": "Robert Wyatt",
+   "artists": [
+    "Robert Wyatt"
+   ],
+   "album": "Rock Bottom",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273c5a8e9d72bd77e42e1601f6a",
+   "release_date": "1974",
+   "duration_ms": 391440,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3vF6NsyLWT9GRG30nrivk1",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:2LsqWGzYPEMB7SoZRqtKOF",
+   "name": "Flying Teapot - Remastered 2018",
+   "artist": "Gong",
+   "artists": [
+    "Gong"
+   ],
+   "album": "Flying Teapot (Deluxe Edition)",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27352b3920b7844c3e2a81168a6",
+   "release_date": "1973-05-25",
+   "duration_ms": 712853,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2LsqWGzYPEMB7SoZRqtKOF",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:7asLWN5CjWZd9Jdgwr7dTK",
+   "name": "The Salmon Song - 2006 Digital Remaster",
+   "artist": "Steve Hillage",
+   "artists": [
+    "Steve Hillage"
+   ],
+   "album": "Fish Rising",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2730fd58a48d3328612873a1ed8",
+   "release_date": "2006-01-01",
+   "duration_ms": 508506,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7asLWN5CjWZd9Jdgwr7dTK",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:2ljzymXa1ex2KeoxoKuduj",
+   "name": "Riddles of The Sphinx Sequence 2",
+   "artist": "Mike Ratledge",
+   "artists": [
+    "Mike Ratledge"
+   ],
+   "album": "Riddles of The Sphinx",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273be97745d9bd0bcbf0df5e97c",
+   "release_date": "2013-10-28",
+   "duration_ms": 369878,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2ljzymXa1ex2KeoxoKuduj",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:1Z3YGtbM2IM2tWAVzP6Tjf",
+   "name": "Paper Man",
+   "artist": "Charles Tolliver",
+   "artists": [
+    "Charles Tolliver"
+   ],
+   "album": "Charles Tolliver All Stars: Right Now... And Then (Deluxe Edition)",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2738097c1d31f2df3bcc75b0300",
+   "release_date": "2026-08-14",
+   "duration_ms": 374190,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1Z3YGtbM2IM2tWAVzP6Tjf",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:4hWXCapBYSM2Jwiy8IfuZZ",
+   "name": "Omnipresent",
+   "artist": "James Brandon Lewis",
+   "artists": [
+    "James Brandon Lewis",
+    "Aruán Ortiz",
+    "Brad Jones",
+    "Chad Taylor"
+   ],
+   "album": "Omni",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273f618e4885935f73521d365c2",
+   "release_date": "2026-06-26",
+   "duration_ms": 338573,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4hWXCapBYSM2Jwiy8IfuZZ",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:4HIbpzgPpniBM2otePto8k",
+   "name": "Phosphene",
+   "artist": "Ivo Perelman",
+   "artists": [
+    "Ivo Perelman",
+    "Matthew Shipp",
+    "William Parker",
+    "Bobby Kapp"
+   ],
+   "album": "Synesthesia",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273956de29979ddfaebc3036735",
+   "release_date": "2026-05-25",
+   "duration_ms": 785413,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4HIbpzgPpniBM2otePto8k",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:3iJeNEnU9MuUqly514AWIf",
+   "name": "hatsurai",
+   "artist": "Masayo Koketsu",
+   "artists": [
+    "Masayo Koketsu",
+    "Nava Dunkelman"
+   ],
+   "album": "Veins of Rain",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2733bae1042560e73b2fb978000",
+   "release_date": "2026-02-20",
+   "duration_ms": 276506,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3iJeNEnU9MuUqly514AWIf",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:58VAQkb4T167G2gyXS8xWU",
+   "name": "Ouverture’25",
+   "artist": "Emna Mâaref",
+   "artists": [
+    "Emna Mâaref"
+   ],
+   "album": "Ama Lel Hawa",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273d8b93d43b843bb25d6f526f7",
+   "release_date": "2026-07-30",
+   "duration_ms": 302533,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/58VAQkb4T167G2gyXS8xWU",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:6f556VjMgwmljd2z06XyD3",
+   "name": "Ghost Bridge",
+   "artist": "Hour",
+   "artists": [
+    "Hour"
+   ],
+   "album": "Ghost Bridge",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2732ebd4f89f8abae34dfb73a21",
+   "release_date": "2026-10-09",
+   "duration_ms": 564554,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6f556VjMgwmljd2z06XyD3",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:5824U8bz8LnJR2Ang8th4j",
+   "name": "A Little Bit Of Blood",
+   "artist": "The Keening",
+   "artists": [
+    "The Keening"
+   ],
+   "album": "Devotion III – The King",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273524be96ece672fe21d752bcc",
+   "release_date": "2026-10-01",
+   "duration_ms": 426529,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5824U8bz8LnJR2Ang8th4j",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:5BSj485Xkwiv3SWI6JmRFL",
+   "name": "Cosmic Solitude",
+   "artist": "The Mimas Paradox",
+   "artists": [
+    "The Mimas Paradox"
+   ],
+   "album": "Resonance",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273ddf6c98207097e2d5f9c15d1",
+   "release_date": "2026-10-01",
+   "duration_ms": 302500,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5BSj485Xkwiv3SWI6JmRFL",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:5o7L5GoizocnEHfXMVFx2y",
+   "name": "Cold Remains",
+   "artist": "Ümlaut",
+   "artists": [
+    "Ümlaut"
+   ],
+   "album": "Listening from (the) Inside",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27307254835be3ae1d2fdf2d636",
+   "release_date": "2026-10-09",
+   "duration_ms": 384000,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5o7L5GoizocnEHfXMVFx2y",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:6nklk5dfHx1lg5SPWatlV6",
+   "name": "Aestesia",
+   "artist": "Arcane Allies",
+   "artists": [
+    "Arcane Allies"
+   ],
+   "album": "Aestesia",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2731084dbc377e034d45c7ecc15",
+   "release_date": "2026-10-06",
+   "duration_ms": 452605,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6nklk5dfHx1lg5SPWatlV6",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:08yQ3CQVWTKjFBUje8rYAt",
+   "name": "Symphony (feat. Mia Asano)",
+   "artist": "Scardust",
+   "artists": [
+    "Scardust",
+    "Mia Asano"
+   ],
+   "album": "Symphony (feat. Mia Asano)",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273dcfd457717b326789df59bf1",
+   "release_date": "2026-09-10",
+   "duration_ms": 225090,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/08yQ3CQVWTKjFBUje8rYAt",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:46vWgdKyzHy1wpvleZ2gzw",
+   "name": "Ready For The Grave",
+   "artist": "Early Moods",
+   "artists": [
+    "Early Moods"
+   ],
+   "album": "Ready For The Grave",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273354f15177d20ebfe88e3da13",
+   "release_date": "2026-09-18",
+   "duration_ms": 287666,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/46vWgdKyzHy1wpvleZ2gzw",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:6zfNJog5Ox7SbGz6fsG48O",
+   "name": "What Shall We Do Now",
+   "artist": "Thot",
+   "artists": [
+    "Thot"
+   ],
+   "album": "The Dungeon Tapes",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273bb1084cd1d1fa224a5960169",
+   "release_date": "2026-09-11",
+   "duration_ms": 256335,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6zfNJog5Ox7SbGz6fsG48O",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:2j7vXbUeLajsliBJqIqugE",
+   "name": "'Nduja No Kami",
+   "artist": "Apple Sauce",
+   "artists": [
+    "Apple Sauce",
+    "Jørgen Munkeby"
+   ],
+   "album": "'Nduja No Kami",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273def128c6091b9db1a18787dc",
+   "release_date": "2026-09-18",
+   "duration_ms": 200626,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2j7vXbUeLajsliBJqIqugE",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:3NeJlNkqGf1flYxp610puL",
+   "name": "Mantree II: Coma",
+   "artist": "Bigmoth",
+   "artists": [
+    "Bigmoth"
+   ],
+   "album": "Mantree II: Coma",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273bc1876719d3963eb00f4fc24",
+   "release_date": "2026-05-13",
+   "duration_ms": 279995,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3NeJlNkqGf1flYxp610puL",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:7551W5G8cNmuX26MwOGUcr",
+   "name": "Protection - Live at Hellfest 2022",
+   "artist": "Alcest",
+   "artists": [
+    "Alcest"
+   ],
+   "album": "Protection (Live at Hellfest 2022)",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2730c9d81cf26f5dd2954423b44",
+   "release_date": "2026-10-06",
+   "duration_ms": 375453,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7551W5G8cNmuX26MwOGUcr",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:7BPQ9fGJpBOrpZFQlL75O1",
+   "name": "Kain",
+   "artist": "Kolman & Calvert",
+   "artists": [
+    "Kolman & Calvert"
+   ],
+   "album": "Kain",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273dd20e77278b499ccba2cf18b",
+   "release_date": "2026-09-16",
+   "duration_ms": 314000,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7BPQ9fGJpBOrpZFQlL75O1",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:3iGHi4ygvx4WJs1WCW2ERw",
+   "name": "Molden",
+   "artist": "Ølyp",
+   "artists": [
+    "Ølyp"
+   ],
+   "album": "I(m)MORTAL",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2736aaeaf28972e6b8bdb95274a",
+   "release_date": "2026-09-25",
+   "duration_ms": 359253,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3iGHi4ygvx4WJs1WCW2ERw",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:4JFoF7zEoTU5FvGV3qpn7T",
+   "name": "Slightly All The Time",
+   "artist": "Soft Machine",
+   "artists": [
+    "Soft Machine"
+   ],
+   "album": "Third",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273c25d45a133ffc63dd4743b97",
+   "release_date": "1970-08-26",
+   "duration_ms": 1091800,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4JFoF7zEoTU5FvGV3qpn7T",
+   "lane": "",
+   "tag": ""
+  },
+  {
+   "uri": "spotify:track:0y1mSLkaqkXzFUShJEJgVE",
+   "name": "Trame Noire",
+   "artist": "Hypno5e",
+   "artists": [
+    "Hypno5e"
+   ],
+   "album": "Trame Noire",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2735b2d8cc3fb660972300b71c8",
+   "release_date": "2026-10-05",
+   "duration_ms": 595558,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0y1mSLkaqkXzFUShJEJgVE",
+   "lane": "",
+   "tag": ""
+  }
+ ]
+}

@@ -1,0 +1,11 @@
+---
+description: "- date: 2026-11-02"
+---
+- date: 2026-11-02
+- source: RareNoise
+- source_key: RareNoise
+- url: https://www.rarenoiserecords.com/releases/apophenian-bliss/
+- title: Apophenian Bliss | RareNoiseRecords
+- excerpt: Product by-artist line reads "by Red Kite"; page dated datePublished 2021-10-14 — a catalog title, not new 2026 release news.
+- tracks: []
+- note: No tracklist present on the product page; structured data shows "Artist: DATA NOT AVAILABLE". Not a 2026 release.

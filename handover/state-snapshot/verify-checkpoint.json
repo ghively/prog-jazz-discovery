@@ -1,0 +1,6349 @@
+{
+ "entries": {
+  "quivira|theturkfollowthewind|coreprog|totw|classicprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Quivira",
+    "track": "The Turk / Follow the Wind",
+    "album": "Quivira",
+    "uri": "spotify:track:5UZc8Hmpi6xPNWmvxJLNG7",
+    "lane": "core-prog",
+    "source": "TOTW",
+    "tag": "classic-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:38.316855+00:00"
+  },
+  "thesamueljacksonfive|temporaryhappinessrevival|fringe|totw|postrock|spotifytrack1q6agcnb5kmwvycgtgexi3": {
+   "status": "verified",
+   "record": {
+    "artist": "The Samuel Jackson Five",
+    "track": "Temporary Happiness Revival",
+    "album": "Temporary Happiness Revival",
+    "uri": "spotify:track:1q6aGcnb5kmWVYcgtGeXi3",
+    "lane": "fringe",
+    "source": "TOTW",
+    "tag": "post-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:38.804505+00:00"
+  },
+  "ditchthedemon|meathoney|fringe|totw|psychprog|spotifytrack3lqmncq6dhagj1kqhiaqbj": {
+   "status": "verified",
+   "record": {
+    "artist": "Ditch the Demon",
+    "track": "Meat Honey",
+    "album": "Meat Honey",
+    "uri": "spotify:track:3LqMNCq6dHAgj1KqHiaqbj",
+    "lane": "fringe",
+    "source": "TOTW",
+    "tag": "psych-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:39.042077+00:00"
+  },
+  "hopsydian|heavenly|coreprog|progspace|melodicprog|spotifytrack6lgbd5vt02p2egzufc4x6c": {
+   "status": "verified",
+   "record": {
+    "artist": "Hopsydian",
+    "track": "HEAVENLY",
+    "album": "A Graceful Sin",
+    "uri": "spotify:track:6lgbD5vT02P2eGzufC4X6c",
+    "lane": "core-prog",
+    "source": "Progspace",
+    "tag": "melodic-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:39.347174+00:00"
+  },
+  "thefiercethedead|the1234|coreprog|tpm|postprog|spotifytrack2jwyozgyndbqdiyl2topma": {
+   "status": "verified",
+   "record": {
+    "artist": "The Fierce & the Dead",
+    "track": "The 1234",
+    "album": "Regional Theatre",
+    "uri": "spotify:track:2jWyozgYnDbQdiYl2Topma",
+    "lane": "core-prog",
+    "source": "TPM",
+    "tag": "post-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:39.864540+00:00"
+  },
+  "builtforthefuture|theempirestate|coreprog|tpm|progmetal|spotifytrack1wvqtkeiy37viebtez17wa": {
+   "status": "verified",
+   "record": {
+    "artist": "Built for the Future",
+    "track": "The Empire State",
+    "album": "2084 Empire",
+    "uri": "spotify:track:1wvqTKEiY37viebTez17Wa",
+    "lane": "core-prog",
+    "source": "TPM",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:40.152144+00:00"
+  },
+  "artificialastronaut|theverminandthevirtue|coreprog|tpm|popprog|spotifytrack5avqpch51vkpmyshognwen": {
+   "status": "verified",
+   "record": {
+    "artist": "Artificial Astronaut",
+    "track": "The Vermin and The Virtue",
+    "album": "When The Familiar Ends",
+    "uri": "spotify:track:5AvQPcH51VkPMYShOgnWEN",
+    "lane": "core-prog",
+    "source": "TPM",
+    "tag": "pop-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:40.740836+00:00"
+  },
+  "marceline|ill|coreprog|subway|crossoverprog|spotifytrack1ysioae65uot2vuyew0svi": {
+   "status": "verified",
+   "record": {
+    "artist": "Marceline",
+    "track": "ILL",
+    "album": "In Spite of Time",
+    "uri": "spotify:track:1YsIOaE65UOT2vUYeW0svi",
+    "lane": "core-prog",
+    "source": "Subway",
+    "tag": "crossover-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:41.181527+00:00"
+  },
+  "djurutau|ornitofagia|coreprog|subway|avantprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "DJ URUTAU",
+    "track": "MC Uirapuru",
+    "album": "Ornitofagia",
+    "uri": "spotify:track:5MxCaceNSrQiTCKEz3dhQT",
+    "lane": "core-prog",
+    "source": "Subway",
+    "tag": "avant-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:41.640129+00:00"
+  },
+  "hubris|whiteshores|coreprog|acl|postprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "hubris.",
+    "track": "Death",
+    "album": "White Shores",
+    "uri": "spotify:track:7LAr61uicUhPTs8JRcgbsJ",
+    "lane": "core-prog",
+    "source": "ACL",
+    "tag": "post-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:42.158360+00:00"
+  },
+  "stbarbe|shoal|jazzfusion|tpa|mathjazz|spotifytrack2jksp66gocm0fjkehuz6yd": {
+   "status": "verified",
+   "record": {
+    "artist": "St. Barbe",
+    "track": "Shoal",
+    "album": "Shoal",
+    "uri": "spotify:track:2jKsP66gOCm0FJKEhuZ6yd",
+    "lane": "jazz-fusion",
+    "source": "TPA",
+    "tag": "math-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:42.510061+00:00"
+  },
+  "irenearanda|maythegamesbegin|jazzfusion|fjc|preparedpiano|spotifytrack0cuqswhvd1pja0uewmexjj": {
+   "status": "verified",
+   "record": {
+    "artist": "Irene Aranda",
+    "track": "May the games begin",
+    "album": "MAY",
+    "uri": "spotify:track:0CUQSWHVD1Pja0uEWmEXJj",
+    "lane": "jazz-fusion",
+    "source": "FJC",
+    "tag": "prepared-piano",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:42.770836+00:00"
+  },
+  "believe|naturesgod|fringe|fjc|freejazz|spotifytrack4sjt8tgb4qaydablbmn0im": {
+   "status": "verified",
+   "record": {
+    "artist": "Believe",
+    "track": "Nature's God",
+    "album": "Nature's God",
+    "uri": "spotify:track:4sjT8tgB4qaYdablbmn0im",
+    "lane": "fringe",
+    "source": "FJC",
+    "tag": "free-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:43.032861+00:00"
+  },
+  "kolm|entheotheosis|coreprog|reserve|avantprog|spotifytrack5qreih9vmdvs0umddcueqf": {
+   "status": "verified",
+   "record": {
+    "artist": "Kolm",
+    "track": "Entheotheosis",
+    "album": "Umbra",
+    "uri": "spotify:track:5QReIH9VMDvs0UMDDCUeqf",
+    "lane": "core-prog",
+    "source": "reserve",
+    "tag": "avant-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:43.317615+00:00"
+  },
+  "cryinglaughing|ricemeat|jazzfusion|acl|jazzfunk|spotifytrack1qswzl8umcrxrhgifkrerx": {
+   "status": "verified",
+   "record": {
+    "artist": "Crying Laughing",
+    "track": "Ricemeat",
+    "album": "Ricemeat",
+    "uri": "spotify:track:1qswZl8uMCrxRhGIFKreRx",
+    "lane": "jazz-fusion",
+    "source": "ACL",
+    "tag": "jazz-funk",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:43.671369+00:00"
+  },
+  "avsunset|thecheerleadingelite|fringe|acl|postrock|spotifytrack06fndtimfnyeljxlrnr8mr": {
+   "status": "verified",
+   "record": {
+    "artist": "AV Sunset",
+    "track": "The Cheerleading Elite",
+    "album": "The Cheerleading Elite",
+    "uri": "spotify:track:06fNdTImfNYELjxlrnr8Mr",
+    "lane": "fringe",
+    "source": "ACL",
+    "tag": "post-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:43.911411+00:00"
+  },
+  "walakos|sapphire|wildcard|acl|electronic|spotifytrack0oidcpdefiy4qnihnrbplf": {
+   "status": "verified",
+   "record": {
+    "artist": "walakos",
+    "track": "Sapphire",
+    "album": "Baseline Distortion",
+    "uri": "spotify:track:0oiDCPDeFiY4QnihnrbplF",
+    "lane": "wildcard",
+    "source": "ACL",
+    "tag": "electronic",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:44.209742+00:00"
+  },
+  "todieonice|panoramicadegliabissi|jazzfusion|arcticdrones|nujazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "To Die On Ice",
+    "track": "BACCANALE",
+    "album": "PANORAMICA DEGLI ABISSI",
+    "uri": "spotify:track:1Vseh9OV3UGBlIzP1KpazM",
+    "lane": "jazz-fusion",
+    "source": "ArcticDrones",
+    "tag": "nu-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:44.991762+00:00"
+  },
+  "lobodelhombre|tiemblatierra|fringe|progrockjournal|heavypsych|spotifytrack6fbsd6grnljfttgu4drdtq": {
+   "status": "verified",
+   "record": {
+    "artist": "Lobo Del Hombre",
+    "track": "Tiemblatierra",
+    "album": "KYHYJE",
+    "uri": "spotify:track:6FBSd6grNLJftTGU4dRdTQ",
+    "lane": "fringe",
+    "source": "ProgRockJournal",
+    "tag": "heavy-psych",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:45.232520+00:00"
+  },
+  "teonanacatl|tloquenahuaque|fringe|progrockjournal|psychprog|spotifytrack7upkn9u3d1tvc7ympvvxgg": {
+   "status": "verified",
+   "record": {
+    "artist": "Teonanacatl",
+    "track": "Tloque Nahuaque",
+    "album": "Tloque Nahuaque",
+    "uri": "spotify:track:7uPkN9U3D1tvC7ymPvvxGG",
+    "lane": "fringe",
+    "source": "ProgRockJournal",
+    "tag": "psych-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:45.539795+00:00"
+  },
+  "papangu|celestial|archive|progrockjournal|avantfusion|": {
+   "status": "verified",
+   "record": {
+    "artist": "Papangu",
+    "track": "Colosso",
+    "album": "Celestial",
+    "uri": "spotify:track:7n0y9YG8XWZ1I9pgZkfRku",
+    "lane": "archive",
+    "source": "ProgRockJournal",
+    "tag": "avant-fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:46.065315+00:00"
+  },
+  "sistemasinestables|ventus|scene|bandcamp|progrock|spotifytrack2mab84nqwxwetppx2douks": {
+   "status": "verified",
+   "record": {
+    "artist": "Sistemas Inestables",
+    "track": "Ventus",
+    "album": "Vestigium",
+    "uri": "spotify:track:2MaB84nqWxwEtPPX2dOUkS",
+    "lane": "scene",
+    "source": "Bandcamp",
+    "tag": "prog-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:46.301357+00:00"
+  },
+  "trig\u00e9mino|correhaciatuvida|scene|progrockjournal|symphonicprog|spotifytrack47lig5qo2bdc9h4kvhire4": {
+   "status": "verified",
+   "record": {
+    "artist": "Trig\u00e9mino",
+    "track": "Corre hacia tu vida",
+    "album": "Corre hacia tu vida",
+    "uri": "spotify:track:47lig5qO2BdC9h4kvhiRe4",
+    "lane": "scene",
+    "source": "ProgRockJournal",
+    "tag": "symphonic-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:46.557393+00:00"
+  },
+  "florazar|laspalabras|scene|progrockjournal|atmosphericprog|spotifytrack5rytux9ksp15e832hr7wxy": {
+   "status": "verified",
+   "record": {
+    "artist": "Florazar",
+    "track": "Las Palabras",
+    "album": "La Tension Entre",
+    "uri": "spotify:track:5RYTux9Ksp15E832Hr7WXY",
+    "lane": "scene",
+    "source": "ProgRockJournal",
+    "tag": "atmospheric-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:47.005156+00:00"
+  },
+  "cherc\u00e1n|pareidolia|scene|progrockjournal|avantfusion|spotifytrack2cgbnhd25qrxqskg87kdgg": {
+   "status": "verified",
+   "record": {
+    "artist": "Cherc\u00e1n",
+    "track": "Pareidolia",
+    "album": "Pareidolia",
+    "uri": "spotify:track:2CGbNHD25QrxqSKg87Kdgg",
+    "lane": "scene",
+    "source": "ProgRockJournal",
+    "tag": "avant-fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:47.248941+00:00"
+  },
+  "odiseatangoxxii|odaaviolenciarivas|jazzfusion|progrockjournal|tangofusion|spotifytrack2aifsni2hvt7tpvwaccacu": {
+   "status": "verified",
+   "record": {
+    "artist": "Odisea Tango XXII",
+    "track": "Oda a Violencia Rivas",
+    "album": "Y Nosotros lo Hemos Matado",
+    "uri": "spotify:track:2aiFSnI2HvT7tpVWaCCAcU",
+    "lane": "jazz-fusion",
+    "source": "ProgRockJournal",
+    "tag": "tango-fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:47.579865+00:00"
+  },
+  "camilanebbia|drivingthroughfloodwater|fringe|allaboutjazz|freeimprov|spotifytrack7j9z7ujgfickzqbdyzpu1i": {
+   "status": "verified",
+   "record": {
+    "artist": "Camila Nebbia",
+    "track": "Driving Through Flood Water",
+    "album": "a reflection distorts over water",
+    "uri": "spotify:track:7J9z7ujGFICKZQbDYZPu1i",
+    "lane": "fringe",
+    "source": "AllAboutJazz",
+    "tag": "free-improv",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:47.944410+00:00"
+  },
+  "dilesquenomematen|nome|wildcard|earmilk|avantrock|spotifytrack0p4ntupzcnx5yxdvz2szww": {
+   "status": "verified",
+   "record": {
+    "artist": "Diles que no me maten",
+    "track": "No me",
+    "album": "Escrito en agua",
+    "uri": "spotify:track:0P4ntUPzcNX5YxDvZ2sZWw",
+    "lane": "wildcard",
+    "source": "EARMILK",
+    "tag": "avant-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:48.237251+00:00"
+  },
+  "shwesmo|digitalelephants|jazzfusion|reserve|jazztronica|spotifytrack2rimozmeocd9kwtlgdvaxi": {
+   "status": "verified",
+   "record": {
+    "artist": "Shwesmo",
+    "track": "Digital Elephants",
+    "album": "Binary Farm",
+    "uri": "spotify:track:2rIMoZmeocD9kwTLGdvaxi",
+    "lane": "jazz-fusion",
+    "source": "reserve",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:48.518382+00:00"
+  },
+  "shabti|ambrosiaandlambsblood|coreprog|subway|psychprog|spotifytrack1ymbpzcx4oqev4kiia0hq3": {
+   "status": "verified",
+   "record": {
+    "artist": "Shabti",
+    "track": "Ambrosia and Lamb\u2019s Blood",
+    "album": "Haze, Cacophony, and White Light",
+    "uri": "spotify:track:1ymbpzCx4oQeV4kiiA0HQ3",
+    "lane": "core-prog",
+    "source": "Subway",
+    "tag": "psych-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:48.785651+00:00"
+  },
+  "glorious70mm|theexperienceofnonexistence|fringe|postrock|postrock|spotifytrack6uoyeyqqzdnuweqthgbkee": {
+   "status": "verified",
+   "record": {
+    "artist": "Glorious 70mm",
+    "track": "The Experience of Nonexistence",
+    "album": "Death Is for Mortals No Longer an Evil, But a Blessing",
+    "uri": "spotify:track:6UOyEYQqZDNUWeqThGbKEe",
+    "lane": "fringe",
+    "source": "postrock",
+    "tag": "post-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:49.136123+00:00"
+  },
+  "hour|ghostbridge|fringe|postrock|chamberrock|spotifytrack2bayxqjq7lhi5vy39mql9r": {
+   "status": "verified",
+   "record": {
+    "artist": "Hour",
+    "track": "Ghost Bridge",
+    "album": "Ghost Bridge",
+    "uri": "spotify:track:2BaYxqJq7LHi5VY39MqL9R",
+    "lane": "fringe",
+    "source": "postrock",
+    "tag": "chamber-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:49.428466+00:00"
+  },
+  "bluelake|routine|fringe|postrock|moderncomposition|spotifytrack0snkdq3q14e0p3hpgrh2rl": {
+   "status": "verified",
+   "record": {
+    "artist": "Blue Lake",
+    "track": "Routine I",
+    "album": "Routine I",
+    "uri": "spotify:track:0Snkdq3Q14e0p3HPGRh2rL",
+    "lane": "fringe",
+    "source": "postrock",
+    "tag": "modern-composition",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:39:49.857824+00:00"
+  },
+  "\u00f8lyp|molden|coreprog|totw|progmetal|spotifytrack4dvegzsdh8pjqlo4jahh1b": {
+   "status": "verified",
+   "record": {
+    "artist": "\u00d8lyp",
+    "track": "Molden",
+    "album": "Molden",
+    "uri": "spotify:track:4DveGzSdH8PjQlO4jaHh1B",
+    "lane": "core-prog",
+    "source": "TOTW",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-15T15:40:00.657376+00:00"
+  },
+  "crystalthrone|electricalsavior|coreprog|progrockjournal|progmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Crystal Throne",
+    "track": "Electrical Savior",
+    "album": "Electrical Savior",
+    "uri": "spotify:track:0a7Oeh4He5d4KN6LAeK98U",
+    "lane": "core-prog",
+    "source": "ProgRockJournal",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:25:49.038280+00:00"
+  },
+  "endofabyss|soundofsoulsingleedit|coreprog|progrockjournal|progmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "End Of Abyss",
+    "track": "Sound of Soul - Single Edit",
+    "album": "Sound of Soul",
+    "uri": "spotify:track:7ufC5gSxPz7oSm6QsAoDvI",
+    "lane": "core-prog",
+    "source": "ProgRockJournal",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:25:49.600986+00:00"
+  },
+  "seed|deluded|coreprog|progrockjournal|classicprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Seed",
+    "track": "Deluded",
+    "album": "Illuso",
+    "uri": "spotify:track:0tEy3eFIbZoixosoNyFeXV",
+    "lane": "core-prog",
+    "source": "ProgRockJournal",
+    "tag": "classic-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:25:50.080983+00:00"
+  },
+  "signalmeridian|thelastresort|coreprog|progrockjournal|classicprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Signal Meridian",
+    "track": "The Last Resort",
+    "album": "The Last Resort",
+    "uri": "spotify:track:74sGr91cCTExwCoOMGCIX4",
+    "lane": "core-prog",
+    "source": "ProgRockJournal",
+    "tag": "classic-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:25:50.591272+00:00"
+  },
+  "dunes|velvet|coreprog|progrockjournal|stonerprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Dunes",
+    "track": "Velvet",
+    "album": "Velvet",
+    "uri": "spotify:track:7vwYb1PAQWgMjj0nuHdTJf",
+    "lane": "core-prog",
+    "source": "ProgRockJournal",
+    "tag": "stoner-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:25:52.716021+00:00"
+  },
+  "todieonice|baccanale|jazzfusion|arcticdrones|avantprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "TO DIE ON ICE",
+    "track": "BACCANALE",
+    "album": "BACCANALE",
+    "uri": "spotify:track:1nGrG9RRzLNgOD3iaCgVIU",
+    "lane": "jazz-fusion",
+    "source": "ArcticDrones",
+    "tag": "avant-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:25:54.612866+00:00"
+  },
+  "shalosh|onceuponamelody|jazzfusion|allaboutjazz|pianotrio|": {
+   "status": "verified",
+   "record": {
+    "artist": "Shalosh",
+    "track": "Once Upon a Melody",
+    "album": "What We Are Made Of",
+    "uri": "spotify:track:0y8q4NNuPRmvK5TgnCoSom",
+    "lane": "jazz-fusion",
+    "source": "AllAboutJazz",
+    "tag": "piano-trio",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:25:55.119590+00:00"
+  },
+  "sasishalom|idob|jazzfusion|allaboutjazz|modernjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Sasi Shalom",
+    "track": "Idob",
+    "album": "Idob",
+    "uri": "spotify:track:6wl7VgpiktlBajMANgBMos",
+    "lane": "jazz-fusion",
+    "source": "AllAboutJazz",
+    "tag": "modern-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:25:55.755708+00:00"
+  },
+  "danpugachnonet|sleighride|jazzfusion|allaboutjazz|largeensemble|": {
+   "status": "verified",
+   "record": {
+    "artist": "Dan Pugach Nonet",
+    "track": "Sleigh Ride",
+    "album": "Sleigh Ride",
+    "uri": "spotify:track:5s1HCAMaeSPoIthDe5ss8y",
+    "lane": "jazz-fusion",
+    "source": "AllAboutJazz",
+    "tag": "large-ensemble",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:25:56.316884+00:00"
+  },
+  "yonatangat|easttowest|jazzfusion|bandcamp|experimentalguitar|": {
+   "status": "verified",
+   "record": {
+    "artist": "Yonatan Gat",
+    "track": "East to West",
+    "album": "Director",
+    "uri": "spotify:track:6mpFqyS2axCFlNfaHIHFOZ",
+    "lane": "jazz-fusion",
+    "source": "Bandcamp",
+    "tag": "experimental-guitar",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:25:57.215692+00:00"
+  },
+  "oru\u00e3|maldi\u00e7\u00e3o20162026|fringe|earmilk|krautpsych|": {
+   "status": "verified",
+   "record": {
+    "artist": "Oru\u00e3",
+    "track": "Maldi\u00e7\u00e3o - 2016-2026",
+    "album": "Maldi\u00e7\u00e3o (2016-2026)",
+    "uri": "spotify:track:4JC6fQW44qSu2vMsoUhCDg",
+    "lane": "fringe",
+    "source": "EARMILK",
+    "tag": "kraut-psych",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:25:58.215146+00:00"
+  },
+  "bluelake|routinei|fringe|postrock|moderncomposition|": {
+   "status": "verified",
+   "record": {
+    "artist": "Blue Lake",
+    "track": "Routine I",
+    "album": "Mornings with Rita",
+    "uri": "spotify:track:6nAFuB7oETh8jeyxCyZU8z",
+    "lane": "fringe",
+    "source": "postrock",
+    "tag": "modern-composition",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:25:59.094860+00:00"
+  },
+  "moonmother|worldinaglassjar|fringe|arcticdrones|postrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Moon Mother",
+    "track": "World in a Glass Jar",
+    "album": "Meadowlands",
+    "uri": "spotify:track:6n1Vuf1eaqjXKR50Ss9ElD",
+    "lane": "fringe",
+    "source": "ArcticDrones",
+    "tag": "post-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:26:00.509161+00:00"
+  },
+  "holliekenniff|lovelightnesslightversion|fringe|arcticdrones|ambient|": {
+   "status": "verified",
+   "record": {
+    "artist": "Hollie Kenniff",
+    "track": "Love, Lightness - Light Version",
+    "album": "For Those Who Stay",
+    "uri": "spotify:track:2Oi2S0p6YncaULK8enJOFg",
+    "lane": "fringe",
+    "source": "ArcticDrones",
+    "tag": "ambient",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:26:01.129199+00:00"
+  },
+  "macromicro|deempty|fringe|arcticdrones|idmpostrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Macro/micro",
+    "track": "De-empty",
+    "album": "A.fter I.ntelligence",
+    "uri": "spotify:track:3ua4LXWDCwUDuj5kMVWOEL",
+    "lane": "fringe",
+    "source": "ArcticDrones",
+    "tag": "idm-postrock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:26:01.673320+00:00"
+  },
+  "softvein|livinginliminalspaces|fringe|earmilk|shoegaze|": {
+   "status": "verified",
+   "record": {
+    "artist": "SOFT VEIN",
+    "track": "Living in Liminal Spaces",
+    "album": "All We've Known of Heaven",
+    "uri": "spotify:track:3kHdwhEfht1uRmcYbgTzfb",
+    "lane": "fringe",
+    "source": "EARMILK",
+    "tag": "shoegaze",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:26:02.299145+00:00"
+  },
+  "spacetactular|lumae|fringe|bandcamp|electronic|": {
+   "status": "verified",
+   "record": {
+    "artist": "Spacetactular",
+    "track": "Lumae",
+    "album": "Lumae",
+    "uri": "spotify:track:35HOFnE9926iC18GqMiDlr",
+    "lane": "fringe",
+    "source": "Bandcamp",
+    "tag": "electronic",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:26:02.983629+00:00"
+  },
+  "urielherman|fantasy|scene|jazzwise|israelijazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Uriel Herman",
+    "track": "Fantasy",
+    "album": "Different Eyes",
+    "uri": "spotify:track:5elfbMw1duZUaXwrTwGJO8",
+    "lane": "scene",
+    "source": "Jazzwise",
+    "tag": "israeli-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:26:04.027494+00:00"
+  },
+  "sefizisling|brothersbenoremix|scene|allaboutjazz|israelijazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Sefi Zisling",
+    "track": "Brothers - Beno Remix",
+    "album": "Brothers (Beno Edit / Remix)",
+    "uri": "spotify:track:080D9CKASKmJx8dvgrkXYW",
+    "lane": "scene",
+    "source": "AllAboutJazz",
+    "tag": "israeli-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:26:04.698497+00:00"
+  },
+  "rejoicer|atravelinglight|scene|bandcamp|israelijazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Rejoicer",
+    "track": "A Traveling Light",
+    "album": "California Space Craft",
+    "uri": "spotify:track:3cntzPV6ymDoEOC3qQA3Se",
+    "lane": "scene",
+    "source": "Bandcamp",
+    "tag": "israeli-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:26:05.404273+00:00"
+  },
+  "orkantor|escapefromsnakeisland|scene|bandcamp|israelijazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Or Kantor",
+    "track": "Escape from Snake Island",
+    "album": "Snake Island",
+    "uri": "spotify:track:2SCcdtlvpJunqnLnsspCeu",
+    "lane": "scene",
+    "source": "Bandcamp",
+    "tag": "israeli-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:26:06.123504+00:00"
+  },
+  "teamdokus|onthewaydownalt|archive|progrockjournal|archivalprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Team Dokus",
+    "track": "On the Way Down - Alt.",
+    "album": "Team Dokus",
+    "uri": "spotify:track:1GtLXnvdBqvhCIZMTjg1mz",
+    "lane": "archive",
+    "source": "ProgRockJournal",
+    "tag": "archival-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:26:06.892871+00:00"
+  },
+  "assiftsahar|onecymbole|archive|allaboutjazz|israelifreejazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Assif Tsahar",
+    "track": "One Cymbole",
+    "album": "Cries of Disillusion",
+    "uri": "spotify:track:3dFdLh2t0AxP9dIevv4om4",
+    "lane": "archive",
+    "source": "AllAboutJazz",
+    "tag": "israeli-freejazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:26:07.486371+00:00"
+  },
+  "luiztoffoli|theraven|wildcard|progrockjournal|horrorprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Luiz Toffoli",
+    "track": "Shadows of a Man",
+    "album": "The Raven",
+    "uri": "spotify:track:71PYAprySf99uUnYmUfr3T",
+    "lane": "wildcard",
+    "source": "ProgRockJournal",
+    "tag": "horror-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:26:07.997536+00:00"
+  },
+  "marbin|israelijazz|wildcard|theprogreport|progjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Marbin",
+    "track": "Israeli Jazz",
+    "album": "Israeli Jazz",
+    "uri": "spotify:track:4fPUc97yDXTYcA9qnJuDh7",
+    "lane": "wildcard",
+    "source": "TheProgReport",
+    "tag": "prog-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:26:08.586630+00:00"
+  },
+  "templefang|harvestangel|coreprog|progspace|stonerrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Temple Fang",
+    "track": "Harvest Angel",
+    "album": "Lifted from the Wind",
+    "uri": "spotify:track:75IuJ5mhcPjKzMcrwCwuVY",
+    "lane": "core-prog",
+    "source": "Progspace",
+    "tag": "stoner-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:29:15.442066+00:00"
+  },
+  "groscoeur|euphorie|fringe|progspace|postpunk|": {
+   "status": "verified",
+   "record": {
+    "artist": "GROS COEUR",
+    "track": "Euphorie",
+    "album": "Vague Sc\u00e9l\u00e9rate",
+    "uri": "spotify:track:2SPwgQ7lyEuNs6OWioSjM2",
+    "lane": "fringe",
+    "source": "Progspace",
+    "tag": "post-punk",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:29:16.054944+00:00"
+  },
+  "sofitones|abovethecity|fringe|bandcamp|electronic|": {
+   "status": "verified",
+   "record": {
+    "artist": "Sofi Tones",
+    "track": "Above the City",
+    "album": "Above the City",
+    "uri": "spotify:track:6zV7p2EfQI4KaJHhcKhPso",
+    "lane": "fringe",
+    "source": "Bandcamp",
+    "tag": "electronic",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:29:16.597760+00:00"
+  },
+  "elilevin|hayom|jazzfusion|jazzwise|israelijazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Eli Levin",
+    "track": "Hayom",
+    "album": "Hayom",
+    "uri": "spotify:track:4tt42ehqWDISMVJ50OJ2Ow",
+    "lane": "jazz-fusion",
+    "source": "Jazzwise",
+    "tag": "israeli-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:29:17.249400+00:00"
+  },
+  "benaylon|samadom|fringe|bandcamp|worldfusion|": {
+   "status": "verified",
+   "record": {
+    "artist": "Ben Aylon",
+    "track": "Sama Dom",
+    "album": "AIR SENEGAL",
+    "uri": "spotify:track:5T9FuQnjR2VMqE7g2frh8z",
+    "lane": "fringe",
+    "source": "Bandcamp",
+    "tag": "world-fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:29:17.814919+00:00"
+  },
+  "yazzahmed|forestbathing|jazzfusion|jazzwise|arabicjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Yazz Ahmed",
+    "track": "Forest Bathing \u68ee\u6797\u6d74",
+    "album": "Shinrin Yoku",
+    "uri": "spotify:track:4VphI9dm5VEwzBpl7gC5m5",
+    "lane": "jazz-fusion",
+    "source": "Jazzwise",
+    "tag": "arabic-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:29:18.400162+00:00"
+  },
+  "itamarborochov|nigun|jazzfusion|jazzwise|israelijazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Itamar Borochov",
+    "track": "Nigun",
+    "album": "Nigun",
+    "uri": "spotify:track:2RYWPwWOUQ1MpfSmnFeVwY",
+    "lane": "jazz-fusion",
+    "source": "Jazzwise",
+    "tag": "israeli-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:29:18.965476+00:00"
+  },
+  "omrimor|movementtwelvelament|jazzfusion|jazzwise|israelijazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Omri Mor",
+    "track": "Movement Twelve - Lament",
+    "album": "Melodies Of Light",
+    "uri": "spotify:track:08ZJjhxv5q4WV1BKJ5sevc",
+    "lane": "jazz-fusion",
+    "source": "Jazzwise",
+    "tag": "israeli-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:29:19.496349+00:00"
+  },
+  "asafsirkis|dream|jazzfusion|jazzwise|jazzdrums|": {
+   "status": "verified",
+   "record": {
+    "artist": "Asaf Sirkis",
+    "track": "Dream",
+    "album": "The Monk",
+    "uri": "spotify:track:7yeptms13BcYZULsy0bbl2",
+    "lane": "jazz-fusion",
+    "source": "Jazzwise",
+    "tag": "jazz-drums",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:29:20.408202+00:00"
+  },
+  "gerardonu\u00f1ez|estela|jazzfusion|jazzwise|flamencofusion|": {
+   "status": "verified",
+   "record": {
+    "artist": "Gerardo Nu\u00f1ez",
+    "track": "Estela",
+    "album": "Estela",
+    "uri": "spotify:track:7h38c40tFe2HvwTw8yzA54",
+    "lane": "jazz-fusion",
+    "source": "Jazzwise",
+    "tag": "flamenco-fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:29:21.292760+00:00"
+  },
+  "liminalcurrents|softhorizon|fringe|bandcamp|ambient|": {
+   "status": "verified",
+   "record": {
+    "artist": "Liminal Currents",
+    "track": "Soft Horizon",
+    "album": "Soft Horizon",
+    "uri": "spotify:track:38WEDiWa4F5UUj7wcQuNxW",
+    "lane": "fringe",
+    "source": "Bandcamp",
+    "tag": "ambient",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:29:21.852797+00:00"
+  },
+  "buddhaboyakabodhi|yourmajesty|fringe|earmilk|ambientpop|": {
+   "status": "verified",
+   "record": {
+    "artist": "Buddha Boy aka Bodhi",
+    "track": "Your Majesty",
+    "album": "33 GLIMPSES OF THE ETERNAL",
+    "uri": "spotify:track:41ZCsPg4tsD8cvOOYJPiON",
+    "lane": "fringe",
+    "source": "EARMILK",
+    "tag": "ambient-pop",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:29:52.059624+00:00"
+  },
+  "sefizisling|brothersbenoremix|scene|jazztimes|israelijazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Sefi Zisling",
+    "track": "Brothers - Beno Remix",
+    "album": "Brothers (Beno Edit / Remix)",
+    "uri": "spotify:track:080D9CKASKmJx8dvgrkXYW",
+    "lane": "scene",
+    "source": "JazzTimes",
+    "tag": "israeli-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:30:42.097055+00:00"
+  },
+  "ibrahimmaalouf|zajal|jazzfusion|jazzwise|arabicjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Ibrahim Maalouf",
+    "track": "Zajal",
+    "album": "Trumpets of Michel-Ange",
+    "uri": "spotify:track:12diTcbnK9qfb6UYwYsFww",
+    "lane": "jazz-fusion",
+    "source": "Jazzwise",
+    "tag": "arabic-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:30:43.116588+00:00"
+  },
+  "mulatuastatke|tezeta|archive|jazztimes|ethiojazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Mulatu Astatke",
+    "track": "Tezeta",
+    "album": "New York - Addis - London: The Story of Ethio Jazz 1965-1975",
+    "uri": "spotify:track:7JPNvoMjoIXkTDAMx9Aajj",
+    "lane": "archive",
+    "source": "JazzTimes",
+    "tag": "ethio-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-17T04:30:43.761029+00:00"
+  },
+  "sebastianhardie|fourmomentspt4everythingisreal|archive|editorial|symphonicprog|spotifytrack32udx1hvkjxdvbp0msfmpx": {
+   "status": "verified",
+   "record": {
+    "artist": "Sebastian Hardie",
+    "track": "Four Moments Pt.4 - Everything Is Real",
+    "album": "Four Moments",
+    "uri": "spotify:track:32UDX1hVkjXdvBp0MSFMPx",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "symphonic-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:00.024389+00:00"
+  },
+  "cybotron|arrakis|archive|editorial|protosynthprog|spotifytrack0nunzqzcniuoh9pjh1xpz5": {
+   "status": "verified",
+   "record": {
+    "artist": "Cybotron",
+    "track": "Arrakis",
+    "album": "Cybotron",
+    "uri": "spotify:track:0NunZqZCnIUoh9PjH1xPz5",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "proto-synth-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:00.896996+00:00"
+  },
+  "welostthesea|thelastdiveofdavidshaw|fringe|editorial|postmetal|spotifytrack76xdrgiaiaw1b4iweomene": {
+   "status": "verified",
+   "record": {
+    "artist": "We Lost The Sea",
+    "track": "The Last Dive of David Shaw",
+    "album": "Departure Songs",
+    "uri": "spotify:track:76XDrgiAIAW1b4iweoMene",
+    "lane": "fringe",
+    "source": "editorial",
+    "tag": "post-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:01.836717+00:00"
+  },
+  "sleepmakeswaves|madeofbreathonly|fringe|editorial|postrock|spotifytrack2hqnf6umyu2ojbajuepruf": {
+   "status": "verified",
+   "record": {
+    "artist": "sleepmakeswaves",
+    "track": "Made of Breath Only",
+    "album": "Made of Breath Only",
+    "uri": "spotify:track:2Hqnf6UMYU2oJBAjuePRuf",
+    "lane": "fringe",
+    "source": "editorial",
+    "tag": "post-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:02.408954+00:00"
+  },
+  "jakob|malachite|fringe|editorial|postrock|spotifytrack7iygmspuj1ibnsdvac3eh1": {
+   "status": "verified",
+   "record": {
+    "artist": "Jakob",
+    "track": "Malachite",
+    "album": "Solace",
+    "uri": "spotify:track:7IygmspUj1IbnsDvAC3eh1",
+    "lane": "fringe",
+    "source": "editorial",
+    "tag": "post-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:03.063649+00:00"
+  },
+  "kerretta|shepherdsthread|fringe|editorial|postmetal|spotifytrack0cfluz6uezpm6lh1iei43u": {
+   "status": "verified",
+   "record": {
+    "artist": "Kerretta",
+    "track": "Shepherds Thread",
+    "album": "Saansilo",
+    "uri": "spotify:track:0cFlUZ6uEZPM6Lh1iEi43u",
+    "lane": "fringe",
+    "source": "editorial",
+    "tag": "post-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:03.608214+00:00"
+  },
+  "myelemanzanza|twochordsthetruth|jazzfusion|editorial|jazzfunk|spotifytrack4ow3llriqcbp9pbt5vtvvs": {
+   "status": "verified",
+   "record": {
+    "artist": "Myele Manzanza",
+    "track": "Two Chords & the Truth",
+    "album": "Crisis & Opportunity, Vol. 2 - Peaks",
+    "uri": "spotify:track:4Ow3llRiqcBP9pbT5vtVVs",
+    "lane": "jazz-fusion",
+    "source": "editorial",
+    "tag": "jazz-funk",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:03.965275+00:00"
+  },
+  "avantdalebowlingclub|friends|scene|editorial|jazzrap|spotifytrack6lazse1klc3oqvnlri0dnk": {
+   "status": "verified",
+   "record": {
+    "artist": "Avantdale Bowling Club",
+    "track": "F(r)iends",
+    "album": "Avantdale Bowling Club",
+    "uri": "spotify:track:6LAZSE1klc3OQVNlrI0dnk",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "jazz-rap",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:04.495049+00:00"
+  },
+  "barneymcall|preciousenergyhomagetoleonthomasandpharoahsanders|jazzfusion|editorial|spiritualjazz|spotifytrack1pgvesw2t3tyqmbzvkd2w4": {
+   "status": "verified",
+   "record": {
+    "artist": "Barney McAll",
+    "track": "Precious Energy - Homage to Leon Thomas and Pharoah Sanders",
+    "album": "An Extra Celestial Christmas",
+    "uri": "spotify:track:1pGvESw2t3tYqmbzvkD2w4",
+    "lane": "jazz-fusion",
+    "source": "editorial",
+    "tag": "spiritual-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:05.354002+00:00"
+  },
+  "andreakeller|reflection|jazzfusion|editorial|modernjazz|spotifytrack5fuegdchaqajpntjy41jln": {
+   "status": "verified",
+   "record": {
+    "artist": "Andrea Keller",
+    "track": "Reflection",
+    "album": "Wave Rider (with Strings)",
+    "uri": "spotify:track:5fUegDchaqAJPntjY41jLN",
+    "lane": "jazz-fusion",
+    "source": "editorial",
+    "tag": "modern-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:05.805669+00:00"
+  },
+  "jonathancrayford|eastwest|jazzfusion|editorial|modernjazz|spotifytrack779obkxeqsd2lqzdkl1hvv": {
+   "status": "verified",
+   "record": {
+    "artist": "Jonathan Crayford",
+    "track": "East West",
+    "album": "East West Moon",
+    "uri": "spotify:track:779obkxEQSD2lQZDkL1hVv",
+    "lane": "jazz-fusion",
+    "source": "editorial",
+    "tag": "modern-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:06.159673+00:00"
+  },
+  "anubis|hitchhikingtobyzantium|coreprog|editorial|neoprog|spotifytrack7id20wr7erfhcntodlwlwo": {
+   "status": "verified",
+   "record": {
+    "artist": "Anubis",
+    "track": "Hitchhiking to Byzantium",
+    "album": "Hitchhiking to Byzantium",
+    "uri": "spotify:track:7Id20WR7eRfHCntODLWLWo",
+    "lane": "core-prog",
+    "source": "editorial",
+    "tag": "neo-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:06.713847+00:00"
+  },
+  "hemina|theonlyway|coreprog|editorial|progressivepop|spotifytrack2nwwsblsyufqmxp6c5rh7e": {
+   "status": "verified",
+   "record": {
+    "artist": "Hemina",
+    "track": "The Only Way",
+    "album": "Night Echoes",
+    "uri": "spotify:track:2NwWsbLsYufqMxP6C5rH7e",
+    "lane": "core-prog",
+    "source": "editorial",
+    "tag": "progressive-pop",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:07.051601+00:00"
+  },
+  "teramaze|arewesoldiers|coreprog|editorial|progmetal|spotifytrack2sf04du69shomm259lzsaa": {
+   "status": "verified",
+   "record": {
+    "artist": "Teramaze",
+    "track": "Are We Soldiers",
+    "album": "Are We Soldiers",
+    "uri": "spotify:track:2Sf04dU69ShoMM259lzSAA",
+    "lane": "core-prog",
+    "source": "editorial",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:07.650086+00:00"
+  },
+  "vanishingpoint|distantisthesun|coreprog|editorial|progmetal|spotifytrack6ygwasphccnqxwc54itocj": {
+   "status": "verified",
+   "record": {
+    "artist": "Vanishing Point",
+    "track": "Distant Is the Sun",
+    "album": "Distant Is the Sun",
+    "uri": "spotify:track:6YGWASpHCcnqXwC54ITocJ",
+    "lane": "core-prog",
+    "source": "editorial",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:08.253587+00:00"
+  },
+  "lovemenot|asabove|scene|subway|mathrock|spotifytrack51hoc4qfnk3uxromkytn4y": {
+   "status": "verified",
+   "record": {
+    "artist": "lovemenot",
+    "track": "As Above...",
+    "album": "Strike !! Between the Teeth",
+    "uri": "spotify:track:51HOC4QfNK3uxROmKYtN4Y",
+    "lane": "scene",
+    "source": "Subway",
+    "tag": "math-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:08.577717+00:00"
+  },
+  "blackseaoftrees|cultofthesun|scene|subway|psychprog|spotifytrack5winjzaewn0pjthzaud71i": {
+   "status": "verified",
+   "record": {
+    "artist": "Black Sea of Trees",
+    "track": "Cult of the Sun",
+    "album": "Cult of the Sun",
+    "uri": "spotify:track:5wINjzaeWN0PjtHzaUd71i",
+    "lane": "scene",
+    "source": "Subway",
+    "tag": "psych-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:09.181050+00:00"
+  },
+  "growth|undertheunder|fringe|subway|progmetal|spotifytrack1sb8fa1lkblcmkapx2x7qz": {
+   "status": "verified",
+   "record": {
+    "artist": "Growth",
+    "track": "Under The Under",
+    "album": "Under The Under",
+    "uri": "spotify:track:1Sb8fA1LkblCmkApx2x7Qz",
+    "lane": "fringe",
+    "source": "Subway",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:09.636360+00:00"
+  },
+  "celestialshadows|thewheel|jazzfusion|subway|progjazz|spotifytrack3knyjh4nr9ace7wkznppdg": {
+   "status": "verified",
+   "record": {
+    "artist": "Celestial Shadows",
+    "track": "The Wheel",
+    "album": "The Wheel and the Fire",
+    "uri": "spotify:track:3kNYJH4NR9AcE7WKzNPPDG",
+    "lane": "jazz-fusion",
+    "source": "Subway",
+    "tag": "prog-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:09.963539+00:00"
+  },
+  "eyefear|redemption|coreprog|editorial|progmetal|spotifytrack2zuyohcjexpbggp52upluw": {
+   "status": "verified",
+   "record": {
+    "artist": "Eyefear",
+    "track": "Redemption",
+    "album": "The Inception of Darkness",
+    "uri": "spotify:track:2zuYohCJexpBggP52uPluw",
+    "lane": "core-prog",
+    "source": "editorial",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:10.459972+00:00"
+  },
+  "hachiku|illprobablybeasleep|wildcard|editorial|dreampop|spotifytrack5gza3isifqbc04vcctho6v": {
+   "status": "verified",
+   "record": {
+    "artist": "Hachiku",
+    "track": "I'll Probably Be Asleep",
+    "album": "I'll Probably Be Asleep",
+    "uri": "spotify:track:5gZa3IsiFqBc04VccthO6v",
+    "lane": "wildcard",
+    "source": "editorial",
+    "tag": "dream-pop",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:10.918939+00:00"
+  },
+  "lordecho|thesweetestmeditation|scene|editorial|dubjazz|spotifytrack4n1qwgvwwyiflucefzwnrt": {
+   "status": "verified",
+   "record": {
+    "artist": "Lord Echo",
+    "track": "The Sweetest Meditation",
+    "album": "Harmonies",
+    "uri": "spotify:track:4n1qwgVWwYIFLuCEfzwnrT",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "dub-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:11.218777+00:00"
+  },
+  "cableties|perfectclient|fringe|editorial|postpunk|spotifytrack5lzs6ocio6h4nazbar8h12": {
+   "status": "verified",
+   "record": {
+    "artist": "Cable Ties",
+    "track": "Perfect Client",
+    "album": "All Her Plans",
+    "uri": "spotify:track:5lZS6ociO6H4NaZBar8h12",
+    "lane": "fringe",
+    "source": "editorial",
+    "tag": "post-punk",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:11.565785+00:00"
+  },
+  "tropicalfuckstorm|alaughingdeathinmeatspace|wildcard|editorial|artrock|spotifytrack224uoieawb7qanke44sxiq": {
+   "status": "verified",
+   "record": {
+    "artist": "Tropical Fuck Storm",
+    "track": "A Laughing Death in Meatspace",
+    "album": "A Laughing Death in Meatspace",
+    "uri": "spotify:track:224UOiEAwB7qaNke44SxIQ",
+    "lane": "wildcard",
+    "source": "editorial",
+    "tag": "art-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:11.891186+00:00"
+  },
+  "orb|orb|scene|editorial|psychrock|spotifytrack3z7pcrqjcmqdcc2dxqlzbz": {
+   "status": "verified",
+   "record": {
+    "artist": "ORB",
+    "track": "O.R.B.",
+    "album": "Naturality",
+    "uri": "spotify:track:3Z7PCRQJCMqDCc2dxqlZBZ",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "psych-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:12.249216+00:00"
+  },
+  "psycroptic|annihilationpulse|fringe|subway|techdeath|spotifytrack2ghzcn3eiiofremwz4uakx": {
+   "status": "verified",
+   "record": {
+    "artist": "Psycroptic",
+    "track": "Annihilation Pulse",
+    "album": "The Pulse of Annihilation",
+    "uri": "spotify:track:2ghZcn3eiioFReMwz4uaKx",
+    "lane": "fringe",
+    "source": "Subway",
+    "tag": "tech-death",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:12.568697+00:00"
+  },
+  "swordsofdis|fromegalmahtheyrodetowardthehowlingcedarswherethebloodofbeastsisspilledandthesilenceofascornedgodcrackstheearth|fringe|subway|funeraldoom|spotifytrack1obd2dbdeimiffimwubw6y": {
+   "status": "verified",
+   "record": {
+    "artist": "Swords of Dis",
+    "track": "From Egalmah They Rode Toward The Howling Cedars Where The Blood Of Beasts Is Spilled And The Silence Of A Scorned God Cracks The Earth",
+    "album": "From The Waters Of Death",
+    "uri": "spotify:track:1obd2dBdEImiffiMWUBW6y",
+    "lane": "fringe",
+    "source": "Subway",
+    "tag": "funeral-doom",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:12.939837+00:00"
+  },
+  "midnightodyssey|fromthesettingofthesunandthroughthewatersofdeaththefarawayutanapishtimlieshidden|fringe|subway|blackmetal|spotifytrack4ysefm9h8u9m1ufwzheczy": {
+   "status": "verified",
+   "record": {
+    "artist": "Midnight Odyssey",
+    "track": "From The Setting Of The Sun And Through The Waters Of Death, The Faraway, Uta-Napishtim, Lies Hidden",
+    "album": "From The Waters Of Death",
+    "uri": "spotify:track:4YSEFm9H8U9m1UfwZHeczY",
+    "lane": "fringe",
+    "source": "Subway",
+    "tag": "black-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:13.435508+00:00"
+  },
+  "orchestraofspheres|hypercube|scene|editorial|psychjazz|spotifytrack6dwz0nif0pomosalrgb7wn": {
+   "status": "verified",
+   "record": {
+    "artist": "Orchestra Of Spheres",
+    "track": "Hypercube",
+    "album": "Nonagonic Now",
+    "uri": "spotify:track:6dwz0Nif0POMOSaLRgB7WN",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "psych-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:13.858706+00:00"
+  },
+  "rhiansheehan|theabsenceofyou|fringe|editorial|postrock|spotifytrack2xiga6p6hkonxnhf1qm0cm": {
+   "status": "verified",
+   "record": {
+    "artist": "Rhian Sheehan",
+    "track": "The Absence of You",
+    "album": "A Quiet Divide",
+    "uri": "spotify:track:2xIga6p6hKonXnHf1qM0Cm",
+    "lane": "fringe",
+    "source": "editorial",
+    "tag": "post-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:14.349573+00:00"
+  },
+  "yumizouma|incamera|wildcard|editorial|dreampop|spotifytrack34piowukkuaubgtozzsxvb": {
+   "status": "verified",
+   "record": {
+    "artist": "Yumi Zouma",
+    "track": "In Camera",
+    "album": "EP III",
+    "uri": "spotify:track:34PIoWUkKuAUbGTozZsxvB",
+    "lane": "wildcard",
+    "source": "editorial",
+    "tag": "dream-pop",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:14.726968+00:00"
+  },
+  "toehider|toadhirer|wildcard|editorial|progpop|spotifytrack6qe5kwlodrzsha6nl1feh8": {
+   "status": "verified",
+   "record": {
+    "artist": "Toehider",
+    "track": "Toad Hirer",
+    "album": "Toad Hirer",
+    "uri": "spotify:track:6qE5KwlOdRzsha6nL1FeH8",
+    "lane": "wildcard",
+    "source": "editorial",
+    "tag": "prog-pop",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:15.460442+00:00"
+  },
+  "nicebiscuit|candle|scene|editorial|psychrock|spotifytrack6qxm7q9yucid0qt69rf2r7": {
+   "status": "verified",
+   "record": {
+    "artist": "Nice Biscuit",
+    "track": "Candle",
+    "album": "Create Simulate",
+    "uri": "spotify:track:6qxM7q9yUCID0qT69Rf2r7",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "psych-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:15.932499+00:00"
+  },
+  "hanspucket|eczema|scene|editorial|indierock|spotifytrack3oy4uy5vxxes8stimmpbh3": {
+   "status": "verified",
+   "record": {
+    "artist": "Hans Pucket",
+    "track": "Eczema",
+    "album": "Eczema",
+    "uri": "spotify:track:3oY4uY5vXXes8stimMpBh3",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "indie-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:16.339686+00:00"
+  },
+  "mermaidens|perfectbody|scene|editorial|shoegaze|spotifytrack10tdotj9our5tpjpw4mcqv": {
+   "status": "verified",
+   "record": {
+    "artist": "Mermaidens",
+    "track": "Perfect Body",
+    "album": "Perfect Body",
+    "uri": "spotify:track:10TdOtJ9Our5tPjPw4mcqV",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "shoegaze",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:16.916494+00:00"
+  },
+  "thevampires|westmass|jazzfusion|editorial|modernjazz|spotifytrack4mf13l0cifkmwofmqbuid2": {
+   "status": "verified",
+   "record": {
+    "artist": "The Vampires",
+    "track": "West Mass",
+    "album": "Pacifica",
+    "uri": "spotify:track:4MF13L0CIFKMwOFmQBuID2",
+    "lane": "jazz-fusion",
+    "source": "editorial",
+    "tag": "modern-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:17.258653+00:00"
+  },
+  "thesenewsouthwhales|cholesterolheartgodblessya|fringe|editorial|postpunk|spotifytrack0gg33skq3h0egng8nxgz8t": {
+   "status": "verified",
+   "record": {
+    "artist": "These New South Whales",
+    "track": "Cholesterol Heart (God Bless Ya)",
+    "album": "You Work For Us",
+    "uri": "spotify:track:0GG33sKQ3H0EGnG8nxGZ8T",
+    "lane": "fringe",
+    "source": "editorial",
+    "tag": "post-punk",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:17.564638+00:00"
+  },
+  "pinchpoints|reasonstobeanxious|fringe|editorial|postpunk|spotifytrack58ajqvyuhvvqollqapecm6": {
+   "status": "verified",
+   "record": {
+    "artist": "Pinch Points",
+    "track": "Reasons to Be Anxious",
+    "album": "Process",
+    "uri": "spotify:track:58ajqVYuHvVQolLqApeCM6",
+    "lane": "fringe",
+    "source": "editorial",
+    "tag": "post-punk",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:18.133688+00:00"
+  },
+  "circles|arrival|coreprog|editorial|progmetal|spotifytrack1epvs2fl6d4tanxon4ohve": {
+   "status": "verified",
+   "record": {
+    "artist": "Circles",
+    "track": "Arrival",
+    "album": "The Last One",
+    "uri": "spotify:track:1Epvs2Fl6d4tanXoN4OhVe",
+    "lane": "core-prog",
+    "source": "editorial",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:18.659286+00:00"
+  },
+  "sheepdogwolf|ablutophobia|scene|editorial|artfolk|spotifytrack3tk0l1d5sy7ftnbwp6qsrz": {
+   "status": "verified",
+   "record": {
+    "artist": "Sheep, Dog & Wolf",
+    "track": "Ablutophobia",
+    "album": "Egospect",
+    "uri": "spotify:track:3TK0L1d5sY7ftnbWp6QsRz",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "art-folk",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:19.264992+00:00"
+  },
+  "marlonwilliams|myboy|wildcard|editorial|altcountry|spotifytrack5ndslohmt298bysru2seyk": {
+   "status": "verified",
+   "record": {
+    "artist": "Marlon Williams",
+    "track": "My Boy",
+    "album": "My Boy",
+    "uri": "spotify:track:5ndSLoHMt298BYsru2seYK",
+    "lane": "wildcard",
+    "source": "editorial",
+    "tag": "alt-country",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:19.632776+00:00"
+  },
+  "tamineilson|carelesswoman|wildcard|editorial|soul|spotifytrack0qmxal42xlvsxtdi6vcwf1": {
+   "status": "verified",
+   "record": {
+    "artist": "Tami Neilson",
+    "track": "Careless Woman",
+    "album": "Kingmaker",
+    "uri": "spotify:track:0QmxaL42XlVSXtdI6VcWf1",
+    "lane": "wildcard",
+    "source": "editorial",
+    "tag": "soul",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:20.001693+00:00"
+  },
+  "tinyruins|howmuch|scene|editorial|artfolk|spotifytrack3jrm88zedswqf7s4jg7nkd": {
+   "status": "verified",
+   "record": {
+    "artist": "Tiny Ruins",
+    "track": "How Much",
+    "album": "Olympic Girls",
+    "uri": "spotify:track:3JRm88zeDSwqf7S4jG7NKD",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "art-folk",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:20.325960+00:00"
+  },
+  "connanmockasin|foreverdolphinloveerolalkanrework|wildcard|editorial|psychedelicpop|spotifytrack0onja6alhhg6rzproq3ztz": {
+   "status": "verified",
+   "record": {
+    "artist": "Connan Mockasin",
+    "track": "Forever Dolphin Love - Erol Alkan Rework",
+    "album": "Forever Dolphin Love",
+    "uri": "spotify:track:0oNJa6alhhG6rZPROQ3ZTZ",
+    "lane": "wildcard",
+    "source": "editorial",
+    "tag": "psychedelic-pop",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:20.836848+00:00"
+  },
+  "princesschelsea|cigaretteduet|wildcard|editorial|artpop|spotifytrack5qzpyn26g8eu2jiag6byv3": {
+   "status": "verified",
+   "record": {
+    "artist": "Princess Chelsea",
+    "track": "Cigarette Duet",
+    "album": "Lil' Golden Book",
+    "uri": "spotify:track:5QzPYn26g8EU2JiaG6bYV3",
+    "lane": "wildcard",
+    "source": "editorial",
+    "tag": "art-pop",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-21T14:10:21.484064+00:00"
+  },
+  "jizue|shiori|scene|editorial|eastasianjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "jizue",
+    "track": "shiori",
+    "album": "shiori",
+    "uri": "spotify:track:1YRaBMHzIGD3vFFssfnc9D",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "east-asian-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:09.515302+00:00"
+  },
+  "soilpimpsessions|waltzforgoddess|scene|editorial|eastasianjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Soil & 'Pimp' Sessions",
+    "track": "Waltz For Goddess",
+    "album": "Pimp Master",
+    "uri": "spotify:track:4eFlcXdAoH46JXcQ19cTYV",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "east-asian-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:12.301547+00:00"
+  },
+  "uyamahiroto|freesia|scene|editorial|eastasianjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Uyama Hiroto",
+    "track": "Taiko",
+    "album": "freeform jazz",
+    "uri": "spotify:track:6nFv5JdXb4pW8f7RJiTY7f",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "east-asian-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:13.825683+00:00"
+  },
+  "jabberloop|loopoflife|scene|editorial|eastasianjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "JABBERLOOP",
+    "track": "Beginning of Life",
+    "album": "NEW",
+    "uri": "spotify:track:4BuHIqMstaRMewpv4KOgI9",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "east-asian-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:16.178459+00:00"
+  },
+  "takuyakuroda|zno|scene|editorial|eastasianjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Takuya Kuroda",
+    "track": "Everybody Loves The Sunshine",
+    "album": "Rising Son",
+    "uri": "spotify:track:4F17fOFNxTHhNk6fXq46w6",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "east-asian-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:16.774405+00:00"
+  },
+  "jambinai|timeofextinction|scene|editorial|eastasianjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Jambinai",
+    "track": "Time of Extinction",
+    "album": "Differance",
+    "uri": "spotify:track:0StZCoz0AVjWf64JaFxG5v",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "east-asian-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:19.706958+00:00"
+  },
+  "wangwen|sweethomego|scene|editorial|eastasianjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Wang Wen",
+    "track": "Sweet Home, Go!",
+    "album": "Sweet Home, Go!",
+    "uri": "spotify:track:1B0EiQoTlLhW0FY6EzOyn4",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "east-asian-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:21.984591+00:00"
+  },
+  "mongtong|zong|scene|editorial|eastasianjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Mong Tong",
+    "track": "Criss-Cross \u7e31\u6a6b",
+    "album": "Mongkok Duel \u65fa\u89d2\u9f8d\u864e\u9b25",
+    "uri": "spotify:track:6QoDnjZvrU0WfuUrQuPb42",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "east-asian-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:22.593319+00:00"
+  },
+  "dosmonos|dos|scene|editorial|eastasianjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Dos Monos",
+    "track": "bmbmbm - Dos Monos Remix",
+    "album": "bmbmbm (Dos Monos Remix)",
+    "uri": "spotify:track:7b4qbXyH7FmVsCg1iQc4f5",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "east-asian-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:24.446949+00:00"
+  },
+  "magenta|trojan|coreprog|editorial|prog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Magenta",
+    "track": "Trojan (Single Edit)",
+    "album": "The Essential",
+    "uri": "spotify:track:5SyAVT4goSJW08kxR9Aly5",
+    "lane": "core-prog",
+    "source": "editorial",
+    "tag": "prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:26.816378+00:00"
+  },
+  "bigbigtrain|miramare|coreprog|editorial|prog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Big Big Train",
+    "track": "Miramare",
+    "album": "The Likes of Us",
+    "uri": "spotify:track:12ZKE08MSrZrRAgcu8vK3p",
+    "lane": "core-prog",
+    "source": "editorial",
+    "tag": "prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:29.229714+00:00"
+  },
+  "stevenwilson|theoverview|coreprog|editorial|prog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Steven Wilson",
+    "track": "The Overview",
+    "album": "The Overview",
+    "uri": "spotify:track:0JUhXRWBJT4gyaXCmWJWMQ",
+    "lane": "core-prog",
+    "source": "editorial",
+    "tag": "prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:30.295348+00:00"
+  },
+  "sullivanfortner|leavethatinthere|jazzfusion|thejazzword|fusion|": {
+   "status": "verified",
+   "record": {
+    "artist": "Sullivan Fortner",
+    "track": "Que Diablos",
+    "album": "Leave That In There",
+    "uri": "spotify:track:7tREvtC0Ic5TTEdqAjilHB",
+    "lane": "jazz-fusion",
+    "source": "TheJazzWord",
+    "tag": "fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:32.580909+00:00"
+  },
+  "ryanbarry|ifididnotspeakout|jazzfusion|thejazzword|fusion|": {
+   "status": "verified",
+   "record": {
+    "artist": "Ryan Barry",
+    "track": "I'll Close My Eyes",
+    "album": "If I Did Not Speak Out",
+    "uri": "spotify:track:3NPcqfRo8nfr8ac7eHSB4f",
+    "lane": "jazz-fusion",
+    "source": "TheJazzWord",
+    "tag": "fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:33.170678+00:00"
+  },
+  "badbadnotgood|talkmemory|jazzfusion|editorial|fusion|": {
+   "status": "verified",
+   "record": {
+    "artist": "BadBadNotGood",
+    "track": "Love Proceeding",
+    "album": "Talk Memory",
+    "uri": "spotify:track:5F8XPD481L6K2s8h02Vxuo",
+    "lane": "jazz-fusion",
+    "source": "editorial",
+    "tag": "fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:35.474008+00:00"
+  },
+  "anomalie|metropoleptii|jazzfusion|editorial|fusion|": {
+   "status": "verified",
+   "record": {
+    "artist": "Anomalie",
+    "track": "M\u00e9tropole",
+    "album": "M\u00e9tropole",
+    "uri": "spotify:track:7MQoXZbwh8h4JEcBvKf8oQ",
+    "lane": "jazz-fusion",
+    "source": "editorial",
+    "tag": "fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:36.275784+00:00"
+  },
+  "vulfpeck|fuguestate|jazzfusion|editorial|fusion|": {
+   "status": "verified",
+   "record": {
+    "artist": "Vulfpeck",
+    "track": "Fugue State",
+    "album": "Fugue State",
+    "uri": "spotify:track:5Ef7Y1szAcABT9JM91AmRd",
+    "lane": "jazz-fusion",
+    "source": "editorial",
+    "tag": "fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:37.004834+00:00"
+  },
+  "balmorhea|days|fringe|editorial|atmos|": {
+   "status": "verified",
+   "record": {
+    "artist": "Balmorhea",
+    "track": "Days",
+    "album": "Stranger",
+    "uri": "spotify:track:18jx7pmiynkBo9PZ6F4kxz",
+    "lane": "fringe",
+    "source": "editorial",
+    "tag": "atmos",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:38.657570+00:00"
+  },
+  "akirakosemura|88keys|fringe|editorial|atmos|": {
+   "status": "verified",
+   "record": {
+    "artist": "Akira Kosemura",
+    "track": "Asymptote",
+    "album": "88 Keys",
+    "uri": "spotify:track:4xcJ8gMgwZb9xnlc1Y0GoY",
+    "lane": "fringe",
+    "source": "editorial",
+    "tag": "atmos",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:39.230667+00:00"
+  },
+  "peterbroderick|anditsalright|fringe|editorial|atmos|": {
+   "status": "verified",
+   "record": {
+    "artist": "Peter Broderick",
+    "track": "And It's Alright - Nils Frahm Remix",
+    "album": "Late Night Tales: Jon Hopkins",
+    "uri": "spotify:track:4yQTsewlyrRrHq2EW6pjsg",
+    "lane": "fringe",
+    "source": "editorial",
+    "tag": "atmos",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:40.490744+00:00"
+  },
+  "ryofukui|scenery|archive|editorial|archive|": {
+   "status": "verified",
+   "record": {
+    "artist": "Ryo Fukui",
+    "track": "Scenery",
+    "album": "\u30b7\u30fc\u30ca\u30ea\u30a3",
+    "uri": "spotify:track:2Uk4xYpKI1WIOtWqS6fs62",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "archive",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:42.636749+00:00"
+  },
+  "harunemuri|harutoshura|wildcard|editorial|wildcard|": {
+   "status": "verified",
+   "record": {
+    "artist": "Haru Nemuri",
+    "track": "harutosyura",
+    "album": "harutosyura",
+    "uri": "spotify:track:3Gqon3Og4agJcIzjwzs2o9",
+    "lane": "wildcard",
+    "source": "editorial",
+    "tag": "wildcard",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:43.353780+00:00"
+  },
+  "hyukoh|tomboy|wildcard|editorial|wildcard|": {
+   "status": "verified",
+   "record": {
+    "artist": "Hyukoh",
+    "track": "TOMBOY",
+    "album": "23",
+    "uri": "spotify:track:6DA7kCWYMggJjqPM84V2Ng",
+    "lane": "wildcard",
+    "source": "editorial",
+    "tag": "wildcard",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:06:43.952476+00:00"
+  },
+  "jizue|shiori|scene|editorial|jpjazzfusion|": {
+   "status": "verified",
+   "record": {
+    "artist": "jizue",
+    "track": "shiori",
+    "album": "shiori",
+    "uri": "spotify:track:1YRaBMHzIGD3vFFssfnc9D",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "jp-jazz-fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:35.458121+00:00"
+  },
+  "mouseonthekeys|spectresdemouse|scene|editorial|jpmathjazz|spotifytrack0m372wfoaevysrjcczirdf": {
+   "status": "verified",
+   "record": {
+    "artist": "mouse on the keys",
+    "track": "spectres de mouse",
+    "album": "an anxious object",
+    "uri": "spotify:track:0M372WfoAEvYSRjcczirDF",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "jp-math-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:35.780222+00:00"
+  },
+  "bohemianvoodoo|cleopatrasdream|scene|editorial|jpjazzfusion|spotifytrack1yrkukkya7jsluehuofdnj": {
+   "status": "verified",
+   "record": {
+    "artist": "bohemianvoodoo",
+    "track": "Cleopatra's Dream",
+    "album": "Aromatic",
+    "uri": "spotify:track:1yrkUkKYA7jSLuehuOfDNj",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "jp-jazz-fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:36.073484+00:00"
+  },
+  "soilpimpsessions|waltzforgoddess|scene|editorial|jpjazzcombo|": {
+   "status": "verified",
+   "record": {
+    "artist": "Soil & 'Pimp' Sessions",
+    "track": "Waltz For Goddess",
+    "album": "Pimp Master",
+    "uri": "spotify:track:4eFlcXdAoH46JXcQ19cTYV",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "jp-jazz-combo",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:37.571132+00:00"
+  },
+  "senrioe|rain|scene|editorial|jpjazzpiano|spotifytrack5riuuhwig896xkswsmxggp": {
+   "status": "verified",
+   "record": {
+    "artist": "Senri Oe",
+    "track": "Rain",
+    "album": "1 2 3 4 (2024 Remastered)",
+    "uri": "spotify:track:5RIuuHwig896xkswsMXggP",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "jp-jazz-piano",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:37.947288+00:00"
+  },
+  "uyamahiroto|freesia|scene|editorial|jpjazzyhiphop|": {
+   "status": "verified",
+   "record": {
+    "artist": "Uyama Hiroto",
+    "track": "Taiko",
+    "album": "freeform jazz",
+    "uri": "spotify:track:6nFv5JdXb4pW8f7RJiTY7f",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "jp-jazzy-hiphop",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:38.563989+00:00"
+  },
+  "ovall|slowmotiontown|scene|editorial|jpjazzhiphop|spotifytrack4wrfsd93hzq8kpvklvk2d0": {
+   "status": "verified",
+   "record": {
+    "artist": "Ovall",
+    "track": "Slow Motion Town",
+    "album": "Ovall",
+    "uri": "spotify:track:4WrfSd93hzq8KPvklVk2D0",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "jp-jazz-hiphop",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:39.431612+00:00"
+  },
+  "jabberloop|loopoflife|scene|editorial|jpjazzfunk|": {
+   "status": "verified",
+   "record": {
+    "artist": "JABBERLOOP",
+    "track": "Beginning of Life",
+    "album": "NEW",
+    "uri": "spotify:track:4BuHIqMstaRMewpv4KOgI9",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "jp-jazz-funk",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:39.891064+00:00"
+  },
+  "takuyakuroda|zno|scene|editorial|jpjazznyc|": {
+   "status": "verified",
+   "record": {
+    "artist": "Takuya Kuroda",
+    "track": "Everybody Loves The Sunshine",
+    "album": "Rising Son",
+    "uri": "spotify:track:4F17fOFNxTHhNk6fXq46w6",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "jp-jazz-nyc",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:40.418263+00:00"
+  },
+  "satorushionoya|brazilianrhyme|scene|editorial|jpjazzpiano|spotifytrack1etdtwsucvsrd1edsd9rwu": {
+   "status": "verified",
+   "record": {
+    "artist": "Satoru Shionoya",
+    "track": "BRAZILIAN RHYME",
+    "album": "SALT \u2162",
+    "uri": "spotify:track:1ETdtwsuCvsrd1edsD9RwU",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "jp-jazz-piano",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:40.734876+00:00"
+  },
+  "hareem|\uc0ac\ub791\uc774\ub2e4\ub978\uc0ac\ub791\uc73c\ub85c\uc78a\ud600\uc9c0\ub124|scene|editorial|krprogfusion|spotifytrack4wmxr2687vxh8d7kzyghny": {
+   "status": "verified",
+   "record": {
+    "artist": "Hareem",
+    "track": "\uc0ac\ub791\uc774 \ub2e4\ub978 \uc0ac\ub791\uc73c\ub85c \uc78a\ud600\uc9c0\ub124",
+    "album": "Whistle in a Maze",
+    "uri": "spotify:track:4WMxR2687vxH8D7kzyghnY",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "kr-prog-fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:41.070285+00:00"
+  },
+  "jambinai|timeofextinction|scene|editorial|krgugakpostrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Jambinai",
+    "track": "Time of Extinction",
+    "album": "Differance",
+    "uri": "spotify:track:0StZCoz0AVjWf64JaFxG5v",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "kr-gugak-postrock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:41.612532+00:00"
+  },
+  "kimoki|cotardssyndrome|scene|editorial|krfreejazz|spotifytrack0lwbdmtlvktvk5vvaaadb5": {
+   "status": "verified",
+   "record": {
+    "artist": "Kim Oki",
+    "track": "Cotard's Syndrome",
+    "album": "Spirit Advance Unit",
+    "uri": "spotify:track:0lwBdmtLVKTvk5VVaAaDB5",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "kr-free-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:41.968243+00:00"
+  },
+  "chuiwan|\u53e6\u4e00\u7a2e\u611b|scene|editorial|cnpsychedelic|spotifytrack7ywlzstupmaf0ulttmaqjf": {
+   "status": "verified",
+   "record": {
+    "artist": "Chui Wan",
+    "track": "\u53e6\u4e00\u7a2e\u611b",
+    "album": "\u767d\u591c",
+    "uri": "spotify:track:7ywlzSTuPMaf0ULTTmaQJf",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "cn-psychedelic",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:42.336193+00:00"
+  },
+  "wangwen|sweethomego|scene|editorial|cnpostrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Wang Wen",
+    "track": "Sweet Home, Go!",
+    "album": "Sweet Home, Go!",
+    "uri": "spotify:track:1B0EiQoTlLhW0FY6EzOyn4",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "cn-post-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:42.976418+00:00"
+  },
+  "mongtong|zong|scene|editorial|twelectro|": {
+   "status": "verified",
+   "record": {
+    "artist": "Mong Tong",
+    "track": "Criss-Cross \u7e31\u6a6b",
+    "album": "Mongkok Duel \u65fa\u89d2\u9f8d\u864e\u9b25",
+    "uri": "spotify:track:6QoDnjZvrU0WfuUrQuPb42",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "tw-electro",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:43.635934+00:00"
+  },
+  "dosmonos|dos|scene|editorial|jpaltjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Dos Monos",
+    "track": "bmbmbm - Dos Monos Remix",
+    "album": "bmbmbm (Dos Monos Remix)",
+    "uri": "spotify:track:7b4qbXyH7FmVsCg1iQc4f5",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "jp-alt-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:44.199663+00:00"
+  },
+  "wobbler|fiverooms|coreprog|editorial|prog|spotifytrack4qzguujsv1xktgbzvh6ja3": {
+   "status": "verified",
+   "record": {
+    "artist": "Wobbler",
+    "track": "Five Rooms",
+    "album": "Dwellers of the Deep",
+    "uri": "spotify:track:4qZGUujSv1XktGbzvH6jA3",
+    "lane": "core-prog",
+    "source": "editorial",
+    "tag": "prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:44.552302+00:00"
+  },
+  "southernempire|goliathsmoon|coreprog|editorial|prog|spotifytrack4aj5qm100pdtz7pmeruj8n": {
+   "status": "verified",
+   "record": {
+    "artist": "Southern Empire",
+    "track": "Goliath's Moon",
+    "album": "Civilisation",
+    "uri": "spotify:track:4Aj5qM100pDTz7PMeruj8n",
+    "lane": "core-prog",
+    "source": "editorial",
+    "tag": "prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:44.931976+00:00"
+  },
+  "karfagen|facesintheclouds|coreprog|editorial|prog|spotifytrack18brxj92miqek7msx6cecs": {
+   "status": "verified",
+   "record": {
+    "artist": "Karfagen",
+    "track": "Faces in the Clouds",
+    "album": "Messages from Afar: First Contact",
+    "uri": "spotify:track:18brxJ92MiqEk7msX6ceCs",
+    "lane": "core-prog",
+    "source": "editorial",
+    "tag": "prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:45.300774+00:00"
+  },
+  "iamthemorning|lighthouse|coreprog|editorial|prog|spotifytrack2imr1ck2iorzo5yqaur1xs": {
+   "status": "verified",
+   "record": {
+    "artist": "Iamthemorning",
+    "track": "Lighthouse",
+    "album": "Lighthouse",
+    "uri": "spotify:track:2IMR1CK2Iorzo5yQaUr1XS",
+    "lane": "core-prog",
+    "source": "editorial",
+    "tag": "prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:45.778228+00:00"
+  },
+  "panzerballett|takefive|jazzfusion|editorial|fusion|spotifytrack2agqhirrih5gje6ofcpayp": {
+   "status": "verified",
+   "record": {
+    "artist": "Panzerballett",
+    "track": "Take Five",
+    "album": "Tank Goodness",
+    "uri": "spotify:track:2aGqhiRrIH5GJe6oFcpayP",
+    "lane": "jazz-fusion",
+    "source": "editorial",
+    "tag": "fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:46.567315+00:00"
+  },
+  "sungjaeson|theriverofimjin|jazzfusion|editorial|fusion|spotifytrack5xbhcohgcearbo1xpz419z": {
+   "status": "verified",
+   "record": {
+    "artist": "Sungjae Son",
+    "track": "The River of Imjin",
+    "album": "The River of Imjin",
+    "uri": "spotify:track:5XBHCoHgcearbo1Xpz419Z",
+    "lane": "jazz-fusion",
+    "source": "editorial",
+    "tag": "fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:46.874449+00:00"
+  },
+  "eugeneuman|cumbiadram\u00e1tica|jazzfusion|editorial|fusion|spotifytrack6rw3tiiyliscr4a0xu1tgn": {
+   "status": "verified",
+   "record": {
+    "artist": "Eugene Uman",
+    "track": "Cumbia Dram\u00e1tica",
+    "album": "The Convergence Project",
+    "uri": "spotify:track:6Rw3tiiyLIsCr4A0xu1TgN",
+    "lane": "jazz-fusion",
+    "source": "editorial",
+    "tag": "fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:47.696403+00:00"
+  },
+  "snarkypuppy|lingus|jazzfusion|editorial|fusion|spotifytrack68d6zfymuyurol2y15ta2y": {
+   "status": "verified",
+   "record": {
+    "artist": "Snarky Puppy",
+    "track": "Lingus",
+    "album": "We Like It Here",
+    "uri": "spotify:track:68d6ZfyMUYURol2y15Ta2Y",
+    "lane": "jazz-fusion",
+    "source": "editorial",
+    "tag": "fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:48.019847+00:00"
+  },
+  "hiorchronik|remember|fringe|editorial|atmos|spotifytrack0u9mzus4800ghclq4krfqy": {
+   "status": "verified",
+   "record": {
+    "artist": "Hior Chronik",
+    "track": "Remember",
+    "album": "Out Of The Dust",
+    "uri": "spotify:track:0U9Mzus4800GhClQ4kRfQy",
+    "lane": "fringe",
+    "source": "editorial",
+    "tag": "atmos",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:48.415435+00:00"
+  },
+  "blackhill|awildrivertotakeyouhome|fringe|editorial|atmos|spotifytrack0ufkbnxj34vzvgwwedy29e": {
+   "status": "verified",
+   "record": {
+    "artist": "Black Hill",
+    "track": "A wild river to take you home",
+    "album": "Tales of the night forest",
+    "uri": "spotify:track:0UFkbnxj34vZVgwwEDy29e",
+    "lane": "fringe",
+    "source": "editorial",
+    "tag": "atmos",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:48.726054+00:00"
+  },
+  "nilsfrahm|says|fringe|editorial|atmos|spotifytrack5626kdflskfedk7rjqfsre": {
+   "status": "verified",
+   "record": {
+    "artist": "Nils Frahm",
+    "track": "Says",
+    "album": "Spaces",
+    "uri": "spotify:track:5626KdflSKfeDK7RJQfSrE",
+    "lane": "fringe",
+    "source": "editorial",
+    "tag": "atmos",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:49.071558+00:00"
+  },
+  "kiasmos|thrown|fringe|editorial|atmos|spotifytrack6xzpuzziquiyuztlbbgsdi": {
+   "status": "verified",
+   "record": {
+    "artist": "Kiasmos",
+    "track": "Thrown",
+    "album": "Kiasmos",
+    "uri": "spotify:track:6xzpUzzIquIyUzTLbbgSdI",
+    "lane": "fringe",
+    "source": "editorial",
+    "tag": "atmos",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:49.407501+00:00"
+  },
+  "etceteral|faccisognare|fringe|editorial|atmos|spotifytrack6uhpgqamqzv4tj1tymxjju": {
+   "status": "verified",
+   "record": {
+    "artist": "Etceteral",
+    "track": "Facci Sognare",
+    "album": "Kimatika",
+    "uri": "spotify:track:6uhPgqAmQzv4tJ1tymXJju",
+    "lane": "fringe",
+    "source": "editorial",
+    "tag": "atmos",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:49.742079+00:00"
+  },
+  "yosukeyamashitatrio|chiasmalive|archive|editorial|archive|spotifytrack25wqxoppngtuffcouibydx": {
+   "status": "verified",
+   "record": {
+    "artist": "Yosuke Yamashita Trio",
+    "track": "Chiasma - Live",
+    "album": "Chiasma",
+    "uri": "spotify:track:25wqxoPPnGtuFFcoUibYdx",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "archive",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:10:50.158576+00:00"
+  },
+  "tri4th|hornsriot|scene|editorial|jpjazzfunk|spotifytrack7hlzuzelmktvj1abhbbcqo": {
+   "status": "verified",
+   "record": {
+    "artist": "TRI4TH",
+    "track": "Horns Riot",
+    "album": "Horns Riot",
+    "uri": "spotify:track:7HLZuzElmktvJ1abHBBcQO",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "jp-jazz-funk",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:12:43.937505+00:00"
+  },
+  "quasimode|downinthevillage|scene|editorial|jpjazzcombo|spotifytrack7y8yt71wop61vmze8lwf4n": {
+   "status": "verified",
+   "record": {
+    "artist": "Quasimode",
+    "track": "Down In The Village",
+    "album": "Oneself Likeness",
+    "uri": "spotify:track:7y8YT71woP61vMze8Lwf4N",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "jp-jazz-combo",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-09-28T14:13:18.970232+00:00"
+  },
+  "stevenwilson|onchapelslope|coreprog|totw|artrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Steven Wilson",
+    "track": "On Chapel Slope",
+    "album": "On Chapel Slope",
+    "uri": "spotify:track:21txvwAqhszJq4tgP6rNww",
+    "lane": "core-prog",
+    "source": "TOTW",
+    "tag": "art-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:13.195790+00:00"
+  },
+  "annickeshireen|loudhag|fringe|totw|artrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Annicke Shireen",
+    "track": "Loud Hag",
+    "album": "Loud Hag",
+    "uri": "spotify:track:4iCnha1rHmdbhiKauJCn1r",
+    "lane": "fringe",
+    "source": "TOTW",
+    "tag": "art-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:13.831648+00:00"
+  },
+  "dikajee|friarslantern|coreprog|totw|progrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Dikajee",
+    "track": "Friar's Lantern",
+    "album": "Friar's Lantern",
+    "uri": "spotify:track:1izIOo6es16QHTqXGEAvaS",
+    "lane": "core-prog",
+    "source": "TOTW",
+    "tag": "prog-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:14.484416+00:00"
+  },
+  "arabsinaspic|sistedans|coreprog|totw|progrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Arabs In Aspic",
+    "track": "Siste Dans - single edit",
+    "album": "Siste Dans",
+    "uri": "spotify:track:4duhsA5VyQpFu7XuvcW5UG",
+    "lane": "core-prog",
+    "source": "TOTW",
+    "tag": "prog-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:15.695718+00:00"
+  },
+  "maiahwynne|girldinner|fringe|totw|artrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Maiah Wynne",
+    "track": "Girl Dinner",
+    "album": "Into The Waves",
+    "uri": "spotify:track:2GozDv5ax7ZSlDNt4a1S7F",
+    "lane": "fringe",
+    "source": "TOTW",
+    "tag": "art-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:16.278721+00:00"
+  },
+  "giantsky|mundanemorning|coreprog|tpm|cinematicprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Giantsky",
+    "track": "Mundane Morning",
+    "album": "GIANTSKY III",
+    "uri": "spotify:track:34quCDoyXqeH5slidMoaE8",
+    "lane": "core-prog",
+    "source": "TPM",
+    "tag": "cinematic-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:17.837431+00:00"
+  },
+  "giantsky|fleetingglimpse|coreprog|tpm|cinematicprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Giantsky",
+    "track": "Fleeting Glimpse - Commercial Version",
+    "album": "Fleeting Glimpse (Commercial Version)",
+    "uri": "spotify:track:5C2pY0bnTaH96KVb6SzMNq",
+    "lane": "core-prog",
+    "source": "TPM",
+    "tag": "cinematic-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:18.545571+00:00"
+  },
+  "temic|castingstone|coreprog|tpm|progmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Temic",
+    "track": "Casting Stone",
+    "album": "Ceiba",
+    "uri": "spotify:track:7yES7b9oQpkEcJCfRTyLJy",
+    "lane": "core-prog",
+    "source": "TPM",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:19.177063+00:00"
+  },
+  "motherofmillions|thecircle|coreprog|tpm|progmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Mother of Millions",
+    "track": "The Circle",
+    "album": "T",
+    "uri": "spotify:track:04WxdxAM3qqLQu4xFVQRRJ",
+    "lane": "core-prog",
+    "source": "TPM",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:19.756444+00:00"
+  },
+  "motherofmillions|thewound|coreprog|tpm|progmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Mother of Millions",
+    "track": "The Wound",
+    "album": "T",
+    "uri": "spotify:track:2fGKnLmyRVq8ch2m3jGM4G",
+    "lane": "core-prog",
+    "source": "TPM",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:20.412027+00:00"
+  },
+  "temic|seemyself|coreprog|tpm|progmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Temic",
+    "track": "See Myself",
+    "album": "Ceiba",
+    "uri": "spotify:track:0jvjHquvNNobGjG0HTkElu",
+    "lane": "core-prog",
+    "source": "TPM",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:20.974450+00:00"
+  },
+  "giantsky|reveriesofgold|coreprog|tpm|cinematicprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Giantsky",
+    "track": "Reveries of Gold",
+    "album": "GIANTSKY III",
+    "uri": "spotify:track:3FaJLcBvejvoBCkybcHZlX",
+    "lane": "core-prog",
+    "source": "TPM",
+    "tag": "cinematic-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:21.622115+00:00"
+  },
+  "temic|ceasedtobe|coreprog|subway|progressivemetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Temic",
+    "track": "Ceased To Be",
+    "album": "Ceased To Be",
+    "uri": "spotify:track:2yDDfhSRuTo75tNRvPVFwG",
+    "lane": "core-prog",
+    "source": "Subway",
+    "tag": "progressive-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:22.215381+00:00"
+  },
+  "hippotraktor|ibreatheiam|coreprog|subway|postmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Hippotraktor",
+    "track": "I Breathe. I Am.",
+    "album": "Annihilist",
+    "uri": "spotify:track:1IP0h0ZtKF24OGTxc3Lnlx",
+    "lane": "core-prog",
+    "source": "Subway",
+    "tag": "post-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:22.870063+00:00"
+  },
+  "motherofmillions|theone|coreprog|subway|progressivemetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Mother of Millions",
+    "track": "The One",
+    "album": "T",
+    "uri": "spotify:track:2PcYysSniD0aRc0YCJncl6",
+    "lane": "core-prog",
+    "source": "Subway",
+    "tag": "progressive-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:23.527744+00:00"
+  },
+  "temic|alone|coreprog|subway|progressivemetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Temic",
+    "track": "Alone",
+    "album": "Ceiba",
+    "uri": "spotify:track:6CChNj0G1MH25cmBKEtlgI",
+    "lane": "core-prog",
+    "source": "Subway",
+    "tag": "progressive-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:24.105820+00:00"
+  },
+  "hippotraktor|builderofeden|coreprog|subway|postmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Hippotraktor",
+    "track": "Builder of Eden",
+    "album": "Builder of Eden",
+    "uri": "spotify:track:1EiadqQff2BsiyKM1zPfl8",
+    "lane": "core-prog",
+    "source": "Subway",
+    "tag": "post-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:24.878987+00:00"
+  },
+  "riseabovedead|drowningslowly|fringe|prj|postmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Rise Above Dead",
+    "track": "Drowning Slowly",
+    "album": "Drowning Slowly",
+    "uri": "spotify:track:7xj15wSIJVg2DQB5FxIAQo",
+    "lane": "fringe",
+    "source": "PRJ",
+    "tag": "post-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:25.521674+00:00"
+  },
+  "auntcynthiascabin|bash|fringe|prj|psychprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Aunt Cynthia's Cabin",
+    "track": "Bash",
+    "album": "Bash",
+    "uri": "spotify:track:0l0HEZw9mV7sByzUETTVXq",
+    "lane": "fringe",
+    "source": "PRJ",
+    "tag": "psych-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:26.207360+00:00"
+  },
+  "ecceshnak|annao|coreprog|prj|avantprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Ecce Shnak",
+    "track": "Anna O",
+    "album": "Anna O",
+    "uri": "spotify:track:7zzdQTBKnFrQxf3DUdJjiV",
+    "lane": "core-prog",
+    "source": "PRJ",
+    "tag": "avant-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:27.220851+00:00"
+  },
+  "lorchid\u00e9ecosmique|orkb3|fringe|prj|postrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "L'Orchid\u00e9e Cosmique",
+    "track": "Ork-B3",
+    "album": "Ork-B3",
+    "uri": "spotify:track:2XR8MEUqeknzVNSPpiKiuQ",
+    "lane": "fringe",
+    "source": "PRJ",
+    "tag": "post-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:27.872858+00:00"
+  },
+  "bastionrose|supernatural|coreprog|prj|crossoverprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Bastion Rose",
+    "track": "Supernatural",
+    "album": "Supernatural",
+    "uri": "spotify:track:5LMGId7S97hdQtJ7nDvO5y",
+    "lane": "core-prog",
+    "source": "PRJ",
+    "tag": "crossover-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:28.523589+00:00"
+  },
+  "stevenwilson|onchapelslope|coreprog|progreport|artrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Steven Wilson",
+    "track": "On Chapel Slope",
+    "album": "On Chapel Slope",
+    "uri": "spotify:track:21txvwAqhszJq4tgP6rNww",
+    "lane": "core-prog",
+    "source": "ProgReport",
+    "tag": "art-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:29.541336+00:00"
+  },
+  "temic|ceiba|coreprog|progreport|progmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "TEMIC",
+    "track": "Casting Stone",
+    "album": "Ceiba",
+    "uri": "spotify:track:7yES7b9oQpkEcJCfRTyLJy",
+    "lane": "core-prog",
+    "source": "ProgReport",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:30.156810+00:00"
+  },
+  "downesbraideassociation|trauma|coreprog|progreport|crossoverprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Downes Braide Association",
+    "track": "Hello, Hello",
+    "album": "Trauma",
+    "uri": "spotify:track:6VMubkiW0GucaoNy1sCysU",
+    "lane": "core-prog",
+    "source": "ProgReport",
+    "tag": "crossover-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:30.902442+00:00"
+  },
+  "universzero|jacktheripper|scene|wikipedia|rioarchive1979|": {
+   "status": "verified",
+   "record": {
+    "artist": "Univers Zero",
+    "track": "Jack the Ripper",
+    "album": "H\u00e9r\u00e9sie",
+    "uri": "spotify:track:4tXjqcTP3L3z8x4LF6Jf6q",
+    "lane": "scene",
+    "source": "Wikipedia",
+    "tag": "RIO archive 1979",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:32.089897+00:00"
+  },
+  "ecceshnak|annao|wildcard|prj|avantprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Ecce Shnak",
+    "track": "Anna O",
+    "album": "Anna O",
+    "uri": "spotify:track:7zzdQTBKnFrQxf3DUdJjiV",
+    "lane": "wildcard",
+    "source": "PRJ",
+    "tag": "avant-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:33.792167+00:00"
+  },
+  "temic|ashes|coreprog|subway|progmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Temic",
+    "track": "Ashes",
+    "album": "Ashes",
+    "uri": "spotify:track:03tVF8QTPQET2d2V635gUn",
+    "lane": "core-prog",
+    "source": "Subway",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:34.698433+00:00"
+  },
+  "motherofmillions|thewar|coreprog|tpm|progmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Mother of Millions",
+    "track": "The War",
+    "album": "T",
+    "uri": "spotify:track:3Peun88SNDC3Zf5IjkdS1A",
+    "lane": "core-prog",
+    "source": "TPM",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:35.353546+00:00"
+  },
+  "hippotraktor|adifferentnow|coreprog|subway|postmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Hippotraktor",
+    "track": "A Different Now",
+    "album": "A Different Now",
+    "uri": "spotify:track:1bzrway1Jd5YCrXC8K59Wb",
+    "lane": "core-prog",
+    "source": "Subway",
+    "tag": "post-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:31:35.988893+00:00"
+  },
+  "egokills|knucklechoke|fringe|prj|hardrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Egokills",
+    "track": "Knuckle Choke",
+    "album": "Dead Flowers",
+    "uri": "spotify:track:6Ada5CMVgS6nnv6aTygvuL",
+    "lane": "fringe",
+    "source": "PRJ",
+    "tag": "hard-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:26.214708+00:00"
+  },
+  "williambasinski|passinthecupofsorrows11|fringe|prj|ambient|": {
+   "status": "verified",
+   "record": {
+    "artist": "William Basinski",
+    "track": "Passing the Cup of Sorrows 1.1",
+    "album": "Passing the Cup of Sorrows 1.1",
+    "uri": "spotify:track:4XBabOsUmMQb8N06GQy5hr",
+    "lane": "fringe",
+    "source": "PRJ",
+    "tag": "ambient",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:27.020590+00:00"
+  },
+  "compassionizer|somethattroubleyou|scene|prj|chamberrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Compassionizer",
+    "track": "Some That Trouble You",
+    "album": "The Faithful of the Land",
+    "uri": "spotify:track:7tcnQlMQbmF3nklj7gMVPU",
+    "lane": "scene",
+    "source": "PRJ",
+    "tag": "chamber-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:27.811507+00:00"
+  },
+  "zao|isis|scene|prj|zeuhl|": {
+   "status": "verified",
+   "record": {
+    "artist": "Zao",
+    "track": "Isis",
+    "album": "Osiris",
+    "uri": "spotify:track:5nJ7YSO0UmgcBUr50Ry8Xd",
+    "lane": "scene",
+    "source": "PRJ",
+    "tag": "zeuhl",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:28.286488+00:00"
+  },
+  "yomiship|tailoftheangrygoldfish|fringe|prj|mathrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Yomi Ship",
+    "track": "Tail Of The Angry Goldfish",
+    "album": "Baku",
+    "uri": "spotify:track:3doCHHuDsmBkg2YjRgiixI",
+    "lane": "fringe",
+    "source": "PRJ",
+    "tag": "math-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:28.931295+00:00"
+  },
+  "hibushibire|invocationandritualdanceoftheelectricnonsense|wildcard|prj|heavypsych|": {
+   "status": "verified",
+   "record": {
+    "artist": "Hibushibire",
+    "track": "Invocation and Ritual Dance of the Electric Nonsense",
+    "album": "Phantom Fuzzy Exotica",
+    "uri": "spotify:track:3HpR6hPNwsboyjXfTFB6G0",
+    "lane": "wildcard",
+    "source": "PRJ",
+    "tag": "heavy-psych",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:29.836200+00:00"
+  },
+  "pilotinthepicture|run|coreprog|prj|postprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Pilotinthepicture",
+    "track": "Run",
+    "album": "Run",
+    "uri": "spotify:track:3dRbpeHwuKQxaWS0l31i1u",
+    "lane": "core-prog",
+    "source": "PRJ",
+    "tag": "post-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:30.424346+00:00"
+  },
+  "prisma|aether|coreprog|prj|heavyprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Prisma",
+    "track": "Aether",
+    "album": "Aether",
+    "uri": "spotify:track:4o22b44lCfKV5LExy36wFN",
+    "lane": "core-prog",
+    "source": "PRJ",
+    "tag": "heavy-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:31.498779+00:00"
+  },
+  "jasmeno|acodeofequivocation|fringe|prj|cinematicmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Jasmeno",
+    "track": "A Code of Equivocation",
+    "album": "Assemblage of Cinematic Idioms",
+    "uri": "spotify:track:0ayqPfJGPuDFwl0Hlr2hiv",
+    "lane": "fringe",
+    "source": "PRJ",
+    "tag": "cinematic-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:33.707324+00:00"
+  },
+  "tasgeelatalhusni|spacetune|jazzfusion|acl|experimental|": {
+   "status": "verified",
+   "record": {
+    "artist": "Tasgeelat Al-Husni",
+    "track": "Spacetune",
+    "album": "Shell and Core",
+    "uri": "spotify:track:0AbfFlOn9eXUmFPhxTaSow",
+    "lane": "jazz-fusion",
+    "source": "ACL",
+    "tag": "experimental",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:35.911316+00:00"
+  },
+  "stevewilson|quietgirl|jazzfusion|jazzword|lyricjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Steve Wilson",
+    "track": "Quiet Girl",
+    "album": "Enduring Sonance",
+    "uri": "spotify:track:1FajInULL5OAtVCkkvBQ62",
+    "lane": "jazz-fusion",
+    "source": "JazzWord",
+    "tag": "lyric-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:36.554291+00:00"
+  },
+  "chemtrail|crossingthenight|fringe|postrock|postrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Chemtrail",
+    "track": "Crossing the Night",
+    "album": "Crossing the Night",
+    "uri": "spotify:track:0nvqkoVbIPAFHoJ7h9sCNr",
+    "lane": "fringe",
+    "source": "postrock",
+    "tag": "post-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:37.296084+00:00"
+  },
+  "ourceasingvoice|theoriginofeverything|fringe|postrock|postmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Our Ceasing Voice",
+    "track": "The Man You Wanted Me To Be",
+    "album": "The Origin of Everything",
+    "uri": "spotify:track:4k23oOhkkfqviLIz6FK21b",
+    "lane": "fringe",
+    "source": "postrock",
+    "tag": "post-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:37.925853+00:00"
+  },
+  "onceuponawinter|onelastwalk|fringe|postrock|postrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Once Upon A Winter",
+    "track": "One Last Walk",
+    "album": "One Last Walk",
+    "uri": "spotify:track:7LWiZgO78QGmKkUsmipH7G",
+    "lane": "fringe",
+    "source": "postrock",
+    "tag": "post-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:38.560776+00:00"
+  },
+  "gatosken|baratridazzurroepozzidifuoco|fringe|postrock|postrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Gat Osken",
+    "track": "Green Streams",
+    "album": "Baratri d'Azzurro e Pozzi di Fuoco",
+    "uri": "spotify:track:0EXYnUFi44lSBhsPwaTA5z",
+    "lane": "fringe",
+    "source": "postrock",
+    "tag": "post-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:39.548236+00:00"
+  },
+  "universzero|jacktheripper|scene|wikipedia|chamberrock|spotifytrack4txjqctp3l3z8x4lf6jf6q": {
+   "status": "verified",
+   "record": {
+    "artist": "Univers Zero",
+    "track": "Jack the Ripper",
+    "album": "H\u00e9r\u00e9sie",
+    "uri": "spotify:track:4tXjqcTP3L3z8x4LF6Jf6q",
+    "lane": "scene",
+    "source": "Wikipedia",
+    "tag": "chamber-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:40.062275+00:00"
+  },
+  "magma|mekanikkommandoh|scene|wikipedia|zeuhl|spotifytrack2qxmsz31xzwvlyulbmaix5": {
+   "status": "verified",
+   "record": {
+    "artist": "Magma",
+    "track": "Mekanik kommandoh",
+    "album": "Trilogie au trianon / mdk",
+    "uri": "spotify:track:2qxmsz31XZwvlyulbMAix5",
+    "lane": "scene",
+    "source": "Wikipedia",
+    "tag": "zeuhl",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:40.359442+00:00"
+  },
+  "artbears|freedom|scene|wikipedia|avantprog|spotifytrack7osdeeccmguw1jlrxnwzxx": {
+   "status": "verified",
+   "record": {
+    "artist": "Art Bears",
+    "track": "Freedom",
+    "album": "The World As It Is Today",
+    "uri": "spotify:track:7oSdeeccmgUw1jLRxNWZxX",
+    "lane": "scene",
+    "source": "Wikipedia",
+    "tag": "avant-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:40.808081+00:00"
+  },
+  "artzoyd|brigadessp\u00e9ciales|scene|wikipedia|chamberrock|spotifytrack6wypsqr80imxon7s46wg2h": {
+   "status": "verified",
+   "record": {
+    "artist": "Art Zoyd",
+    "track": "Brigades sp\u00e9ciales",
+    "album": "Symphonie pour le jour o\u00f9 br\u00fbleront les cit\u00e9s",
+    "uri": "spotify:track:6wypsQR80IMxoN7S46Wg2H",
+    "lane": "scene",
+    "source": "Wikipedia",
+    "tag": "chamber-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:41.124592+00:00"
+  },
+  "guapo|jeweledturtle|scene|wikipedia|avantprog|spotifytrack5mqct54opcdgwg2dxqgvnr": {
+   "status": "verified",
+   "record": {
+    "artist": "Guapo",
+    "track": "Jeweled Turtle",
+    "album": "Elixirs",
+    "uri": "spotify:track:5mQct54OpcDGWG2dxqGVNR",
+    "lane": "scene",
+    "source": "Wikipedia",
+    "tag": "avant-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:41.430823+00:00"
+  },
+  "adrianozanni|crisopoli|fringe|acl|dub|": {
+   "status": "verified",
+   "record": {
+    "artist": "Adriano Zanni",
+    "track": "Crisopoli",
+    "album": "Crisopoli",
+    "uri": "spotify:track:1LaEAzGgmOYrS9ZNzYHtwY",
+    "lane": "fringe",
+    "source": "ACL",
+    "tag": "dub",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:41:42.192617+00:00"
+  },
+  "amnion|perishtwice|fringe|prj|progmetal|spotifytrack7anu82yqajyycpujnvj8bc": {
+   "status": "verified",
+   "record": {
+    "artist": "Amnion",
+    "track": "Perish Twice",
+    "album": "Perish Twice",
+    "uri": "spotify:track:7Anu82yQaJyYcpuJNvj8Bc",
+    "lane": "fringe",
+    "source": "PRJ",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:42:53.286161+00:00"
+  },
+  "siavashamini|leprousdoubtforh\u00e0nm\u1eb7ct\u1eed|fringe|acl|darkambient|": {
+   "status": "verified",
+   "record": {
+    "artist": "Siavash Amini",
+    "track": "Leprous Doubt (for H\u00e0n M\u1eb7c T\u1eed)",
+    "album": "Songs for Sad Poets Vol. III",
+    "uri": "spotify:track:21XY7n8AEYOYexqWSEbWKA",
+    "lane": "fringe",
+    "source": "ACL",
+    "tag": "dark-ambient",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:42:53.923399+00:00"
+  },
+  "kerematalay|orka|fringe|postrock|postrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Kerem Atalay",
+    "track": "Orka",
+    "album": "Orka",
+    "uri": "spotify:track:2wipofD1CqUdCMXyDftaH9",
+    "lane": "fringe",
+    "source": "postrock",
+    "tag": "post-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:42:55.012509+00:00"
+  },
+  "theseweakteeth|ataleinthebreezeofcarsandtrees|fringe|postrock|mathrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "These Weak Teeth",
+    "track": "A Brick; A Key to the City",
+    "album": "A Tale in the Breeze of Cars and Trees",
+    "uri": "spotify:track:0gh50P9md1gSOgIk037zla",
+    "lane": "fringe",
+    "source": "postrock",
+    "tag": "math-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-05T18:42:55.828511+00:00"
+  },
+  "sydarthur|evolution|scene|wikipedia|canterburyrevival|": {
+   "status": "verified",
+   "record": {
+    "artist": "Syd Arthur",
+    "track": "Evolution",
+    "album": "Apricity",
+    "uri": "spotify:track:1mov8FlmSqQq8ShObxHGwL",
+    "lane": "scene",
+    "source": "Wikipedia",
+    "tag": "canterbury-revival",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:49.429181+00:00"
+  },
+  "caravan|golfgirl|scene|wikipedia|canterbury|spotifytrack5zb02hrs3lexmrbun5ces9": {
+   "status": "verified",
+   "record": {
+    "artist": "Caravan",
+    "track": "Golf Girl",
+    "album": "In The Land Of Grey And Pink",
+    "uri": "spotify:track:5Zb02HRs3lExMRbuN5CES9",
+    "lane": "scene",
+    "source": "Wikipedia",
+    "tag": "canterbury",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:49.775003+00:00"
+  },
+  "softmachine|slightlyallthetime|scene|wikipedia|jazzrock|spotifytrack4jfof7zeotu5fvgv3qpn7t": {
+   "status": "verified",
+   "record": {
+    "artist": "Soft Machine",
+    "track": "Slightly All The Time",
+    "album": "Third",
+    "uri": "spotify:track:4JFoF7zEoTU5FvGV3qpn7T",
+    "lane": "scene",
+    "source": "Wikipedia",
+    "tag": "jazz-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:50.119880+00:00"
+  },
+  "matchingmole|ocaroline|scene|wikipedia|canterbury|spotifytrack2h6hz6xx1zb6camiiwsvtw": {
+   "status": "verified",
+   "record": {
+    "artist": "Matching Mole",
+    "track": "O'Caroline",
+    "album": "Matching Mole",
+    "uri": "spotify:track:2h6HZ6Xx1ZB6CAMiiwSVTW",
+    "lane": "scene",
+    "source": "Wikipedia",
+    "tag": "canterbury",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:50.461966+00:00"
+  },
+  "egg|fugueindminor|scene|wikipedia|canterburyprog|spotifytrack5ib4wq84dgkgyjienf5fzn": {
+   "status": "verified",
+   "record": {
+    "artist": "Egg",
+    "track": "Fugue In D Minor",
+    "album": "Egg",
+    "uri": "spotify:track:5Ib4wQ84DGKGyJieNF5FZN",
+    "lane": "scene",
+    "source": "Wikipedia",
+    "tag": "canterbury-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:50.759252+00:00"
+  },
+  "robertwyatt|seasong|archive|wikipedia|artrock|spotifytrack3vf6nsylwt9grg30nrivk1": {
+   "status": "verified",
+   "record": {
+    "artist": "Robert Wyatt",
+    "track": "Sea Song",
+    "album": "Rock Bottom",
+    "uri": "spotify:track:3vF6NsyLWT9GRG30nrivk1",
+    "lane": "archive",
+    "source": "Wikipedia",
+    "tag": "art-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:51.112202+00:00"
+  },
+  "gong|flyingteapotremastered2018|archive|wikipedia|spacepsych|spotifytrack2lsqwgzypemb7sozrqtkof": {
+   "status": "verified",
+   "record": {
+    "artist": "Gong",
+    "track": "Flying Teapot - Remastered 2018",
+    "album": "Flying Teapot (Deluxe Edition)",
+    "uri": "spotify:track:2LsqWGzYPEMB7SoZRqtKOF",
+    "lane": "archive",
+    "source": "Wikipedia",
+    "tag": "space-psych",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:51.522662+00:00"
+  },
+  "kevinayers|ohwotadream2003remaster|archive|wikipedia|psychedelicpop|spotifytrack5xtlrcegc4siwsyziqt0un": {
+   "status": "verified",
+   "record": {
+    "artist": "Kevin Ayers",
+    "track": "Oh! Wot a Dream - 2003 Remaster",
+    "album": "Bananamour",
+    "uri": "spotify:track:5xtlRCEGc4SIwsYZIQt0uN",
+    "lane": "archive",
+    "source": "Wikipedia",
+    "tag": "psychedelic-pop",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:51.817378+00:00"
+  },
+  "skylake|wideopen|coreprog|totw|progrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Skylake",
+    "track": "Wide Open",
+    "album": "Wide Open",
+    "uri": "spotify:track:6Xd9zLpANJVd4qqmYokWeJ",
+    "lane": "core-prog",
+    "source": "TOTW",
+    "tag": "prog-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:52.365703+00:00"
+  },
+  "bosskeloid|pedestal|coreprog|totw|heavyprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Boss Keloid",
+    "track": "Pedestal",
+    "album": "Pedestal",
+    "uri": "spotify:track:3bok7IaX8Kf0ofNfzMNgvB",
+    "lane": "core-prog",
+    "source": "TOTW",
+    "tag": "heavy-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:53.186586+00:00"
+  },
+  "alcest|protectionliveathellfest2022|fringe|totw|blackgaze|": {
+   "status": "verified",
+   "record": {
+    "artist": "Alcest",
+    "track": "Protection - Live at Hellfest 2022",
+    "album": "Protection (Live at Hellfest 2022)",
+    "uri": "spotify:track:7551W5G8cNmuX26MwOGUcr",
+    "lane": "fringe",
+    "source": "TOTW",
+    "tag": "blackgaze",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:53.877510+00:00"
+  },
+  "arcaneallies|aestesia|wildcard|totw|krautrockpsych|": {
+   "status": "verified",
+   "record": {
+    "artist": "Arcane Allies",
+    "track": "Aestesia",
+    "album": "Aestesia",
+    "uri": "spotify:track:6nklk5dfHx1lg5SPWatlV6",
+    "lane": "wildcard",
+    "source": "TOTW",
+    "tag": "krautrock-psych",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:54.466864+00:00"
+  },
+  "scardust|symphonyfeatmiaasano|wildcard|totw|progmetalcover|": {
+   "status": "verified",
+   "record": {
+    "artist": "Scardust",
+    "track": "Symphony (feat. Mia Asano)",
+    "album": "Symphony (feat. Mia Asano)",
+    "uri": "spotify:track:08yQ3CQVWTKjFBUje8rYAt",
+    "lane": "wildcard",
+    "source": "TOTW",
+    "tag": "prog-metal-cover",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:55.213648+00:00"
+  },
+  "hypno5e|tramenoire|fringe|totw|atmosphericprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Hypno5e",
+    "track": "Trame Noire",
+    "album": "Trame Noire",
+    "uri": "spotify:track:0y1mSLkaqkXzFUShJEJgVE",
+    "lane": "fringe",
+    "source": "TOTW",
+    "tag": "atmospheric-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:55.862617+00:00"
+  },
+  "kolmancalvert|kain|fringe|prj|altprog|spotifytrack7bpq9fgjpborpzfqll75o1": {
+   "status": "verified",
+   "record": {
+    "artist": "Kolman & Calvert",
+    "track": "Kain",
+    "album": "Kain",
+    "uri": "spotify:track:7BPQ9fGJpBOrpZFQlL75O1",
+    "lane": "fringe",
+    "source": "PRJ",
+    "tag": "alt-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:56.164726+00:00"
+  },
+  "thot|whatshallwedonow|wildcard|prj|cover|spotifytrack6zfnjog5ox7sbgz6fsg48o": {
+   "status": "verified",
+   "record": {
+    "artist": "THOT",
+    "track": "What Shall We Do Now",
+    "album": "The Dungeon Tapes",
+    "uri": "spotify:track:6zfNJog5Ox7SbGz6fsG48O",
+    "lane": "wildcard",
+    "source": "PRJ",
+    "tag": "cover",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:56.458741+00:00"
+  },
+  "crownlands|castingstones|coreprog|prj|progrock|spotifytrack0tdlswa4cefkyruknlidy1": {
+   "status": "verified",
+   "record": {
+    "artist": "Crown Lands",
+    "track": "Casting Stones",
+    "album": "Casting Stones",
+    "uri": "spotify:track:0TdLswA4ceFkyrUkNlidY1",
+    "lane": "core-prog",
+    "source": "PRJ",
+    "tag": "prog-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:56.765463+00:00"
+  },
+  "earlymoods|readyforthegrave|wildcard|prj|occultrock|spotifytrack46vwgdkyzhy1wpvlez2gzw": {
+   "status": "verified",
+   "record": {
+    "artist": "Early Moods",
+    "track": "Ready For The Grave",
+    "album": "Ready For The Grave",
+    "uri": "spotify:track:46vWgdKyzHy1wpvleZ2gzw",
+    "lane": "wildcard",
+    "source": "PRJ",
+    "tag": "occult-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:57.279586+00:00"
+  },
+  "splink|thewatersofkashgar|coreprog|prj|britishprog|spotifytrack5mnrbb3bjoljs1j2ckvfz1": {
+   "status": "verified",
+   "record": {
+    "artist": "Splink",
+    "track": "The Waters of Kashgar",
+    "album": "Taklamakan (Narrated Version)",
+    "uri": "spotify:track:5mNRbB3bJoLJs1J2cKvFZ1",
+    "lane": "core-prog",
+    "source": "PRJ",
+    "tag": "british-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:57.649805+00:00"
+  },
+  "temic|asunder|coreprog|progspace|progmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "TEMIC",
+    "track": "Asunder",
+    "album": "Ceiba",
+    "uri": "spotify:track:4zsSpfAX2TAe69quAq4xS5",
+    "lane": "core-prog",
+    "source": "Progspace",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:58.320573+00:00"
+  },
+  "bigmoth|mantreei|fringe|progspace|progmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Bigmoth",
+    "track": "Mantree II: Coma",
+    "album": "Mantree II: Coma",
+    "uri": "spotify:track:3NeJlNkqGf1flYxp610puL",
+    "lane": "fringe",
+    "source": "Progspace",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:58.972337+00:00"
+  },
+  "xeelee|cycles|coreprog|progspace|prog|": {
+   "status": "verified",
+   "record": {
+    "artist": "XEELEE",
+    "track": "Cycles",
+    "album": "Cycles",
+    "uri": "spotify:track:2Hl33yjx9Wcufy8XOsUnxb",
+    "lane": "core-prog",
+    "source": "Progspace",
+    "tag": "prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:25:59.462868+00:00"
+  },
+  "applesauce|ndujanokami|wildcard|progspace|experimental|": {
+   "status": "verified",
+   "record": {
+    "artist": "Apple Sauce",
+    "track": "'Nduja No Kami",
+    "album": "'Nduja No Kami",
+    "uri": "spotify:track:2j7vXbUeLajsliBJqIqugE",
+    "lane": "wildcard",
+    "source": "Progspace",
+    "tag": "experimental",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:26:00.268035+00:00"
+  },
+  "hour|ghostbridge|coreprog|acl|postrock|spotifytrack6f556vjmgwmljd2z06xyd3": {
+   "status": "verified",
+   "record": {
+    "artist": "Hour",
+    "track": "Ghost Bridge",
+    "album": "Ghost Bridge",
+    "uri": "spotify:track:6f556VjMgwmljd2z06XyD3",
+    "lane": "core-prog",
+    "source": "ACL",
+    "tag": "post-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:26:00.718652+00:00"
+  },
+  "\u00fcmlaut|coldremains|fringe|acl|fieldrecordings|spotifytrack5o7l5goizocnehfxmvfx2y": {
+   "status": "verified",
+   "record": {
+    "artist": "\u00dcmlaut",
+    "track": "Cold Remains",
+    "album": "Listening from (the) Inside",
+    "uri": "spotify:track:5o7L5GoizocnEHfXMVFx2y",
+    "lane": "fringe",
+    "source": "ACL",
+    "tag": "field-recordings",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:26:01.037151+00:00"
+  },
+  "emnam\u00e2aref|ouverture25|fringe|acl|oud|spotifytrack58vaqkb4t167g2gyxs8xwu": {
+   "status": "verified",
+   "record": {
+    "artist": "Emna M\u00e2aref",
+    "track": "Ouverture\u201925",
+    "album": "Ama Lel Hawa",
+    "uri": "spotify:track:58VAQkb4T167G2gyXS8xWU",
+    "lane": "fringe",
+    "source": "ACL",
+    "tag": "oud",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:26:01.457463+00:00"
+  },
+  "themimasparadox|cosmicsolitude|wildcard|tpm|electronic|spotifytrack5bsj485xkwiv3swi6jmrfl": {
+   "status": "verified",
+   "record": {
+    "artist": "The Mimas Paradox",
+    "track": "Cosmic Solitude",
+    "album": "Resonance",
+    "uri": "spotify:track:5BSj485Xkwiv3SWI6JmRFL",
+    "lane": "wildcard",
+    "source": "TPM",
+    "tag": "electronic",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:26:02.307333+00:00"
+  },
+  "drowningsteps|theangelsandtheplayground|coreprog|tpm|melodicprog|spotifytrack45v3tw8ih0zk2dhjhibt8p": {
+   "status": "verified",
+   "record": {
+    "artist": "Drowning Steps",
+    "track": "The Angels and the Playground",
+    "album": "The Bravery of a Tireless Mind: Book One",
+    "uri": "spotify:track:45v3tw8ih0Zk2DHJhIBt8p",
+    "lane": "core-prog",
+    "source": "TPM",
+    "tag": "melodic-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:26:02.675560+00:00"
+  },
+  "ivoperelman|phosphene|fringe|jazzword|freeimprov|spotifytrack4hibpzgppnibm2otepto8k": {
+   "status": "verified",
+   "record": {
+    "artist": "Ivo Perelman",
+    "track": "Phosphene",
+    "album": "Synesthesia",
+    "uri": "spotify:track:4HIbpzgPpniBM2otePto8k",
+    "lane": "fringe",
+    "source": "JazzWord",
+    "tag": "free-improv",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:26:03.017623+00:00"
+  },
+  "jamesbrandonlewis|omnipresent|fringe|jazzword|spiritualfree|spotifytrack4hwxcapbysm2jwiy8ifuzz": {
+   "status": "verified",
+   "record": {
+    "artist": "James Brandon Lewis",
+    "track": "Omnipresent",
+    "album": "Omni",
+    "uri": "spotify:track:4hWXCapBYSM2Jwiy8IfuZZ",
+    "lane": "fringe",
+    "source": "JazzWord",
+    "tag": "spiritual-free",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:26:03.379540+00:00"
+  },
+  "charlestolliver|paperman|jazzfusion|jazzword|hardboparchival|spotifytrack1z3ygtbm2im2twavzp6tjf": {
+   "status": "verified",
+   "record": {
+    "artist": "Charles Tolliver",
+    "track": "Paper Man",
+    "album": "Charles Tolliver All Stars: Right Now... And Then (Deluxe Edition)",
+    "uri": "spotify:track:1Z3YGtbM2IM2tWAVzP6Tjf",
+    "lane": "jazz-fusion",
+    "source": "JazzWord",
+    "tag": "hardbop-archival",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:26:03.713519+00:00"
+  },
+  "masayokoketsu|hatsurai|fringe|fjc|saxdrumsduo|spotifytrack3ijenenu9muuqly514awif": {
+   "status": "verified",
+   "record": {
+    "artist": "Masayo Koketsu",
+    "track": "hatsurai",
+    "album": "Veins of Rain",
+    "uri": "spotify:track:3iJeNEnU9MuUqly514AWIf",
+    "lane": "fringe",
+    "source": "FJC",
+    "tag": "sax-drums-duo",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:26:04.078682+00:00"
+  },
+  "stevehillage|thesalmonsong2006digitalremaster|archive|wikipedia|spacepsych|spotifytrack7aslwn5cjwzd9jdgwr7dtk": {
+   "status": "verified",
+   "record": {
+    "artist": "Steve Hillage",
+    "track": "The Salmon Song - 2006 Digital Remaster",
+    "album": "Fish Rising",
+    "uri": "spotify:track:7asLWN5CjWZd9Jdgwr7dTK",
+    "lane": "archive",
+    "source": "Wikipedia",
+    "tag": "space-psych",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:26:04.635485+00:00"
+  },
+  "hilltopsarefordreamers|thedarkestwinter|coreprog|prj|atmosphericmetal|spotifytrack5esx1igajhw3fydxkkiuxx": {
+   "status": "verified",
+   "record": {
+    "artist": "Hilltops Are for Dreamers",
+    "track": "The Darkest Winter",
+    "album": "The Darkest Winter",
+    "uri": "spotify:track:5ESx1IgAjhW3fYDXkKiuxX",
+    "lane": "core-prog",
+    "source": "PRJ",
+    "tag": "atmospheric-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:26:05.622497+00:00"
+  },
+  "traels|theweightofease|fringe|prj|postmetal|spotifytrack69re9y96wkhcuabdldt4jo": {
+   "status": "verified",
+   "record": {
+    "artist": "TRAELS",
+    "track": "The Weight Of Ease",
+    "album": "The Weight Of Ease",
+    "uri": "spotify:track:69Re9y96wkHcuAbDLdt4jo",
+    "lane": "fringe",
+    "source": "PRJ",
+    "tag": "post-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:26:46.434938+00:00"
+  },
+  "\u00f8lyp|molden|fringe|prj|darkambient|spotifytrack3ighi4ygvx4wjs1wcw2erw": {
+   "status": "verified",
+   "record": {
+    "artist": "\u00d8lyp",
+    "track": "Molden",
+    "album": "I(m)MORTAL",
+    "uri": "spotify:track:3iGHi4ygvx4WJs1WCW2ERw",
+    "lane": "fringe",
+    "source": "PRJ",
+    "tag": "dark-ambient",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:28:32.873092+00:00"
+  },
+  "thekeening|alittlebitofblood|wildcard|prj|darkfolk|spotifytrack5824u8bz8lnjr2ang8th4j": {
+   "status": "verified",
+   "record": {
+    "artist": "The Keening",
+    "track": "A Little Bit Of Blood",
+    "album": "Devotion III \u2013 The King",
+    "uri": "spotify:track:5824U8bz8LnJR2Ang8th4j",
+    "lane": "wildcard",
+    "source": "PRJ",
+    "tag": "dark-folk",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:28:33.945476+00:00"
+  },
+  "mikeratledge|riddlesofthesphinxsequence2|archive|wikipedia|minimalism|spotifytrack2ljzymxa1ex2keoxokuduj": {
+   "status": "verified",
+   "record": {
+    "artist": "Mike Ratledge",
+    "track": "Riddles of The Sphinx Sequence 2",
+    "album": "Riddles of The Sphinx",
+    "uri": "spotify:track:2ljzymXa1ex2KeoxoKuduj",
+    "lane": "archive",
+    "source": "Wikipedia",
+    "tag": "minimalism",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-12T14:28:34.453010+00:00"
+  },
+  "magma|koba\u00efa|archive|wikipedia|zeuhl|spotifytrack0arlyybd9swge5ypinznex": {
+   "status": "verified",
+   "record": {
+    "artist": "Magma",
+    "track": "Koba\u00efa",
+    "album": "Koba\u00efa",
+    "uri": "spotify:track:0ArLyyBD9Swge5yPiNzNEx",
+    "lane": "archive",
+    "source": "Wikipedia",
+    "tag": "zeuhl",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:42.493996+00:00"
+  },
+  "shubniggurath|incipittragaedia|archive|editorial|avantprog|spotifytrack5je9kjhkbpymzmji0odogy": {
+   "status": "verified",
+   "record": {
+    "artist": "Shub Niggurath",
+    "track": "Incipit Tragaedia",
+    "album": "Les Morts Vont Vite",
+    "uri": "spotify:track:5Je9kJhkbpYMzMji0OdoGY",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "avant-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:42.820975+00:00"
+  },
+  "etronfouleloublan|mimi|archive|editorial|avantprog|spotifytrack3qmvix9zl3fommkcwfguni": {
+   "status": "verified",
+   "record": {
+    "artist": "Etron Fou Leloublan",
+    "track": "Mimi",
+    "album": "Les poumons gonfl\u00e9s",
+    "uri": "spotify:track:3QmVIx9zL3fOmMkcwfgUNi",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "avant-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:43.166765+00:00"
+  },
+  "zao|joyl|archive|editorial|zeuhl|spotifytrack66rfysnd03uqdsjrqgtwtf": {
+   "status": "verified",
+   "record": {
+    "artist": "Zao",
+    "track": "Joyl",
+    "album": "Shekina",
+    "uri": "spotify:track:66rfysnD03uqdSJRQgtwTF",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "zeuhl",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:43.638311+00:00"
+  },
+  "weidorje|booldemug|archive|editorial|zeuhl|spotifytrack3elikbzbwu7k5ssajz5q5x": {
+   "status": "verified",
+   "record": {
+    "artist": "Weidorje",
+    "track": "Booldemug",
+    "album": "Weidorje",
+    "uri": "spotify:track:3elIkBzbWu7K5SSAJz5q5x",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "zeuhl",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:43.931393+00:00"
+  },
+  "artzoyd|sortie134pt2|archive|editorial|chamberrock|spotifytrack3pbd7pvrdt48p38wxfq1px": {
+   "status": "verified",
+   "record": {
+    "artist": "Art Zoyd",
+    "track": "Sortie 134, pt. 2",
+    "album": "Le mariage du ciel et de l'enfer (Musique du ballet de Roland Petit 1985)",
+    "uri": "spotify:track:3pbd7PVrdt48P38WXFq1pX",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "chamber-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:44.576440+00:00"
+  },
+  "heldon|virginswedishblues|archive|editorial|electronique|spotifytrack2zlvx0z10qctonn9ozhdio": {
+   "status": "verified",
+   "record": {
+    "artist": "Heldon",
+    "track": "Virgin Swedish Blues",
+    "album": "It's Always Rock 'n' Roll (Heldon III)",
+    "uri": "spotify:track:2ZLVx0z10QCtONN9OZHDIO",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "electronique",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:44.871798+00:00"
+  },
+  "cyrilleverdeaux|1stmouvement|archive|editorial|prog|spotifytrack78eremcr0ksdscqza0e0cp": {
+   "status": "verified",
+   "record": {
+    "artist": "Cyrille Verdeaux",
+    "track": "1st Mouvement",
+    "album": "Clearlight Symphony",
+    "uri": "spotify:track:78eRemCR0KSDSCQza0E0CP",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:45.266308+00:00"
+  },
+  "khadavra|hypnagogia|archive|prj|spacerock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Khadavra",
+    "track": "Den f\u00f6rsta vilan",
+    "album": "A True Image of the Infinite Mind",
+    "uri": "spotify:track:3YxyPZWWJ4ked0PFaGrnzH",
+    "lane": "archive",
+    "source": "PRJ",
+    "tag": "space rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:46.131551+00:00"
+  },
+  "koenjihyakkei|nivraym|scene|editorial|zeuhl|spotifytrack3r1jp7hdprne7ct9rcdtoo": {
+   "status": "verified",
+   "record": {
+    "artist": "Koenjihyakkei",
+    "track": "Nivraym",
+    "album": "Nivraym",
+    "uri": "spotify:track:3r1jp7hDprNe7ct9RCdtOO",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "zeuhl",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:46.527064+00:00"
+  },
+  "anginedepoitrine|matazyklek|scene|editorial|zeuhl|spotifytrack0goaj646z6ojv4lldpjfdt": {
+   "status": "verified",
+   "record": {
+    "artist": "Angine de Poitrine",
+    "track": "Mata Zyklek",
+    "album": "Vol.II",
+    "uri": "spotify:track:0gOaJ646z6OJv4lLDpjfDt",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "zeuhl",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:46.823321+00:00"
+  },
+  "guapo|twistedstemstheheliotrope|scene|editorial|avantprog|spotifytrack6z4andgbq35nlcb7mds0sz": {
+   "status": "verified",
+   "record": {
+    "artist": "Guapo",
+    "track": "Twisted Stems: The Heliotrope",
+    "album": "Elixirs",
+    "uri": "spotify:track:6z4AndgBQ35NlCb7mDs0sz",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "avant-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:47.270992+00:00"
+  },
+  "cheeraccident|smile|scene|editorial|avantprog|spotifytrack5wtrqq7wpsz38vo9irvzah": {
+   "status": "verified",
+   "record": {
+    "artist": "Cheer-Accident",
+    "track": "Smile",
+    "album": "Introducing Lemon",
+    "uri": "spotify:track:5WTRQQ7wpSZ38vO9iRvzaH",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "avant-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:47.655358+00:00"
+  },
+  "toundra|siete|scene|prj|instrumentalpostrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Toundra",
+    "track": "Eina",
+    "album": "Siete",
+    "uri": "spotify:track:6yo9OMjChkQbsdPP0vpnmk",
+    "lane": "scene",
+    "source": "PRJ",
+    "tag": "instrumental post-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:48.228657+00:00"
+  },
+  "purereasonrevolution|terrifyingangels|coreprog|tpa|prog|spotifytrack21ksv3p4lenuzunsbvgvre": {
+   "status": "verified",
+   "record": {
+    "artist": "Pure Reason Revolution",
+    "track": "Terrifying Angels",
+    "album": "Terrifying Angels",
+    "uri": "spotify:track:21KSV3p4lENuzUNSBVgVrE",
+    "lane": "core-prog",
+    "source": "TPA",
+    "tag": "prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:50.475532+00:00"
+  },
+  "thepineapplethief|scatteringlikeflies|coreprog|tpa|prog|spotifytrack2ns0hpsoqzebb2ogpgoywz": {
+   "status": "verified",
+   "record": {
+    "artist": "The Pineapple Thief",
+    "track": "Scattering Like Flies",
+    "album": "Far and Wide",
+    "uri": "spotify:track:2ns0HPsoqZebb2OGPgoyWz",
+    "lane": "core-prog",
+    "source": "TPA",
+    "tag": "prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:50.758406+00:00"
+  },
+  "motorikroadtrip|xenolith|fringe|prj|heavypsych|": {
+   "status": "verified",
+   "record": {
+    "artist": "Motorik Road Trip",
+    "track": "Xenolith",
+    "album": "Xenolith",
+    "uri": "spotify:track:23AJmWdEKV4wCCtgeHYWL2",
+    "lane": "fringe",
+    "source": "PRJ",
+    "tag": "heavy psych",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:51.628428+00:00"
+  },
+  "kraanerg|blessingsinsilksaffronandnaranji|fringe|tpa|avantrock|spotifytrack3onb18nlg7ariarspqyot2": {
+   "status": "verified",
+   "record": {
+    "artist": "Kraanerg",
+    "track": "Blessings in Silk, Saffron, and Naran-Ji",
+    "album": "Aria for Labellum Tongues",
+    "uri": "spotify:track:3onB18NlG7aRIArsPQYOt2",
+    "lane": "fringe",
+    "source": "TPA",
+    "tag": "avant-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:53.100002+00:00"
+  },
+  "eiv\u00f8r|ogm\u00e1ningr\u00e6tandthemooncried|wildcard|tpa|artpop|spotifytrack4kxiknbt3mtfjal2uaxpi6": {
+   "status": "verified",
+   "record": {
+    "artist": "Eiv\u00f8r",
+    "track": "Og m\u00e1nin gr\u00e6t / And The Moon Cried",
+    "album": "Tungl",
+    "uri": "spotify:track:4kXiknBT3mTfJal2uAXpi6",
+    "lane": "wildcard",
+    "source": "TPA",
+    "tag": "art-pop",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:53.435465+00:00"
+  },
+  "motorpsycho|thetower|fringe|editorial|psychprog|spotifytrack4t73fhqnzo4jqwc7xr8ifa": {
+   "status": "verified",
+   "record": {
+    "artist": "Motorpsycho",
+    "track": "The Tower",
+    "album": "The Tower",
+    "uri": "spotify:track:4t73fHqNZO4Jqwc7XR8IFa",
+    "lane": "fringe",
+    "source": "editorial",
+    "tag": "psych prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:54.898924+00:00"
+  },
+  "setna|tryptiqueia|scene|editorial|zeuhl|spotifytrack0lcgffsosjcqwrehak86if": {
+   "status": "verified",
+   "record": {
+    "artist": "Setna",
+    "track": "Tryptique I (a)",
+    "album": "Guerison",
+    "uri": "spotify:track:0lcGffsOsJCqWrEHAK86if",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "zeuhl",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:55.203299+00:00"
+  },
+  "atoll|loc\u00e9an|archive|editorial|prog|spotifytrack0quj68zjzm5v0ohed9v8id": {
+   "status": "verified",
+   "record": {
+    "artist": "Atoll",
+    "track": "L'Oc\u00e9an",
+    "album": "L'Oc\u00e9an",
+    "uri": "spotify:track:0QuJ68ZJzM5V0OhEd9v8ID",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:55.588948+00:00"
+  },
+  "universzero|dense|archive|editorial|chamberrock|spotifytrack1eggctznmx9w9qdoxrn29z": {
+   "status": "verified",
+   "record": {
+    "artist": "Univers Zero",
+    "track": "Dense",
+    "album": "Ceux du dehors",
+    "uri": "spotify:track:1EGgctzNmX9W9qDOXRn29Z",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "chamber-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:56.234900+00:00"
+  },
+  "albertmarcoeur|t\u00e9l\u00e9bonus|archive|editorial|avantpop|spotifytrack0umnvvqcgr5bo97zkxcxzo": {
+   "status": "verified",
+   "record": {
+    "artist": "Albert Marcoeur",
+    "track": "T\u00e9l\u00e9 Bonus",
+    "album": "Chansons Jamais Entendues \u00c0 La Radio",
+    "uri": "spotify:track:0umnvVqcgr5bo97zkxcXZO",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "avant-pop",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:56.541972+00:00"
+  },
+  "happytheman|steppingthroughtime|jazzfusion|editorial|progfusion|spotifytrack7qcw7fnkdhjsskohuxqfy1": {
+   "status": "verified",
+   "record": {
+    "artist": "Happy the Man",
+    "track": "Stepping Through Time",
+    "album": "The Muse Awakens",
+    "uri": "spotify:track:7qCw7FNkdhjssKOHuXQFY1",
+    "lane": "jazz-fusion",
+    "source": "editorial",
+    "tag": "prog fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:18:56.878966+00:00"
+  },
+  "weidorje|booldemug|archive|editorial|avantprog|spotifytrack3elikbzbwu7k5ssajz5q5x": {
+   "status": "verified",
+   "record": {
+    "artist": "Weidorje",
+    "track": "Booldemug",
+    "album": "Weidorje",
+    "uri": "spotify:track:3elIkBzbWu7K5SSAJz5q5x",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "avant-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:20:34.513577+00:00"
+  },
+  "michelstpere|startrek|coreprog|tpa|prog|spotifytrack46rap7suiuuj1mpkndd8n6": {
+   "status": "verified",
+   "record": {
+    "artist": "Michel St-Pere",
+    "track": "Star Trek",
+    "album": "Like Father Like Son",
+    "uri": "spotify:track:46Rap7SUIuUJ1MpKnDD8n6",
+    "lane": "core-prog",
+    "source": "TPA",
+    "tag": "prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:20:34.826397+00:00"
+  },
+  "setna|tryptiqueia|scene|editorial|avantprog|spotifytrack0lcgffsosjcqwrehak86if": {
+   "status": "verified",
+   "record": {
+    "artist": "Setna",
+    "track": "Tryptique I (a)",
+    "album": "Guerison",
+    "uri": "spotify:track:0lcGffsOsJCqWrEHAK86if",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "avant-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:20:35.374838+00:00"
+  },
+  "karcius|epilogue|jazzfusion|editorialcatalogverifiedpicksspotifysearch20261019|progfusion|spotifytrack7zk4owcjftb7izfrxx5erm": {
+   "status": "verified",
+   "record": {
+    "artist": "Karcius",
+    "track": "Epilogue",
+    "album": "Kaleidoscope",
+    "uri": "spotify:track:7zk4OwcJfTB7IZFrXX5erM",
+    "lane": "jazz-fusion",
+    "source": "Editorial catalog-verified picks (spotify_search, 2026-10-19)",
+    "tag": "prog fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:20:35.675555+00:00"
+  },
+  "culdesac|deathkittrain|fringe|editorialcatalogverifiedpicksspotifysearch20261019|experimentalrock|spotifytrack2h7yt0dxv1stffbwklfxzz": {
+   "status": "verified",
+   "record": {
+    "artist": "Cul De Sac",
+    "track": "Death Kit Train",
+    "album": "ECIM",
+    "uri": "spotify:track:2H7Yt0dXV1StfFbWKlFxzz",
+    "lane": "fringe",
+    "source": "Editorial catalog-verified picks (spotify_search, 2026-10-19)",
+    "tag": "experimental rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:20:36.024949+00:00"
+  },
+  "miriodor|venin|scene|editorialcatalogverifiedpicksspotifysearch20261019|avantprog|spotifytrack5xuiuvhr7iujpngpxq6a06": {
+   "status": "verified",
+   "record": {
+    "artist": "Miriodor",
+    "track": "Venin",
+    "album": "Venin",
+    "uri": "spotify:track:5XuIUvhR7IUJPNGPxq6a06",
+    "lane": "scene",
+    "source": "Editorial catalog-verified picks (spotify_search, 2026-10-19)",
+    "tag": "avant-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:20:36.592546+00:00"
+  },
+  "comus|diana|archive|editorialcatalogverifiedpicksspotifysearch20261019|acidfolk|spotifytrack4incujprpadv5no8sgeico": {
+   "status": "verified",
+   "record": {
+    "artist": "Comus",
+    "track": "Diana",
+    "album": "First Utterance",
+    "uri": "spotify:track:4iNCuJprpaDv5NO8SGeICO",
+    "lane": "archive",
+    "source": "Editorial catalog-verified picks (spotify_search, 2026-10-19)",
+    "tag": "acid folk",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:20:36.908855+00:00"
+  },
+  "bubu|elcortejodeund\u00edaamarillodanzadelasatl\u00e1ntideslocomotorablues|archive|editorialcatalogverifiedpicksspotifysearch20261019|avantprog|spotifytrack1au3kicwlpxkexgn83zc6s": {
+   "status": "verified",
+   "record": {
+    "artist": "Bubu",
+    "track": "El Cortejo de un D\u00eda Amarillo: Danza de las Atl\u00e1ntides / Locomotora Blues",
+    "album": "Anabelas",
+    "uri": "spotify:track:1aU3kIcwLpxKEXgN83Zc6s",
+    "lane": "archive",
+    "source": "Editorial catalog-verified picks (spotify_search, 2026-10-19)",
+    "tag": "avant-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:20:37.199742+00:00"
+  },
+  "shubniggurath|incipittragaedia|archive|editorial|rockinopposition|spotifytrack5je9kjhkbpymzmji0odogy": {
+   "status": "verified",
+   "record": {
+    "artist": "Shub Niggurath",
+    "track": "Incipit Tragaedia",
+    "album": "Les Morts Vont Vite",
+    "uri": "spotify:track:5Je9kJhkbpYMzMji0OdoGY",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "rock in opposition",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:20:59.363866+00:00"
+  },
+  "etronfouleloublan|mimi|archive|editorial|rockinopposition|spotifytrack3qmvix9zl3fommkcwfguni": {
+   "status": "verified",
+   "record": {
+    "artist": "Etron Fou Leloublan",
+    "track": "Mimi",
+    "album": "Les poumons gonfl\u00e9s",
+    "uri": "spotify:track:3QmVIx9zL3fOmMkcwfgUNi",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "rock in opposition",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:20:59.658003+00:00"
+  },
+  "weidorje|booldemug|archive|editorial|zeuhlfusion|spotifytrack3elikbzbwu7k5ssajz5q5x": {
+   "status": "verified",
+   "record": {
+    "artist": "Weidorje",
+    "track": "Booldemug",
+    "album": "Weidorje",
+    "uri": "spotify:track:3elIkBzbWu7K5SSAJz5q5x",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "zeuhl-fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:21:00.029171+00:00"
+  },
+  "guapo|twistedstemstheheliotrope|scene|editorial|psychprog|spotifytrack6z4andgbq35nlcb7mds0sz": {
+   "status": "verified",
+   "record": {
+    "artist": "Guapo",
+    "track": "Twisted Stems: The Heliotrope",
+    "album": "Elixirs",
+    "uri": "spotify:track:6z4AndgBQ35NlCb7mDs0sz",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "psych-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:21:00.517456+00:00"
+  },
+  "cheeraccident|smile|scene|editorial|avantrock|spotifytrack5wtrqq7wpsz38vo9irvzah": {
+   "status": "verified",
+   "record": {
+    "artist": "Cheer-Accident",
+    "track": "Smile",
+    "album": "Introducing Lemon",
+    "uri": "spotify:track:5WTRQQ7wpSZ38vO9iRvzaH",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "avant-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:21:00.906736+00:00"
+  },
+  "atoll|loc\u00e9an|archive|editorial|symphonicprog|spotifytrack0quj68zjzm5v0ohed9v8id": {
+   "status": "verified",
+   "record": {
+    "artist": "Atoll",
+    "track": "L'Oc\u00e9an",
+    "album": "L'Oc\u00e9an",
+    "uri": "spotify:track:0QuJ68ZJzM5V0OhEd9v8ID",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "symphonic prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:21:01.221825+00:00"
+  },
+  "miriodor|venin|scene|editorialcatalogverifiedpicksspotifysearch20261019|chamberprog|spotifytrack5xuiuvhr7iujpngpxq6a06": {
+   "status": "verified",
+   "record": {
+    "artist": "Miriodor",
+    "track": "Venin",
+    "album": "Venin",
+    "uri": "spotify:track:5XuIUvhR7IUJPNGPxq6a06",
+    "lane": "scene",
+    "source": "Editorial catalog-verified picks (spotify_search, 2026-10-19)",
+    "tag": "chamber-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:21:01.581701+00:00"
+  },
+  "karcius|epilogue|jazzfusion|editorial|progfusion|spotifytrack7zk4owcjftb7izfrxx5erm": {
+   "status": "verified",
+   "record": {
+    "artist": "Karcius",
+    "track": "Epilogue",
+    "album": "Kaleidoscope",
+    "uri": "spotify:track:7zk4OwcJfTB7IZFrXX5erM",
+    "lane": "jazz-fusion",
+    "source": "editorial",
+    "tag": "prog fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:22:20.733073+00:00"
+  },
+  "culdesac|deathkittrain|fringe|editorial|experimentalrock|spotifytrack2h7yt0dxv1stffbwklfxzz": {
+   "status": "verified",
+   "record": {
+    "artist": "Cul De Sac",
+    "track": "Death Kit Train",
+    "album": "ECIM",
+    "uri": "spotify:track:2H7Yt0dXV1StfFbWKlFxzz",
+    "lane": "fringe",
+    "source": "editorial",
+    "tag": "experimental rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:22:21.134473+00:00"
+  },
+  "miriodor|venin|scene|editorial|chamberprog|spotifytrack5xuiuvhr7iujpngpxq6a06": {
+   "status": "verified",
+   "record": {
+    "artist": "Miriodor",
+    "track": "Venin",
+    "album": "Venin",
+    "uri": "spotify:track:5XuIUvhR7IUJPNGPxq6a06",
+    "lane": "scene",
+    "source": "editorial",
+    "tag": "chamber-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:22:21.442695+00:00"
+  },
+  "comus|diana|archive|editorial|acidfolk|spotifytrack4incujprpadv5no8sgeico": {
+   "status": "verified",
+   "record": {
+    "artist": "Comus",
+    "track": "Diana",
+    "album": "First Utterance",
+    "uri": "spotify:track:4iNCuJprpaDv5NO8SGeICO",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "acid folk",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:22:21.770220+00:00"
+  },
+  "bubu|elcortejodeund\u00edaamarillodanzadelasatl\u00e1ntideslocomotorablues|archive|editorial|avantprog|spotifytrack1au3kicwlpxkexgn83zc6s": {
+   "status": "verified",
+   "record": {
+    "artist": "Bubu",
+    "track": "El Cortejo de un D\u00eda Amarillo: Danza de las Atl\u00e1ntides / Locomotora Blues",
+    "album": "Anabelas",
+    "uri": "spotify:track:1aU3kIcwLpxKEXgN83Zc6s",
+    "lane": "archive",
+    "source": "editorial",
+    "tag": "avant-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:22:22.069514+00:00"
+  },
+  "knifeworld|dearlordnodeal|coreprog|editorial|artrock|spotifytrack35ugg6whihfawxghbk8vwr": {
+   "status": "verified",
+   "record": {
+    "artist": "Knifeworld",
+    "track": "Dear Lord, No Deal",
+    "album": "Dear Lord No Deal",
+    "uri": "spotify:track:35ugg6wHIHfaWxGhBK8vwr",
+    "lane": "core-prog",
+    "source": "editorial",
+    "tag": "art-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:22:22.489101+00:00"
+  },
+  "wobbler|imperialwinterwhite|coreprog|editorial|symphonicprog|spotifytrack7mgckzhenv8nomzdbd4qpj": {
+   "status": "verified",
+   "record": {
+    "artist": "Wobbler",
+    "track": "Imperial Winter White",
+    "album": "Afterglow",
+    "uri": "spotify:track:7Mgckzhenv8nOmZdBd4Qpj",
+    "lane": "core-prog",
+    "source": "editorial",
+    "tag": "symphonic prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:22:22.949190+00:00"
+  },
+  "airbag|soundsthatihear|coreprog|editorial|atmosphericprog|spotifytrack0topqynbpmdme89e2g62gl": {
+   "status": "verified",
+   "record": {
+    "artist": "Airbag",
+    "track": "Sounds That I Hear",
+    "album": "Identity",
+    "uri": "spotify:track:0tOpQYnBpmDme89E2G62gl",
+    "lane": "core-prog",
+    "source": "editorial",
+    "tag": "atmospheric prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:22:23.377594+00:00"
+  },
+  "julianlage|opal|jazzfusion|editorial|modernfusion|spotifytrack6f8etuyojd64vca2jawu2i": {
+   "status": "verified",
+   "record": {
+    "artist": "Julian Lage",
+    "track": "Opal",
+    "album": "Scenes From Above",
+    "uri": "spotify:track:6F8EtuYOjD64vcA2Jawu2I",
+    "lane": "jazz-fusion",
+    "source": "editorial",
+    "tag": "modern fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:22:36.122907+00:00"
+  },
+  "splink|taklamakan|fringe|editorial|avantprog|spotifytrack6rqwk4x3jeinlmdgsoewy5": {
+   "status": "verified",
+   "record": {
+    "artist": "Splink",
+    "track": "Taklamakan",
+    "album": "Taklamakan (Narrated Version)",
+    "uri": "spotify:track:6rQWK4X3jeiNlMDgSoewY5",
+    "lane": "fringe",
+    "source": "editorial",
+    "tag": "avant-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-19T14:23:58.962134+00:00"
+  },
+  "fractalsextet|skyfullofhope|scene|rarenoise|touchguitar|": {
+   "status": "verified",
+   "record": {
+    "artist": "Fractal Sextet",
+    "track": "Sky Full Of Hope",
+    "album": "Sky Full Of Hope",
+    "uri": "spotify:track:6QrirfvsaasLLxWFKBwTG7",
+    "lane": "scene",
+    "source": "RareNoise",
+    "tag": "touch-guitar",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:15:54.269638+00:00"
+  },
+  "jobergermyhre|livemanoeuvres|scene|rarenoise|bassled|": {
+   "status": "verified",
+   "record": {
+    "artist": "Jo Berger Myhre",
+    "track": "Interlude (Live)",
+    "album": "Live Manoeuvres",
+    "uri": "spotify:track:1UIl7VVjhDbZGLmwn7y5Se",
+    "lane": "scene",
+    "source": "RareNoise",
+    "tag": "bass-led",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:15:55.197812+00:00"
+  },
+  "pakt|livemontr\u00e9al|scene|moonjune|fretlessbass|": {
+   "status": "verified",
+   "record": {
+    "artist": "PAKT",
+    "track": "POISON SUMAC (Montreal) - Live",
+    "album": "Live Montreal / Toronto 2025",
+    "uri": "spotify:track:2zmDv9zwnLOD6tCRnuCsi6",
+    "lane": "scene",
+    "source": "MoonJune",
+    "tag": "fretless-bass",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:15:55.795990+00:00"
+  },
+  "kingcrimson|elephanttalk|archive|wikipedia|newwaveprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "King Crimson",
+    "track": "Elephant Talk",
+    "album": "Discipline",
+    "uri": "spotify:track:5dFvXqkLm4VWrPQAPWjPf3",
+    "lane": "archive",
+    "source": "Wikipedia",
+    "tag": "new-wave-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:15:56.983642+00:00"
+  },
+  "weatherreport|mysterioustraveller|archive|wikipedia|jazzfusion|": {
+   "status": "verified",
+   "record": {
+    "artist": "Weather Report",
+    "track": "Mysterious Traveler",
+    "album": "Mysterious Traveller",
+    "uri": "spotify:track:1QP66iz2yFovOspMq5XCBo",
+    "lane": "archive",
+    "source": "Wikipedia",
+    "tag": "jazz-fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:15:57.712807+00:00"
+  },
+  "haken|bleedingsky|coreprog|totw|progmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Haken",
+    "track": "bleeding sky",
+    "album": "bleeding sky",
+    "uri": "spotify:track:777lh6IINKkJBdC55iy2R9",
+    "lane": "core-prog",
+    "source": "TOTW",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:15:58.421725+00:00"
+  },
+  "signalmeridian|heartbreaker|coreprog|prj|classicprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Signal Meridian",
+    "track": "Heartbreaker",
+    "album": "Heartbreaker",
+    "uri": "spotify:track:1CTMO2qdrE7JK0lrSlTWDs",
+    "lane": "core-prog",
+    "source": "PRJ",
+    "tag": "classic-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:00.839052+00:00"
+  },
+  "annickeshireen|falsegods|coreprog|prj|artrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Annicke Shireen",
+    "track": "False Gods",
+    "album": "False Gods",
+    "uri": "spotify:track:5V6FHnJIErxlmEosZbHijy",
+    "lane": "core-prog",
+    "source": "PRJ",
+    "tag": "art-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:01.674799+00:00"
+  },
+  "auntcynthiascabin|archangel|coreprog|prj|psychprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Aunt Cynthia's Cabin",
+    "track": "Archangel",
+    "album": "Archangel",
+    "uri": "spotify:track:2DJxX74Jdgxd9XniDzGuNR",
+    "lane": "core-prog",
+    "source": "PRJ",
+    "tag": "psych-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:02.732174+00:00"
+  },
+  "jasonbielerandthebaronvonbielskiorchestra|iwillwaitindeathforyou|coreprog|progreport|progmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Jason Bieler And The Baron Von Bielski Orchestra",
+    "track": "Vampire Souls",
+    "album": "Vampire Souls",
+    "uri": "spotify:track:4S4BNInzxs5K41hJklfVsj",
+    "lane": "core-prog",
+    "source": "ProgReport",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:03.931934+00:00"
+  },
+  "metaphoricmind|jaws|coreprog|prj|progmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Metaphoric Mind",
+    "track": "Jaws",
+    "album": "Jaws",
+    "uri": "spotify:track:3Ei1vWB3P00VqgiDiv1fmT",
+    "lane": "core-prog",
+    "source": "PRJ",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:04.925210+00:00"
+  },
+  "sg\u00e0ile|vindicated|coreprog|subway|postmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Sg\u00e0ile",
+    "track": "Vindicated",
+    "album": "Onwards To Embrace The Echo",
+    "uri": "spotify:track:4419xsMvePCWfgpItN5WZ9",
+    "lane": "core-prog",
+    "source": "Subway",
+    "tag": "post-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:05.691097+00:00"
+  },
+  "moonrise|cheaters|coreprog|tpm|crossoverprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Moonrise",
+    "track": "Cheaters",
+    "album": "No Rewind",
+    "uri": "spotify:track:4u6mQPEj4j4870wHXpDqzs",
+    "lane": "core-prog",
+    "source": "TPM",
+    "tag": "crossover-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:06.364701+00:00"
+  },
+  "lalu|amnesia1916acoustic|coreprog|prj|melodicprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Lalu",
+    "track": "Amnesia 1916 - Acoustic",
+    "album": "Amnesia 1916 (Acoustic)",
+    "uri": "spotify:track:3Q03yvWworNkxqx6pKJUeR",
+    "lane": "core-prog",
+    "source": "PRJ",
+    "tag": "melodic-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:07.038351+00:00"
+  },
+  "terramar|ritualdefantasmas|coreprog|prj|crossoverprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Terramar",
+    "track": "Ritual De Fantasmas",
+    "album": "Ritual De Fantasmas",
+    "uri": "spotify:track:1dZX1kkViiRzUw9rcOunjx",
+    "lane": "core-prog",
+    "source": "PRJ",
+    "tag": "crossover-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:07.668466+00:00"
+  },
+  "dikajee|travelthroughtime|coreprog|prj|folkprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Dikajee",
+    "track": "Travel Through Time",
+    "album": "Travel Through Time",
+    "uri": "spotify:track:3jF6o33rXRoCHXCyqDe20U",
+    "lane": "core-prog",
+    "source": "PRJ",
+    "tag": "folk-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:08.286651+00:00"
+  },
+  "dryskulldreams|gitanoblouse|coreprog|prj|artrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Dry Skull Dreams",
+    "track": "Gitano Blouse",
+    "album": "Gitano Blouse",
+    "uri": "spotify:track:3hGT2WNh4kkNpLn1AZx15w",
+    "lane": "core-prog",
+    "source": "PRJ",
+    "tag": "art-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:08.974905+00:00"
+  },
+  "mattslocum|arevolvingalliance|jazzfusion|jazzword|modernjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Matt Slocum",
+    "track": "A Revolving Alliance",
+    "album": "A Revolving Alliance",
+    "uri": "spotify:track:4gf7DbKNvtmtpDvq7EWmaZ",
+    "lane": "jazz-fusion",
+    "source": "Jazzword",
+    "tag": "modern-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:09.813261+00:00"
+  },
+  "temic|ceasedtobe|jazzfusion|tpm|progmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Temic",
+    "track": "Ceased To Be",
+    "album": "Ceiba",
+    "uri": "spotify:track:6nV4q5T1qQPUyeW2oD0dhe",
+    "lane": "jazz-fusion",
+    "source": "TPM",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:11.790322+00:00"
+  },
+  "chriswhitemanjohntoomeyquartet|thereveler|jazzfusion|jazzword|modernjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Chris Whiteman / John Toomey Quartet",
+    "track": "The Reveler - Live",
+    "album": "Chris Whiteman / John Toomey Quartet: Live at R\u00e9v\u00e9ler",
+    "uri": "spotify:track:20hdNbYHa5TLPfjxFC0Qjo",
+    "lane": "jazz-fusion",
+    "source": "Jazzword",
+    "tag": "modern-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:12.549742+00:00"
+  },
+  "tadashigoto|throughshiftingtime|jazzfusion|prj|fusion|": {
+   "status": "verified",
+   "record": {
+    "artist": "Tadashi Goto",
+    "track": "Through Shifting Time",
+    "album": "Dust Logic",
+    "uri": "spotify:track:5yJNv1GhcUTffqHhHsNGBI",
+    "lane": "jazz-fusion",
+    "source": "PRJ",
+    "tag": "fusion",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:13.190300+00:00"
+  },
+  "starofheaven|kyrievii|fringe|acl|postrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Star of Heaven",
+    "track": "Kyrie VII",
+    "album": "Kyrie VII",
+    "uri": "spotify:track:2kpxKqFahjckw1HgsPsBbD",
+    "lane": "fringe",
+    "source": "ACL",
+    "tag": "post-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:13.763082+00:00"
+  },
+  "lengseong|sangkancil|fringe|acl|tropicalprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Leng Seong",
+    "track": "Sang Kancil",
+    "album": "Sang Kancil",
+    "uri": "spotify:track:1troueqZxmwpakdFLMDrwv",
+    "lane": "fringe",
+    "source": "ACL",
+    "tag": "tropical-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:14.332032+00:00"
+  },
+  "anginedepoitrine|zugzegk|fringe|totw|mathrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Angine de Poitrine",
+    "track": "Fabienk",
+    "album": "Vol.II",
+    "uri": "spotify:track:1KVkzkmFBx4A8bCma6ruKA",
+    "lane": "fringe",
+    "source": "TOTW",
+    "tag": "math-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:15.069392+00:00"
+  },
+  "shylow|palmistry|fringe|subway|postmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Shy, Low",
+    "track": "Palmistry",
+    "album": "Palmistry",
+    "uri": "spotify:track:4UTBbvztVB6oGRl9xNtbX3",
+    "lane": "fringe",
+    "source": "Subway",
+    "tag": "post-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:15.714835+00:00"
+  },
+  "shylow|thebloat|fringe|subway|postmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Shy, Low",
+    "track": "The Bloat",
+    "album": "Purity Spiral",
+    "uri": "spotify:track:6HHWZLpOJiHXe6kYyjWPLd",
+    "lane": "fringe",
+    "source": "Subway",
+    "tag": "post-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:16.307345+00:00"
+  },
+  "raphaelweinrothbrowne|speedoflight|fringe|subway|celloprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Raphael Weinroth-Browne",
+    "track": "Speed of Light",
+    "album": "Empyrean",
+    "uri": "spotify:track:1GzdNJF5QTL4gL2GsEShEK",
+    "lane": "fringe",
+    "source": "Subway",
+    "tag": "cello-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:16.996779+00:00"
+  },
+  "raphaelweinrothbrowne|integration|fringe|subway|celloprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Raphael Weinroth-Browne",
+    "track": "Integration",
+    "album": "Empyrean",
+    "uri": "spotify:track:62u6nhvOLDocpRnLBKfO20",
+    "lane": "fringe",
+    "source": "Subway",
+    "tag": "cello-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:17.777310+00:00"
+  },
+  "themimasparadox|kuiperbelt|fringe|tpm|spaceprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "The Mimas Paradox",
+    "track": "Kuiper Belt",
+    "album": "Resonance",
+    "uri": "spotify:track:0SjkpZ7pjIFzqJhkmE6hZN",
+    "lane": "fringe",
+    "source": "TPM",
+    "tag": "space-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:18.854469+00:00"
+  },
+  "bowandarrow|gem|fringe|acl|experimental|": {
+   "status": "verified",
+   "record": {
+    "artist": "Bow and Arrow",
+    "track": "Gem",
+    "album": "Gem",
+    "uri": "spotify:track:1DPJSPNKzDtCNJgcwSyQlm",
+    "lane": "fringe",
+    "source": "ACL",
+    "tag": "experimental",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:19.824918+00:00"
+  },
+  "hildurgu\u00f0nad\u00f3ttir|elevation|fringe|acl|moderncomposition|": {
+   "status": "verified",
+   "record": {
+    "artist": "Hildur Gu\u00f0nad\u00f3ttir",
+    "track": "Elevation (Version for Orchestra)",
+    "album": "Origins",
+    "uri": "spotify:track:2bIojayTka901vInl5H6Ea",
+    "lane": "fringe",
+    "source": "ACL",
+    "tag": "modern-composition",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:16:20.644154+00:00"
+  },
+  "emileparisien|badhra|jazzfusion|jazzword|modernjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Emile Parisien",
+    "track": "Badhra",
+    "album": "Floating",
+    "uri": "spotify:track:5oJoOzGXqLBIuxJGHs3Mpq",
+    "lane": "jazz-fusion",
+    "source": "Jazzword",
+    "tag": "modern-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:21:14.573988+00:00"
+  },
+  "enslaved|mi\u00f0|coreprog|progreport|progmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Enslaved",
+    "track": "Midgards Eldar",
+    "album": "Vikingligr Veldi",
+    "uri": "spotify:track:2CucuJHpU5iHfsjZEfzX9k",
+    "lane": "core-prog",
+    "source": "ProgReport",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:21:15.160799+00:00"
+  },
+  "theflowerkings|hope|coreprog|progreport|symphonicprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "The Flower Kings",
+    "track": "World Spinning - The Final Curtain, Pt. 1",
+    "album": "HOPE",
+    "uri": "spotify:track:4LA66AHthaEk67eLB2Fxb3",
+    "lane": "core-prog",
+    "source": "ProgReport",
+    "tag": "symphonic-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:21:15.873355+00:00"
+  },
+  "eiv\u00f8r|dragonmaiden|fringe|tpm|artpop|": {
+   "status": "verified",
+   "record": {
+    "artist": "Eiv\u00f8r",
+    "track": "Drekaflj\u00f3\u00f0 / Dragon Maiden",
+    "album": "Tungl",
+    "uri": "spotify:track:0ohDXt1EWUGe1GzdbPdJvn",
+    "lane": "fringe",
+    "source": "TPM",
+    "tag": "art-pop",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:21:16.439657+00:00"
+  },
+  "joeblock|thereisalwayshope|jazzfusion|jazzword|modernjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Joe Block",
+    "track": "The Opening",
+    "album": "There Is Always Hope",
+    "uri": "spotify:track:50qoK9Tt2sAiOvXssPRTaK",
+    "lane": "jazz-fusion",
+    "source": "Jazzword",
+    "tag": "modern-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:21:17.033434+00:00"
+  },
+  "stevewilson|enduringsonance|jazzfusion|jazzword|modernjazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Steve Wilson",
+    "track": "Pieces of Dreams",
+    "album": "Enduring Sonance",
+    "uri": "spotify:track:37vnpzqm9Nask4osr4F0qF",
+    "lane": "jazz-fusion",
+    "source": "Jazzword",
+    "tag": "modern-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:21:17.669166+00:00"
+  },
+  "wefeedmachines|disaster|fringe|prj|stonerrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "We Feed Machines",
+    "track": "Disaster",
+    "album": "Procession",
+    "uri": "spotify:track:6GuIWBgkfqgdQMeG18Tbyd",
+    "lane": "fringe",
+    "source": "PRJ",
+    "tag": "stoner-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:21:19.310909+00:00"
+  },
+  "pvriah|membrane|fringe|prj|heavypsych|": {
+   "status": "verified",
+   "record": {
+    "artist": "PVRIAH",
+    "track": "Membrane",
+    "album": "Membrane",
+    "uri": "spotify:track:6CExc6D3TZN3n66mrpmUtZ",
+    "lane": "fringe",
+    "source": "PRJ",
+    "tag": "heavy-psych",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:21:19.979168+00:00"
+  },
+  "tonylevin|bringingitdowntothebass|scene|tonylevincom|bassled|": {
+   "status": "verified",
+   "record": {
+    "artist": "Tony Levin",
+    "track": "Bringing It Down to the Bass",
+    "album": "Bringing It Down to the Bass",
+    "uri": "spotify:track:03wJyKd87QKIz3q2KnPIjm",
+    "lane": "scene",
+    "source": "TonyLevin.com",
+    "tag": "bass-led",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:21:20.613289+00:00"
+  },
+  "stickmen|crackinthesky|scene|moonjune|stick|": {
+   "status": "verified",
+   "record": {
+    "artist": "Stick Men",
+    "track": "Crack in the Sky",
+    "album": "Deep",
+    "uri": "spotify:track:4VvFVcieIzC37Jcqjlzalm",
+    "lane": "scene",
+    "source": "MoonJune",
+    "tag": "stick",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:21:21.277899+00:00"
+  },
+  "metaphoricmind|jaws|coreprog|prj|djent|": {
+   "status": "verified",
+   "record": {
+    "artist": "Metaphoric Mind",
+    "track": "Jaws",
+    "album": "Jaws",
+    "uri": "spotify:track:3Ei1vWB3P00VqgiDiv1fmT",
+    "lane": "core-prog",
+    "source": "PRJ",
+    "tag": "djent",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:21:41.915947+00:00"
+  },
+  "enslaved|mi\u00f0|coreprog|progreport|avantmetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Enslaved",
+    "track": "Midgards Eldar",
+    "album": "Vikingligr Veldi",
+    "uri": "spotify:track:2CucuJHpU5iHfsjZEfzX9k",
+    "lane": "core-prog",
+    "source": "ProgReport",
+    "tag": "avant-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:21:42.472385+00:00"
+  },
+  "stevewilson|enduringsonance|jazzfusion|jazzword|postbop|": {
+   "status": "verified",
+   "record": {
+    "artist": "Steve Wilson",
+    "track": "Pieces of Dreams",
+    "album": "Enduring Sonance",
+    "uri": "spotify:track:37vnpzqm9Nask4osr4F0qF",
+    "lane": "jazz-fusion",
+    "source": "Jazzword",
+    "tag": "post-bop",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:21:43.256728+00:00"
+  },
+  "motherofmillions|thewound|coreprog|tpm|crossoverprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Mother of Millions",
+    "track": "The Wound",
+    "album": "T",
+    "uri": "spotify:track:2fGKnLmyRVq8ch2m3jGM4G",
+    "lane": "core-prog",
+    "source": "TPM",
+    "tag": "crossover-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-10-26T14:23:12.609587+00:00"
+  },
+  "polyphia|benotafraid|scene|subway|jazztronica|": {
+   "status": "verified",
+   "record": {
+    "artist": "Polyphia",
+    "track": "LET THERE BE LIGHT",
+    "album": "BE NOT AFRAID",
+    "uri": "spotify:track:1ZYeLDYEiXv23LMGKVNteM",
+    "lane": "scene",
+    "source": "Subway",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:18.584785+00:00"
+  },
+  "enslaved|iamicemi\u00f0|coreprog|subway|progressivemetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Enslaved",
+    "track": "I Am Ice",
+    "album": "Mi\u00f0",
+    "uri": "spotify:track:6ZNscYeVhHgM3RHU4TjEMZ",
+    "lane": "core-prog",
+    "source": "Subway",
+    "tag": "progressive-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:19.097191+00:00"
+  },
+  "bosskeloid|floataperture|fringe|subway|progressivesludge|": {
+   "status": "verified",
+   "record": {
+    "artist": "Boss Keloid",
+    "track": "Breeze",
+    "album": "Float & Aperture",
+    "uri": "spotify:track:20UWjh3m4k7s07HzoVrMXP",
+    "lane": "fringe",
+    "source": "Subway",
+    "tag": "progressive-sludge",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:19.823982+00:00"
+  },
+  "thepineapplethief|newworldorder|coreprog|subway|progressiverock|": {
+   "status": "verified",
+   "record": {
+    "artist": "The Pineapple Thief",
+    "track": "New World Order",
+    "album": "Far and Wide",
+    "uri": "spotify:track:7Ebm0IK2RbvfyYSyFALlvb",
+    "lane": "core-prog",
+    "source": "Subway",
+    "tag": "progressive-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:20.425870+00:00"
+  },
+  "unevenstructure|februus|fringe|subway|djent|": {
+   "status": "verified",
+   "record": {
+    "artist": "Uneven Structure",
+    "track": "Awaken",
+    "album": "Februus",
+    "uri": "spotify:track:0kNqCedrYcDW3DazvznEkg",
+    "lane": "fringe",
+    "source": "Subway",
+    "tag": "djent",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:21.104025+00:00"
+  },
+  "pterosaur|websweweave|fringe|subway|progressivemetal|": {
+   "status": "verified",
+   "record": {
+    "artist": "Pterosaur",
+    "track": "Tendrils Flail (Had Enough?)",
+    "album": "Webs We Weave",
+    "uri": "spotify:track:296rydXRFZjAVSKJSJeghO",
+    "lane": "fringe",
+    "source": "Subway",
+    "tag": "progressive-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:21.706991+00:00"
+  },
+  "stevenwilson|abasketofbees|coreprog|totw|artrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Steven Wilson",
+    "track": "A Basket of Bees",
+    "album": "A Basket of Bees",
+    "uri": "spotify:track:4QpFW9jjqh9jgvg29NVFKO",
+    "lane": "core-prog",
+    "source": "TOTW",
+    "tag": "art-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:22.351504+00:00"
+  },
+  "greenlung|ozymandias|fringe|totw|psychprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Green Lung",
+    "track": "Ozymandias",
+    "album": "Necropolitan",
+    "uri": "spotify:track:0wDEq4CFnvifjFMLo8KmYT",
+    "lane": "fringe",
+    "source": "TOTW",
+    "tag": "psych-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:22.961977+00:00"
+  },
+  "saxon|medusa|coreprog|totw|classicrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Saxon",
+    "track": "Medusa",
+    "album": "Medusa",
+    "uri": "spotify:track:2GDUDyKzEcI5B6vfQufI4T",
+    "lane": "core-prog",
+    "source": "TOTW",
+    "tag": "classic-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:23.584730+00:00"
+  },
+  "tonyiommi|overtheviolentsun|fringe|totw|doom|": {
+   "status": "verified",
+   "record": {
+    "artist": "Tony Iommi",
+    "track": "Over the Violent Sun",
+    "album": "From the Dark",
+    "uri": "spotify:track:5NYH5eJbFkchsNmV2L2YXW",
+    "lane": "fringe",
+    "source": "TOTW",
+    "tag": "doom",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:24.231806+00:00"
+  },
+  "giantsky|repeatingtrope|coreprog|tpm|atmosphericprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Giantsky",
+    "track": "Repeating Trope",
+    "album": "GIANTSKY III: The Further We Go the Deeper It Gets",
+    "uri": "spotify:track:6inSzpYrOodabbIFy4u3kI",
+    "lane": "core-prog",
+    "source": "TPM",
+    "tag": "atmospheric-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:24.944954+00:00"
+  },
+  "tanertill|prodigy|fringe|tpm|electroprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Tanertill",
+    "track": "Prodigy",
+    "album": "Zagreus",
+    "uri": "spotify:track:1CWRndrr1DM8zHYjjGO7fO",
+    "lane": "fringe",
+    "source": "TPM",
+    "tag": "electro-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:25.534206+00:00"
+  },
+  "wintergardens|adored|fringe|tpm|shoegaze|": {
+   "status": "verified",
+   "record": {
+    "artist": "Winter Gardens",
+    "track": "Adored",
+    "album": "Adored",
+    "uri": "spotify:track:4105JWIyJtfhHwXQmDSPi9",
+    "lane": "fringe",
+    "source": "TPM",
+    "tag": "shoegaze",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:26.759082+00:00"
+  },
+  "enigmaticsoundmachines|chaosdreaming|coreprog|prj|electronicprog|": {
+   "status": "verified",
+   "record": {
+    "artist": "Enigmatic Sound Machines",
+    "track": "Chaos Dreaming",
+    "album": "Chaos Dreaming",
+    "uri": "spotify:track:4WdDyvO1gc7yG84pxfwr5t",
+    "lane": "core-prog",
+    "source": "PRJ",
+    "tag": "electronic-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:27.465692+00:00"
+  },
+  "herbamate|davidvsgoliath|fringe|prj|psychedelicrock|": {
+   "status": "verified",
+   "record": {
+    "artist": "Herba Mate",
+    "track": "David vs Goliath",
+    "album": "David vs Goliath",
+    "uri": "spotify:track:4v3Lr5Kn48TF44TvEGETsc",
+    "lane": "fringe",
+    "source": "PRJ",
+    "tag": "psychedelic-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:28.072413+00:00"
+  },
+  "elephant9|mythicalriver|scene|bandcamp|jazztronica|": {
+   "status": "verified",
+   "record": {
+    "artist": "Elephant9",
+    "track": "Mythical River",
+    "album": "Mythical River",
+    "uri": "spotify:track:0U2BCk1EBBoQnDEnL29yau",
+    "lane": "scene",
+    "source": "Bandcamp",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:28.868987+00:00"
+  },
+  "rymden|reflectionsodysseys|scene|bandcamp|jazztronica|": {
+   "status": "verified",
+   "record": {
+    "artist": "Rymden",
+    "track": "Homegrown",
+    "album": "Reflections and Odysseys",
+    "uri": "spotify:track:5sj3flowpg18A2Mk2IXvQF",
+    "lane": "scene",
+    "source": "Bandcamp",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:30.150477+00:00"
+  },
+  "nilspettermolv\u00e6r|songofsand|scene|bandcamp|jazztronica|": {
+   "status": "verified",
+   "record": {
+    "artist": "Nils Petter Molv\u00e6r",
+    "track": "Song Of Sand II",
+    "album": "Khmer",
+    "uri": "spotify:track:0p2OK8Zemv1udL2zCKl46g",
+    "lane": "scene",
+    "source": "Bandcamp",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:30.806065+00:00"
+  },
+  "lorenzodimaio|rubyii|scene|arcticdrones|jazztronica|": {
+   "status": "verified",
+   "record": {
+    "artist": "Lorenzo Di Maio",
+    "track": "Uprising",
+    "album": "Ruby II",
+    "uri": "spotify:track:0RAUHdY1eEdUMzttKi1gdO",
+    "lane": "scene",
+    "source": "ArcticDrones",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:32.604322+00:00"
+  },
+  "jagajazzist|starfire|scene|arcticdrones|jazztronica|": {
+   "status": "verified",
+   "record": {
+    "artist": "Jaga Jazzist",
+    "track": "Starfire",
+    "album": "Starfire",
+    "uri": "spotify:track:3kjfuXcu8jsI8QUtg67X8f",
+    "lane": "scene",
+    "source": "ArcticDrones",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:34.602993+00:00"
+  },
+  "xplodingplastix|funnyboneslazylegs|scene|arcticdrones|jazztronica|": {
+   "status": "verified",
+   "record": {
+    "artist": "Xploding Plastix",
+    "track": "Funnybones & Lazylegs",
+    "album": "Amateur Girlfriends Go Proskirt Agents",
+    "uri": "spotify:track:6j6NF0hzixG0yHdWM0OEZg",
+    "lane": "scene",
+    "source": "ArcticDrones",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:35.335338+00:00"
+  },
+  "hiddenorchestra|overture|fringe|arcticdrones|nujazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Hidden Orchestra",
+    "track": "Overture",
+    "album": "Archipelago",
+    "uri": "spotify:track:1oZvvVAYF9RRzlVTD2W8eX",
+    "lane": "fringe",
+    "source": "ArcticDrones",
+    "tag": "nu-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:35.988065+00:00"
+  },
+  "eivindaarset|darkmoisture|scene|arcticdrones|jazztronica|": {
+   "status": "verified",
+   "record": {
+    "artist": "Eivind Aarset",
+    "track": "Dark Moisture",
+    "album": "Electronique Noire",
+    "uri": "spotify:track:7Bwyf10XYNgNA0olugz8lv",
+    "lane": "scene",
+    "source": "ArcticDrones",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:36.619419+00:00"
+  },
+  "ishmaelensemble|siren|scene|arcticdrones|nujazz|": {
+   "status": "verified",
+   "record": {
+    "artist": "Ishmael Ensemble",
+    "track": "Siren!",
+    "album": "A State of Flow",
+    "uri": "spotify:track:5cVj7qE4W5nzRVlo9ogIf3",
+    "lane": "scene",
+    "source": "ArcticDrones",
+    "tag": "nu-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:37.243053+00:00"
+  },
+  "carmenvillain|labourofimagination|fringe|arcticdrones|ambient|": {
+   "status": "verified",
+   "record": {
+    "artist": "Carmen Villain",
+    "track": "Labour of Imagination",
+    "album": "Memoria",
+    "uri": "spotify:track:557pTqme5QTGcGxZfEM7sF",
+    "lane": "fringe",
+    "source": "ArcticDrones",
+    "tag": "ambient",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:39.619452+00:00"
+  },
+  "lengseong|shapeshifter|wildcard|arcticdrones|electronic|": {
+   "status": "verified",
+   "record": {
+    "artist": "Leng Seong",
+    "track": "Shapeshifter",
+    "album": "Gweilo",
+    "uri": "spotify:track:3yKoydCM24PTBcOh0ACp6z",
+    "lane": "wildcard",
+    "source": "ArcticDrones",
+    "tag": "electronic",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:12:40.391718+00:00"
+  },
+  "courtneyswain|partiiiselfdetermined|fringe|tpm|chamberprog|spotifytrack25ammtznw0whutniglits2": {
+   "status": "verified",
+   "record": {
+    "artist": "Courtney Swain",
+    "track": "Part III - Self determined",
+    "album": "dontwaitforme",
+    "uri": "spotify:track:25ammtzNW0wHUTNIGlITs2",
+    "lane": "fringe",
+    "source": "TPM",
+    "tag": "chamber-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:17.958636+00:00"
+  },
+  "elephant9|mythicalriver|scene|bandcamp|jazztronica|spotifytrack0u2bck1ebboqndenl29yau": {
+   "status": "verified",
+   "record": {
+    "artist": "Elephant9",
+    "track": "Mythical River",
+    "album": "Mythical River",
+    "uri": "spotify:track:0U2BCk1EBBoQnDEnL29yau",
+    "lane": "scene",
+    "source": "Bandcamp",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:18.396257+00:00"
+  },
+  "espeneriksentrio|almostthere|scene|bandcamp|jazztronica|spotifytrack5obqvgcdzgjecmmsgbuwgt": {
+   "status": "verified",
+   "record": {
+    "artist": "Espen Eriksen Trio",
+    "track": "Almost There",
+    "album": "Almost There",
+    "uri": "spotify:track:5OBqVGcDzgjECmmSGBUwGT",
+    "lane": "scene",
+    "source": "Bandcamp",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:18.821294+00:00"
+  },
+  "rymden|homegrown|scene|subway|jazztronica|spotifytrack5sj3flowpg18a2mk2ixvqf": {
+   "status": "verified",
+   "record": {
+    "artist": "Rymden",
+    "track": "Homegrown",
+    "album": "Reflections and Odysseys",
+    "uri": "spotify:track:5sj3flowpg18A2Mk2IXvQF",
+    "lane": "scene",
+    "source": "Subway",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:19.319150+00:00"
+  },
+  "nilspettermolv\u00e6r|khmer|scene|subway|jazztronica|spotifytrack5vxs7vjhkyexwre9pafagq": {
+   "status": "verified",
+   "record": {
+    "artist": "Nils Petter Molv\u00e6r",
+    "track": "Khmer",
+    "album": "Khmer",
+    "uri": "spotify:track:5VXs7VjhKyExWRE9pAFagq",
+    "lane": "scene",
+    "source": "Subway",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:19.675948+00:00"
+  },
+  "porticoquartet|endless|scene|arcticdrones|jazztronica|spotifytrack7hgrayxlcuctqj05eud0lr": {
+   "status": "verified",
+   "record": {
+    "artist": "Portico Quartet",
+    "track": "Endless",
+    "album": "Art in the Age of Automation",
+    "uri": "spotify:track:7hGRAYXLcucTqj05eUd0lR",
+    "lane": "scene",
+    "source": "ArcticDrones",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:20.022203+00:00"
+  },
+  "thecometiscoming|summonthefire|scene|arcticdrones|jazztronica|spotifytrack5c44mldq2cvroamp73v1lp": {
+   "status": "verified",
+   "record": {
+    "artist": "The Comet Is Coming",
+    "track": "Summon The Fire",
+    "album": "Trust In The Lifeforce Of The Deep Mystery",
+    "uri": "spotify:track:5c44MldQ2CvroamP73V1lp",
+    "lane": "scene",
+    "source": "ArcticDrones",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:20.349018+00:00"
+  },
+  "svaneborgkardyb|overtage|scene|arcticdrones|nujazz|spotifytrack1sz2j730vgnttvyrkvjmsj": {
+   "status": "verified",
+   "record": {
+    "artist": "Svaneborg Kardyb",
+    "track": "Over Tage",
+    "album": "Over Tage (Deluxe Edition)",
+    "uri": "spotify:track:1sZ2J730vGntTvYRkvjmSJ",
+    "lane": "scene",
+    "source": "ArcticDrones",
+    "tag": "nu-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:20.843749+00:00"
+  },
+  "rutgerhoedemaekers|thegeneralproblemofboundaryvalues|fringe|acl|moderncomposition|spotifytrack35j3kdbwmfmr9xdmpgg3bd": {
+   "status": "verified",
+   "record": {
+    "artist": "Rutger Hoedemaekers",
+    "track": "The General Problem of Boundary Values",
+    "album": "The General Problem of Boundary Values",
+    "uri": "spotify:track:35j3kdBwmFMr9xDmPgg3bD",
+    "lane": "fringe",
+    "source": "ACL",
+    "tag": "modern-composition",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:21.418022+00:00"
+  },
+  "carmenvillain|entrenosotros|fringe|acl|ambient|spotifytrack3akq4zsj15pd1p1djgncet": {
+   "status": "verified",
+   "record": {
+    "artist": "Carmen Villain",
+    "track": "Entre Nosotros",
+    "album": "Memoria",
+    "uri": "spotify:track:3AKq4Zsj15PD1p1djgNceT",
+    "lane": "fringe",
+    "source": "ACL",
+    "tag": "ambient",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:21.828814+00:00"
+  },
+  "sungazer|lunar|scene|arcticdrones|jazztronica|spotifytrack0n1pclhlc2axgxzwnylqlb": {
+   "status": "verified",
+   "record": {
+    "artist": "Sungazer",
+    "track": "Lunar",
+    "album": "Perihelion",
+    "uri": "spotify:track:0n1pClHlc2AXGXZwnYlQlb",
+    "lane": "scene",
+    "source": "ArcticDrones",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:22.248360+00:00"
+  },
+  "thecinematicorchestra|theawakeningofawomanburnout|scene|arcticdrones|jazztronica|spotifytrack4o6aept6cztocboaofxzzn": {
+   "status": "verified",
+   "record": {
+    "artist": "The Cinematic Orchestra",
+    "track": "The Awakening Of A Woman - Burnout",
+    "album": "Man With A Movie Camera",
+    "uri": "spotify:track:4O6aEPT6CztOCBOaoFxZzN",
+    "lane": "scene",
+    "source": "ArcticDrones",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:22.613088+00:00"
+  },
+  "redsnapper|thesleepless|scene|arcticdrones|jazztronica|spotifytrack2h95ov8qabimms0nhty2uv": {
+   "status": "verified",
+   "record": {
+    "artist": "Red Snapper",
+    "track": "The Sleepless",
+    "album": "Making Bones",
+    "uri": "spotify:track:2h95oV8qAbimms0NhTy2uV",
+    "lane": "scene",
+    "source": "ArcticDrones",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:22.952129+00:00"
+  },
+  "kinkajous|itbloomsthennothing|scene|arcticdrones|nujazz|spotifytrack1wdnwfean3ykd2oh5jkivh": {
+   "status": "verified",
+   "record": {
+    "artist": "Kinkajous",
+    "track": "It Blooms/Then Nothing",
+    "album": "Being Waves",
+    "uri": "spotify:track:1wdnWFeAN3YKD2oH5jKiVH",
+    "lane": "scene",
+    "source": "ArcticDrones",
+    "tag": "nu-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:23.336626+00:00"
+  },
+  "donnymccaslin|solace|scene|arcticdrones|nujazz|spotifytrack7bprz0z96bj6zaqun8glf7": {
+   "status": "verified",
+   "record": {
+    "artist": "Donny McCaslin",
+    "track": "Solace",
+    "album": "Lullaby for the Lost",
+    "uri": "spotify:track:7bpRZ0Z96Bj6zAqun8gLf7",
+    "lane": "scene",
+    "source": "ArcticDrones",
+    "tag": "nu-jazz",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:24.028947+00:00"
+  },
+  "neuegrafikensemble|blackbodies|scene|arcticdrones|jazzhouse|spotifytrack0bmstpjas20mf2sjxki7ti": {
+   "status": "verified",
+   "record": {
+    "artist": "Neue Grafik Ensemble",
+    "track": "Black Bodies",
+    "album": "Foulden Road Part II",
+    "uri": "spotify:track:0BmSTpjas20mF2sJxKi7Ti",
+    "lane": "scene",
+    "source": "ArcticDrones",
+    "tag": "jazz-house",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:24.402188+00:00"
+  },
+  "hedvigmollestadtrio|seeseebop|scene|bandcamp|jazztronica|spotifytrack73lwqw8cc2dqajzdkxvzik": {
+   "status": "verified",
+   "record": {
+    "artist": "Hedvig Mollestad Trio",
+    "track": "See See Bop",
+    "album": "Bees In The Bonnet",
+    "uri": "spotify:track:73lWqW8cC2dQaJZdKxVzIK",
+    "lane": "scene",
+    "source": "Bandcamp",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:24.773192+00:00"
+  },
+  "mosesboyd|strangerthanfiction|scene|arcticdrones|jazzhouse|spotifytrack26b7dkpsvvosnhgfnhj4rv": {
+   "status": "verified",
+   "record": {
+    "artist": "Moses Boyd",
+    "track": "Stranger Than Fiction",
+    "album": "Dark Matter",
+    "uri": "spotify:track:26b7DkpsVvOSnHgFnHJ4RV",
+    "lane": "scene",
+    "source": "ArcticDrones",
+    "tag": "jazz-house",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:25.223464+00:00"
+  },
+  "floex|directorno1|scene|acl|jazztronica|spotifytrack7thlgwxgspgi41moxpncbp": {
+   "status": "verified",
+   "record": {
+    "artist": "Floex",
+    "track": "Director No. 1",
+    "album": "Directors",
+    "uri": "spotify:track:7thlgwXGSpGI41MoXPNcBp",
+    "lane": "scene",
+    "source": "ACL",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:37.263193+00:00"
+  },
+  "jamesholden|thundermoongathering|scene|arcticdrones|jazztronica|spotifytrack3mz762brjqdewixonmcukc": {
+   "status": "verified",
+   "record": {
+    "artist": "James Holden",
+    "track": "Thunder Moon Gathering",
+    "album": "The Animal Spirits",
+    "uri": "spotify:track:3mz762brjqDeWIXoNmcukc",
+    "lane": "scene",
+    "source": "ArcticDrones",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:17:37.580273+00:00"
+  },
+  "rymden|homegrown|scene|wikipedia|jazztronica|spotifytrack5sj3flowpg18a2mk2ixvqf": {
+   "status": "verified",
+   "record": {
+    "artist": "Rymden",
+    "track": "Homegrown",
+    "album": "Reflections and Odysseys",
+    "uri": "spotify:track:5sj3flowpg18A2Mk2IXvQF",
+    "lane": "scene",
+    "source": "Wikipedia",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:27:12.682548+00:00"
+  },
+  "nilspettermolv\u00e6r|khmer|scene|wikipedia|jazztronica|spotifytrack5vxs7vjhkyexwre9pafagq": {
+   "status": "verified",
+   "record": {
+    "artist": "Nils Petter Molv\u00e6r",
+    "track": "Khmer",
+    "album": "Khmer",
+    "uri": "spotify:track:5VXs7VjhKyExWRE9pAFagq",
+    "lane": "scene",
+    "source": "Wikipedia",
+    "tag": "jazztronica",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:27:13.060082+00:00"
+  },
+  "beauxgrisgristheapocalypse|therougaroux|fringe|totw|swampblues|spotifytrack6fhkzzi6xsxzgmursi81h4": {
+   "status": "verified",
+   "record": {
+    "artist": "Beaux Gris Gris & The Apocalypse",
+    "track": "The Rougaroux",
+    "album": "The Rougaroux",
+    "uri": "spotify:track:6FhKzZi6XsxZGmURSI81H4",
+    "lane": "fringe",
+    "source": "TOTW",
+    "tag": "swamp-blues",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:27:13.415458+00:00"
+  },
+  "hislordship|nadine|wildcard|totw|powerduo|spotifytrack4g2wy4dgvkbr1lsvwai3bk": {
+   "status": "verified",
+   "record": {
+    "artist": "His Lordship",
+    "track": "Nadine",
+    "album": "Nadine",
+    "uri": "spotify:track:4g2WY4dGVkbr1lsvWaI3bK",
+    "lane": "wildcard",
+    "source": "TOTW",
+    "tag": "power-duo",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:27:13.722154+00:00"
+  },
+  "hannahwicklund|thepier|fringe|totw|bluesrock|spotifytrack3euxnc9utqetsmymncaewf": {
+   "status": "verified",
+   "record": {
+    "artist": "Hannah Wicklund",
+    "track": "The Pier",
+    "album": "The Pier",
+    "uri": "spotify:track:3eUXNc9UtQeTSMymNcAeWF",
+    "lane": "fringe",
+    "source": "TOTW",
+    "tag": "blues-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:27:14.134588+00:00"
+  },
+  "thechats|offit|wildcard|totw|punk|spotifytrack4yb8otlm6n89nrvkpj3otd": {
+   "status": "verified",
+   "record": {
+    "artist": "The Chats",
+    "track": "Off It",
+    "album": "Off It",
+    "uri": "spotify:track:4Yb8otlM6n89NRvKpj3OTd",
+    "lane": "wildcard",
+    "source": "TOTW",
+    "tag": "punk",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:27:14.453237+00:00"
+  },
+  "lengseong|shapeshifter|wildcard|acl|electronic|spotifytrack3ykoydcm24ptbcoh0acp6z": {
+   "status": "verified",
+   "record": {
+    "artist": "Leng Seong",
+    "track": "Shapeshifter",
+    "album": "Gweilo",
+    "uri": "spotify:track:3yKoydCM24PTBcOh0ACp6z",
+    "lane": "wildcard",
+    "source": "ACL",
+    "tag": "electronic",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:27:14.785372+00:00"
+  },
+  "zi\u00far|lalloronadenoche|fringe|acl|electronic|spotifytrack5harnza2y95d0b80txrgc6": {
+   "status": "verified",
+   "record": {
+    "artist": "Zi\u00far",
+    "track": "La Llorona De Noche",
+    "album": "La Llorona De Noche",
+    "uri": "spotify:track:5HARNZa2Y95D0B80tXrgc6",
+    "lane": "fringe",
+    "source": "ACL",
+    "tag": "electronic",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:27:15.118143+00:00"
+  },
+  "klone|unchained|fringe|progreport|progmetal|spotifytrack7fdlt8advflqrtxvdasopg": {
+   "status": "verified",
+   "record": {
+    "artist": "Klone",
+    "track": "Unchained",
+    "album": "Unchained",
+    "uri": "spotify:track:7FDlT8advFLqRTxVDAsopg",
+    "lane": "fringe",
+    "source": "ProgReport",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:27:15.568523+00:00"
+  },
+  "asia|thetravellerintothelight|coreprog|progreport|classicprog|spotifytrack0jwan6g5cv7hepa3xvow3b": {
+   "status": "verified",
+   "record": {
+    "artist": "Asia",
+    "track": "The Traveller (Into The Light)",
+    "album": "The Traveller (Into The Light)",
+    "uri": "spotify:track:0JwAn6G5cV7HEPa3XVow3b",
+    "lane": "core-prog",
+    "source": "ProgReport",
+    "tag": "classic-prog",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:27:15.928021+00:00"
+  },
+  "theblacknoodleproject|tomorrowbirdswillsing|fringe|prj|postrock|spotifytrack3ev1rxprbrn0lrt8xu4rhl": {
+   "status": "verified",
+   "record": {
+    "artist": "The Black Noodle Project",
+    "track": "Tomorrow Birds Will Sing",
+    "album": "Play Again",
+    "uri": "spotify:track:3ev1RxPrbRn0lRT8XU4RHl",
+    "lane": "fringe",
+    "source": "PRJ",
+    "tag": "post-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:27:16.274765+00:00"
+  },
+  "thomasmillerslazaruseffect|darkhorse|coreprog|prj|progmetal|spotifytrack2bj5ixzruwsvdexmfanwhl": {
+   "status": "verified",
+   "record": {
+    "artist": "Thomas Miller's Lazarus Effect",
+    "track": "Dark Horse",
+    "album": "Thomas Miller's Lazarus Effect",
+    "uri": "spotify:track:2bj5IXzruwsVdExmfAnWHL",
+    "lane": "core-prog",
+    "source": "PRJ",
+    "tag": "prog-metal",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:27:16.860930+00:00"
+  },
+  "machineryofheaven|worldpeaceachievedtheradiosaysaswediginourtearsforsalt|fringe|postrock|postrock|spotifytrack086hoblxnwzhovvwf2rebn": {
+   "status": "verified",
+   "record": {
+    "artist": "Machinery! Of Heaven",
+    "track": "\u201cWorld Peace Achieved\" The Radio Says As We Dig In Our Tears For Salt...",
+    "album": "Machinery! Of Heaven",
+    "uri": "spotify:track:086HOblXNwzhoVVwf2ReBN",
+    "lane": "fringe",
+    "source": "postrock",
+    "tag": "post-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:27:17.319849+00:00"
+  },
+  "sidus|soulgazing|fringe|postrock|postrock|spotifytrack1xtdua5m0n1eyow4i2nbby": {
+   "status": "verified",
+   "record": {
+    "artist": "Sidus",
+    "track": "Soul Gazing",
+    "album": "Lotus",
+    "uri": "spotify:track:1xTDua5m0N1eyOw4i2nbBy",
+    "lane": "fringe",
+    "source": "postrock",
+    "tag": "post-rock",
+    "followers": null,
+    "popularity": null
+   },
+   "updated_at": "2026-11-02T15:27:17.677270+00:00"
+  }
+ }
+}

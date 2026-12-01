@@ -1,0 +1,72 @@
+{
+ "schema": "prog-discovery/handoff/v1",
+ "date": "2026-08-31",
+ "week": 2,
+ "playlist_id": "2ttQxt1MEfs8DpgMmxCFlu",
+ "playlist_url": "https://open.spotify.com/playlist/2ttQxt1MEfs8DpgMmxCFlu",
+ "track_count": 38,
+ "scene": "Zeuhl / Canterbury descendants",
+ "scene_mode": "lineage",
+ "lane_counts": {
+  "core-prog": 12,
+  "jazz-fusion": 9,
+  "fringe": 9,
+  "wildcard": 2,
+  "scene": 4,
+  "archive": 2
+ },
+ "source_counts": {
+  "Progspace": 4,
+  "ArcticDrones": 3,
+  "TOTW": 4,
+  "Subway": 5,
+  "Bandcamp": 6,
+  "postrock": 2,
+  "reserve": 4,
+  "FJC": 2,
+  "TPM": 3,
+  "ProgArchives": 5
+ },
+ "tag_counts": {
+  "symphonic-metal": 1,
+  "avant-fusion": 1,
+  "post-rock": 4,
+  "avant-metal": 1,
+  "prog-jazz": 1,
+  "prog-metal": 5,
+  "dark-jazz": 1,
+  "free-jazz": 2,
+  "symphonic": 2,
+  "nu-jazz": 1,
+  "djent": 1,
+  "jazz-punk": 1,
+  "noir-jazz": 1,
+  "doom-psych": 1,
+  "rock-opera": 1,
+  "art-rock": 2,
+  "jazz-fusion": 1,
+  "neo-prog": 1,
+  "avant-jazz": 1,
+  "chamber-jazz": 1,
+  "jazztronica": 1,
+  "crossover-prog": 1,
+  "zeuhl": 5,
+  "hyperpop-prog": 1
+ },
+ "effective_preferences": {
+  "source": "user-entered preferences.json \u2014 never Spotify listening history",
+  "include": [],
+  "exclude": [],
+  "boost": [],
+  "counts": {
+   "include": 0,
+   "exclude": 0,
+   "boost": 0
+  }
+ },
+ "site_url": "https://music.hively.dev/2026-08-31/",
+ "qa": {
+  "exit": 0,
+  "ran_at": "2026-09-06T18:58:34+00:00"
+ }
+}

@@ -1,0 +1,11 @@
+---
+description: "- date: 2026-11-02"
+---
+- date: 2026-11-02
+- source: RareNoise
+- source_key: RareNoise
+- url: https://www.rarenoiserecords.com/
+- title: Home | RareNoiseRecords
+- excerpt: "Fabio Anile's Minutiae is an investigation of time" ... "Jo Berger Myhre returns with the stunning Live Manoeuvres!" ... "Light and darkness, earth and esoterica: Jo Berger Myhre's Penta" ... "Apophenian Bliss in OUT NOW!"
+- tracks: []
+- note: Landing page names 2026 releases (Fabio Anile "Minutiae", Jo Berger Myhre "Live Manoeuvres", Jo Berger Myhre "Penta") but no individual track titles anywhere on the page. No feed found; no candidates with named tracks extractable.

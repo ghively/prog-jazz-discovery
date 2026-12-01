@@ -1,0 +1,617 @@
+{
+ "name": "Prog & Jazz Discovery \u2014 2026-09-28 \u00b7 East Asian Jazz",
+ "description": "Eighth edition: East Asian jazz, living \u2014 Tokyo's small-combo economy, Seoul's jazz axis, Chinese/Taiwanese edges, plus two Japanese archive roots.",
+ "images": [
+  {
+   "url": "https://mosaic.scdn.co/640/ab67616d00001e02257b37568e7600cff4a89eb8ab67616d00001e026b1d9920c230aa245919dc1aab67616d00001e02aec2ea1e2ac94bdcd9134f36ab67616d00001e02cd2dbac8a264140785bcc048",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "url": "https://mosaic.scdn.co/300/ab67616d00001e02257b37568e7600cff4a89eb8ab67616d00001e026b1d9920c230aa245919dc1aab67616d00001e02aec2ea1e2ac94bdcd9134f36ab67616d00001e02cd2dbac8a264140785bcc048",
+   "width": 300,
+   "height": 300
+  },
+  {
+   "url": "https://mosaic.scdn.co/60/ab67616d00001e02257b37568e7600cff4a89eb8ab67616d00001e026b1d9920c230aa245919dc1aab67616d00001e02aec2ea1e2ac94bdcd9134f36ab67616d00001e02cd2dbac8a264140785bcc048",
+   "width": 60,
+   "height": 60
+  }
+ ],
+ "followers": null,
+ "total": 39,
+ "tracks": [
+  {
+   "uri": "spotify:track:0M372WfoAEvYSRjcczirDF",
+   "name": "spectres de mouse",
+   "artist": "mouse on the keys",
+   "album": "an anxious object",
+   "lane": "scene",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273aec2ea1e2ac94bdcd9134f36",
+   "artists": [
+    "mouse on the keys"
+   ],
+   "release_date": "2009",
+   "duration_ms": 200586,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0M372WfoAEvYSRjcczirDF"
+  },
+  {
+   "uri": "spotify:track:1YRaBMHzIGD3vFFssfnc9D",
+   "name": "shiori",
+   "artist": "jizue",
+   "album": "shiori",
+   "lane": "scene",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273257b37568e7600cff4a89eb8",
+   "artists": [
+    "jizue"
+   ],
+   "release_date": "2014-08-06",
+   "duration_ms": 270690,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1YRaBMHzIGD3vFFssfnc9D"
+  },
+  {
+   "uri": "spotify:track:7HLZuzElmktvJ1abHBBcQO",
+   "name": "Horns Riot",
+   "artist": "TRI4TH",
+   "album": "Horns Riot",
+   "lane": "scene",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273cd2dbac8a264140785bcc048",
+   "artists": [
+    "TRI4TH",
+    "Calmera"
+   ],
+   "release_date": "2017-05-10",
+   "duration_ms": 247509,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7HLZuzElmktvJ1abHBBcQO"
+  },
+  {
+   "uri": "spotify:track:4WrfSd93hzq8KPvklVk2D0",
+   "name": "Slow Motion Town",
+   "artist": "Ovall",
+   "album": "Ovall",
+   "lane": "scene",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2736b1d9920c230aa245919dc1a",
+   "artists": [
+    "Ovall"
+   ],
+   "release_date": "2019-12-04",
+   "duration_ms": 205480,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4WrfSd93hzq8KPvklVk2D0"
+  },
+  {
+   "uri": "spotify:track:4BuHIqMstaRMewpv4KOgI9",
+   "name": "Beginning of Life",
+   "artist": "JABBERLOOP",
+   "album": "NEW",
+   "lane": "scene",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2737d42e8bf658ebd5b2473ad35",
+   "artists": [
+    "JABBERLOOP"
+   ],
+   "release_date": "2017-09-06",
+   "duration_ms": 270080,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4BuHIqMstaRMewpv4KOgI9"
+  },
+  {
+   "uri": "spotify:track:1yrkUkKYA7jSLuehuOfDNj",
+   "name": "Cleopatra's Dream",
+   "artist": "bohemianvoodoo",
+   "album": "Aromatic",
+   "lane": "scene",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273b169afe97926129295fdd3c3",
+   "artists": [
+    "bohemianvoodoo"
+   ],
+   "release_date": "2014-11-19",
+   "duration_ms": 259266,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1yrkUkKYA7jSLuehuOfDNj"
+  },
+  {
+   "uri": "spotify:track:3Gqon3Og4agJcIzjwzs2o9",
+   "name": "harutosyura",
+   "artist": "Haru Nemuri",
+   "album": "harutosyura",
+   "lane": "wildcard",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273e21252f94100e8e0227b05b9",
+   "artists": [
+    "HARU NEMURI"
+   ],
+   "release_date": "2018-04-11",
+   "duration_ms": 302760,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3Gqon3Og4agJcIzjwzs2o9"
+  },
+  {
+   "uri": "spotify:track:6DA7kCWYMggJjqPM84V2Ng",
+   "name": "TOMBOY",
+   "artist": "Hyukoh",
+   "album": "23",
+   "lane": "wildcard",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2736b0b72f94905f2321564a20f",
+   "artists": [
+    "HYUKOH"
+   ],
+   "release_date": "2017-04-24",
+   "duration_ms": 241692,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6DA7kCWYMggJjqPM84V2Ng"
+  },
+  {
+   "uri": "spotify:track:6QoDnjZvrU0WfuUrQuPb42",
+   "name": "Criss-Cross \u7e31\u6a6b",
+   "artist": "Mong Tong",
+   "album": "Mongkok Duel \u65fa\u89d2\u9f8d\u864e\u9b25",
+   "lane": "scene",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273ca958dc61b4f489965cd8230",
+   "artists": [
+    "Gong Gong Gong \u5de5\u5de5\u5de5",
+    "Mong Tong"
+   ],
+   "release_date": "2024-09-28",
+   "duration_ms": 703687,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6QoDnjZvrU0WfuUrQuPb42"
+  },
+  {
+   "uri": "spotify:track:7ywlzSTuPMaf0ULTTmaQJf",
+   "name": "\u53e6\u4e00\u7a2e\u611b",
+   "artist": "Chui Wan",
+   "album": "\u767d\u591c",
+   "lane": "scene",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273122b2b5f40311d829f4a5470",
+   "artists": [
+    "Chui Wan"
+   ],
+   "release_date": "2012-11-20",
+   "duration_ms": 256372,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7ywlzSTuPMaf0ULTTmaQJf"
+  },
+  {
+   "uri": "spotify:track:0lwBdmtLVKTvk5VVaAaDB5",
+   "name": "Cotard's Syndrome",
+   "artist": "Kim Oki",
+   "album": "Spirit Advance Unit",
+   "lane": "scene",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273d7a5401bf779cb6b79451b32",
+   "artists": [
+    "Kim Oki"
+   ],
+   "release_date": "2019-07-06",
+   "duration_ms": 361753,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0lwBdmtLVKTvk5VVaAaDB5"
+  },
+  {
+   "uri": "spotify:track:4WMxR2687vxH8D7kzyghnY",
+   "name": "\uc0ac\ub791\uc774 \ub2e4\ub978 \uc0ac\ub791\uc73c\ub85c \uc78a\ud600\uc9c0\ub124",
+   "artist": "Hareem",
+   "album": "Whistle in a Maze",
+   "lane": "scene",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273c7052a68dc47050e09ddf342",
+   "artists": [
+    "Hareem"
+   ],
+   "release_date": "2004-04-09",
+   "duration_ms": 289000,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4WMxR2687vxH8D7kzyghnY"
+  },
+  {
+   "uri": "spotify:track:0StZCoz0AVjWf64JaFxG5v",
+   "name": "Time of Extinction",
+   "artist": "Jambinai",
+   "album": "Differance",
+   "lane": "scene",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273bafda537a29d9bdaca902520",
+   "artists": [
+    "JAMBINAI"
+   ],
+   "release_date": "2017-02-24",
+   "duration_ms": 176697,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0StZCoz0AVjWf64JaFxG5v"
+  },
+  {
+   "uri": "spotify:track:1B0EiQoTlLhW0FY6EzOyn4",
+   "name": "Sweet Home, Go!",
+   "artist": "Wang Wen",
+   "album": "Sweet Home, Go!",
+   "lane": "scene",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273d977b2b5255b96dcde3c6fe2",
+   "artists": [
+    "Wang Wen"
+   ],
+   "release_date": "2016-10-07",
+   "duration_ms": 872435,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1B0EiQoTlLhW0FY6EzOyn4"
+  },
+  {
+   "uri": "spotify:track:6nFv5JdXb4pW8f7RJiTY7f",
+   "name": "Taiko",
+   "artist": "Uyama Hiroto",
+   "album": "freeform jazz",
+   "lane": "scene",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273aec4131766da74c016f2199d",
+   "artists": [
+    "Uyama Hiroto"
+   ],
+   "release_date": "2017-02-01",
+   "duration_ms": 241933,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6nFv5JdXb4pW8f7RJiTY7f"
+  },
+  {
+   "uri": "spotify:track:7y8YT71woP61vMze8Lwf4N",
+   "name": "Down In The Village",
+   "artist": "Quasimode",
+   "album": "Oneself Likeness",
+   "lane": "scene",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2737f54f57ce08349a514cb9949",
+   "artists": [
+    "Quasimode"
+   ],
+   "release_date": "2007-07-23",
+   "duration_ms": 390680,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7y8YT71woP61vMze8Lwf4N"
+  },
+  {
+   "uri": "spotify:track:4F17fOFNxTHhNk6fXq46w6",
+   "name": "Everybody Loves The Sunshine",
+   "artist": "Takuya Kuroda",
+   "album": "Rising Son",
+   "lane": "scene",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2730e4bfa69aaced763e4d0c56d",
+   "artists": [
+    "Takuya Kuroda",
+    "Jos\u00e9 James"
+   ],
+   "release_date": "2014-01-01",
+   "duration_ms": 565502,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4F17fOFNxTHhNk6fXq46w6"
+  },
+  {
+   "uri": "spotify:track:1ETdtwsuCvsrd1edsD9RwU",
+   "name": "BRAZILIAN RHYME",
+   "artist": "Satoru Shionoya",
+   "album": "SALT \u2162",
+   "lane": "scene",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273bcf32950e88899b10e0c17be",
+   "artists": [
+    "Satoru Shionoya",
+    "HARUMI TSUYUZAKI"
+   ],
+   "release_date": "1997-08-21",
+   "duration_ms": 312906,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1ETdtwsuCvsrd1edsD9RwU"
+  },
+  {
+   "uri": "spotify:track:5RIuuHwig896xkswsMXggP",
+   "name": "Rain",
+   "artist": "Senri Oe",
+   "album": "1 2 3 4 (2024 Remastered)",
+   "lane": "scene",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273e6b6320a21a2a6b883708b95",
+   "artists": [
+    "Senri Oe"
+   ],
+   "release_date": "1988",
+   "duration_ms": 287628,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5RIuuHwig896xkswsMXggP"
+  },
+  {
+   "uri": "spotify:track:4qZGUujSv1XktGbzvH6jA3",
+   "name": "Five Rooms",
+   "artist": "Wobbler",
+   "album": "Dwellers of the Deep",
+   "lane": "core-prog",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273c27261c29b80072a5faa323e",
+   "artists": [
+    "Wobbler"
+   ],
+   "release_date": "2020-10-23",
+   "duration_ms": 507808,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4qZGUujSv1XktGbzvH6jA3"
+  },
+  {
+   "uri": "spotify:track:4Aj5qM100pDTz7PMeruj8n",
+   "name": "Goliath's Moon",
+   "artist": "Southern Empire",
+   "album": "Civilisation",
+   "lane": "core-prog",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273302dc5a99a34a62087e7aa99",
+   "artists": [
+    "Southern Empire"
+   ],
+   "release_date": "2018-07-20",
+   "duration_ms": 551946,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4Aj5qM100pDTz7PMeruj8n"
+  },
+  {
+   "uri": "spotify:track:5SyAVT4goSJW08kxR9Aly5",
+   "name": "Trojan (Single Edit)",
+   "artist": "Magenta",
+   "album": "The Essential",
+   "lane": "core-prog",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2732d1b9b8abb6bfe309f9cb439",
+   "artists": [
+    "Magenta"
+   ],
+   "release_date": "2017-06-19",
+   "duration_ms": 344546,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5SyAVT4goSJW08kxR9Aly5"
+  },
+  {
+   "uri": "spotify:track:18brxJ92MiqEk7msX6ceCs",
+   "name": "Faces in the Clouds",
+   "artist": "Karfagen",
+   "album": "Messages from Afar: First Contact",
+   "lane": "core-prog",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2732d9d797271bd0e3559b4462d",
+   "artists": [
+    "Karfagen"
+   ],
+   "release_date": "2017-11-22",
+   "duration_ms": 187563,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/18brxJ92MiqEk7msX6ceCs"
+  },
+  {
+   "uri": "spotify:track:2IMR1CK2Iorzo5yQaUr1XS",
+   "name": "Lighthouse",
+   "artist": "Iamthemorning",
+   "album": "Lighthouse",
+   "lane": "core-prog",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27322bef637563f458d028ee755",
+   "artists": [
+    "Iamthemorning",
+    "Mariusz Duda"
+   ],
+   "release_date": "2016-04-01",
+   "duration_ms": 373937,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2IMR1CK2Iorzo5yQaUr1XS"
+  },
+  {
+   "uri": "spotify:track:7tREvtC0Ic5TTEdqAjilHB",
+   "name": "Que Diablos",
+   "artist": "Sullivan Fortner",
+   "album": "Leave That In There",
+   "lane": "jazz-fusion",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27372904dfd5dc62b835dca2ab0",
+   "artists": [
+    "Sullivan Fortner"
+   ],
+   "release_date": "2026-08-28",
+   "duration_ms": 176157,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7tREvtC0Ic5TTEdqAjilHB"
+  },
+  {
+   "uri": "spotify:track:3NPcqfRo8nfr8ac7eHSB4f",
+   "name": "I'll Close My Eyes",
+   "artist": "Ryan Barry",
+   "album": "If I Did Not Speak Out",
+   "lane": "jazz-fusion",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2735f2417cff582e7ed058eabf3",
+   "artists": [
+    "Ryan Barry"
+   ],
+   "release_date": "2026-09-11",
+   "duration_ms": 338973,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3NPcqfRo8nfr8ac7eHSB4f"
+  },
+  {
+   "uri": "spotify:track:2aGqhiRrIH5GJe6oFcpayP",
+   "name": "Take Five",
+   "artist": "Panzerballett",
+   "album": "Tank Goodness",
+   "lane": "jazz-fusion",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27330091552d9d780f1d9d86251",
+   "artists": [
+    "Panzerballett"
+   ],
+   "release_date": "2012-09-28",
+   "duration_ms": 427013,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2aGqhiRrIH5GJe6oFcpayP"
+  },
+  {
+   "uri": "spotify:track:5XBHCoHgcearbo1Xpz419Z",
+   "name": "The River of Imjin",
+   "artist": "Sungjae Son",
+   "album": "The River of Imjin",
+   "lane": "jazz-fusion",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27393a415afffa8af1e50695263",
+   "artists": [
+    "Sungjae Son"
+   ],
+   "release_date": "2026-07-10",
+   "duration_ms": 135373,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5XBHCoHgcearbo1Xpz419Z"
+  },
+  {
+   "uri": "spotify:track:6Rw3tiiyLIsCr4A0xu1TgN",
+   "name": "Cumbia Dram\u00e1tica",
+   "artist": "Eugene Uman",
+   "album": "The Convergence Project",
+   "lane": "jazz-fusion",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273889ad2c866fb1e2762700bec",
+   "artists": [
+    "Eugene Uman"
+   ],
+   "release_date": "2010-07-15",
+   "duration_ms": 265653,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6Rw3tiiyLIsCr4A0xu1TgN"
+  },
+  {
+   "uri": "spotify:track:7MQoXZbwh8h4JEcBvKf8oQ",
+   "name": "M\u00e9tropole",
+   "artist": "Anomalie",
+   "album": "M\u00e9tropole",
+   "lane": "jazz-fusion",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273f6357618aac102d195cbb512",
+   "artists": [
+    "Anomalie"
+   ],
+   "release_date": "2017-06-23",
+   "duration_ms": 274157,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7MQoXZbwh8h4JEcBvKf8oQ"
+  },
+  {
+   "uri": "spotify:track:25wqxoPPnGtuFFcoUibYdx",
+   "name": "Chiasma - Live",
+   "artist": "Yosuke Yamashita Trio",
+   "album": "Chiasma",
+   "lane": "archive",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2735a8ec5a8d17503d8b5b61619",
+   "artists": [
+    "Yosuke Yamashita Trio"
+   ],
+   "release_date": "2015-05-08",
+   "duration_ms": 479347,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/25wqxoPPnGtuFFcoUibYdx"
+  },
+  {
+   "uri": "spotify:track:2Uk4xYpKI1WIOtWqS6fs62",
+   "name": "Scenery",
+   "artist": "Ryo Fukui",
+   "album": "\u30b7\u30fc\u30ca\u30ea\u30a3",
+   "lane": "archive",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273b752bbaa0dd7578b736f7cc1",
+   "artists": [
+    "Ryo Fukui"
+   ],
+   "release_date": "1976",
+   "duration_ms": 331533,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2Uk4xYpKI1WIOtWqS6fs62"
+  },
+  {
+   "uri": "spotify:track:6uhPgqAmQzv4tJ1tymXJju",
+   "name": "Facci Sognare",
+   "artist": "Etceteral",
+   "album": "Kimatika",
+   "lane": "fringe",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2735afdf0d9c8645cd9db65f686",
+   "artists": [
+    "Etceteral"
+   ],
+   "release_date": "2025-09-05",
+   "duration_ms": 233453,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6uhPgqAmQzv4tJ1tymXJju"
+  },
+  {
+   "uri": "spotify:track:6xzpUzzIquIyUzTLbbgSdI",
+   "name": "Thrown",
+   "artist": "Kiasmos",
+   "album": "Kiasmos",
+   "lane": "fringe",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273bb0ea18476f664df4f9fd460",
+   "artists": [
+    "Kiasmos"
+   ],
+   "release_date": "2014-10-27",
+   "duration_ms": 539229,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6xzpUzzIquIyUzTLbbgSdI"
+  },
+  {
+   "uri": "spotify:track:0U9Mzus4800GhClQ4kRfQy",
+   "name": "Remember",
+   "artist": "Hior Chronik",
+   "album": "Out Of The Dust",
+   "lane": "fringe",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273156a767f6c44418d59cc3e97",
+   "artists": [
+    "Hior Chronik"
+   ],
+   "release_date": "2017-12-01",
+   "duration_ms": 272597,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0U9Mzus4800GhClQ4kRfQy"
+  },
+  {
+   "uri": "spotify:track:0UFkbnxj34vZVgwwEDy29e",
+   "name": "A wild river to take you home",
+   "artist": "Black Hill",
+   "album": "Tales of the night forest",
+   "lane": "fringe",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273dfec08042d57781299cf8b73",
+   "artists": [
+    "Black Hill",
+    "Silent Island"
+   ],
+   "release_date": "2018-05-14",
+   "duration_ms": 229535,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0UFkbnxj34vZVgwwEDy29e"
+  },
+  {
+   "uri": "spotify:track:18jx7pmiynkBo9PZ6F4kxz",
+   "name": "Days",
+   "artist": "Balmorhea",
+   "album": "Stranger",
+   "lane": "fringe",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273a4cc8d1552ae3d6b8f91836e",
+   "artists": [
+    "Balmorhea"
+   ],
+   "release_date": "2012-02-10",
+   "duration_ms": 526255,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/18jx7pmiynkBo9PZ6F4kxz"
+  },
+  {
+   "uri": "spotify:track:4yQTsewlyrRrHq2EW6pjsg",
+   "name": "And It's Alright - Nils Frahm Remix",
+   "artist": "Peter Broderick",
+   "album": "Late Night Tales: Jon Hopkins",
+   "lane": "fringe",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273277d3ef160e79164bc227486",
+   "artists": [
+    "Peter Broderick",
+    "Nils Frahm"
+   ],
+   "release_date": "2014-09-15",
+   "duration_ms": 274343,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4yQTsewlyrRrHq2EW6pjsg"
+  },
+  {
+   "uri": "spotify:track:4xcJ8gMgwZb9xnlc1Y0GoY",
+   "name": "Asymptote",
+   "artist": "Akira Kosemura",
+   "album": "88 Keys",
+   "lane": "fringe",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2731dae832e740a515a85da0cb8",
+   "artists": [
+    "Akira Kosemura"
+   ],
+   "release_date": "2021-03-26",
+   "duration_ms": 162116,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4xcJ8gMgwZb9xnlc1Y0GoY"
+  }
+ ]
+}

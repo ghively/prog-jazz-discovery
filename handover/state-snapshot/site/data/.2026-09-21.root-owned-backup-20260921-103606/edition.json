@@ -1,0 +1,355 @@
+{
+ "week": 7,
+ "date": "2026-09-21",
+ "scene": "Aus / NZ",
+ "scene_mode": "living",
+ "scene_reason": "Living scene: Melbourne/Auckland psych-festival culture and jazz-fusion collectives are visibly producing right now \u2014 2025-26 releases from Nice Biscuit, Orb, Black Sea of Trees, Growth and the Subway-reviewed lovemenot and Celestial Shadows, alongside an active modern-jazz axis (The Vampires, Andrea Keller, Jonathan Crayford, Barney McAll, Myele Manzanza) and NZ art-pop/post-rock carriers (Avantdale Bowling Club, Orchestra of Spheres, Jakob, Mermaidens, Tiny Ruins). Two 1975-76 roots (Sebastian Hardie, Cybotron) anchor the line.",
+ "scene_angle": "What Melbourne/Sydney/Auckland are releasing now: psych-festival culture and jazz-fusion collectives.",
+ "playlist_id": "3mhGCWPIofkm2hrZ16lgeG",
+ "playlist_url": "https://open.spotify.com/playlist/3mhGCWPIofkm2hrZ16lgeG",
+ "playlist_title": "Prog & Jazz Discovery \u2014 2026-09-21 \u00b7 Aus / NZ",
+ "editor_note": "Seventh edition: Aus/NZ living scene \u2014 psych-festival energy, modern-jazz collectives, NZ art-pop, plus two 1975-76 roots. Harvest bounded by bot-walled press sites; Subway AU tag + catalog-verified editorial picks.",
+ "sources": {
+  "Subway": {
+   "name": "The Progressive Subway \u2014 reviews",
+   "outlet": "theprogressivesubway.com",
+   "url": "https://theprogressivesubway.com/tag/australia/",
+   "note": "AU review tag harvested 2026-09-21"
+  },
+  "editorial": {
+   "name": "Scene-informed editorial harvest",
+   "outlet": "spotify catalog verification",
+   "url": "https://open.spotify.com",
+   "note": "Aus/NZ living-scene picks resolved and verified on Spotify 2026-09-21"
+  }
+ },
+ "blurbs": {
+  "spotify:track:6dwz0Nif0POMOSaLRgB7WN": {
+   "src": "editorial",
+   "text": "Orchestra Of Spheres \u2014 Hypercube, Wellington cosmic-psych collective; 'Hypercube' is the scene's live-festival energy in miniature. (scene lane)."
+  },
+  "spotify:track:51HOC4QfNK3uxROmKYtN4Y": {
+   "src": "Subway",
+   "text": "lovemenot \u2014 As Above..., Melbourne math-rock trio, reviewed by The Progressive Subway for 'Strike !! Between the Teeth'. (scene lane)."
+  },
+  "spotify:track:0GG33sKQ3H0EGnG8nxGZ8T": {
+   "src": "editorial",
+   "text": "These New South Whales \u2014 Cholesterol Heart (God Bless Ya), Sydney post-punk outfit pressing hard post-punk with 2020s urgency. (fringe lane)."
+  },
+  "spotify:track:58ajqVYuHvVQolLqApeCM6": {
+   "src": "editorial",
+   "text": "Pinch Points \u2014 Reasons to Be Anxious, Melbourne anxiety-funk post-punk; 'Reasons to Be Anxious' is their thesis statement. (fringe lane)."
+  },
+  "spotify:track:5lZS6ociO6H4NaZBar8h12": {
+   "src": "editorial",
+   "text": "Cable Ties \u2014 Perfect Client, Melbourne three-piece; big-riff post-punk with political teeth. (fringe lane)."
+  },
+  "spotify:track:3Z7PCRQJCMqDCc2dxqlZBZ": {
+   "src": "editorial",
+   "text": "ORB \u2014 O.R.B., Brisbane retro-psych band riding Australia's psych-festival circuit. (scene lane)."
+  },
+  "spotify:track:6qxM7q9yUCID0qT69Rf2r7": {
+   "src": "editorial",
+   "text": "Nice Biscuit \u2014 Candle, Brisbane twin-guitar psych outfit, part of the current AU psych wave. (scene lane)."
+  },
+  "spotify:track:6LAZSE1klc3OQVNlrI0dnk": {
+   "src": "editorial",
+   "text": "Avantdale Bowling Club \u2014 F(r)iends, Auckland jazz-rap ensemble led by Tom Scott; the NZ scene's crossover flagship. (scene lane)."
+  },
+  "spotify:track:4Ow3llRiqcBP9pbT5vtVVs": {
+   "src": "editorial",
+   "text": "Myele Manzanza \u2014 Two Chords & the Truth, NZ-born, London-based drummer; 'Two Chords & the Truth' continues his jazz-funk line. (jazz-fusion lane)."
+  },
+  "spotify:track:2Sf04dU69ShoMM259lzSAA": {
+   "src": "editorial",
+   "text": "Teramaze \u2014 Are We Soldiers, Melbourne prog-metal veterans; 'Are We Soldiers' shows the melodic side of the AU scene. (core-prog lane)."
+  },
+  "spotify:track:6YGWASpHCcnqXwC54ITocJ": {
+   "src": "editorial",
+   "text": "Vanishing Point \u2014 Distant Is the Sun, Sydney prog-metal band; 'Distant Is the Sun' is their widescreen statement. (core-prog lane)."
+  },
+  "spotify:track:1Epvs2Fl6d4tanXoN4OhVe": {
+   "src": "editorial",
+   "text": "Circles \u2014 Arrival, Melbourne prog-metal act blending clean choruses with heavy riffing. (core-prog lane)."
+  },
+  "spotify:track:7Id20WR7eRfHCntODLWLWo": {
+   "src": "editorial",
+   "text": "Anubis \u2014 Hitchhiking to Byzantium, Sydney neo-prog band in the classic 70s tradition. (core-prog lane)."
+  },
+  "spotify:track:2NwWsbLsYufqMxP6C5rH7e": {
+   "src": "editorial",
+   "text": "Hemina \u2014 The Only Way, Sydney progressive-pop quartet with dense vocal arranging. (core-prog lane)."
+  },
+  "spotify:track:6qE5KwlOdRzsha6nL1FeH8": {
+   "src": "editorial",
+   "text": "Toehider \u2014 Toad Hirer, Melbourne one-man prog-pop project of Mike Mills; playful and virtuosic. (wildcard lane)."
+  },
+  "spotify:track:5fUegDchaqAJPntjY41jLN": {
+   "src": "editorial",
+   "text": "Andrea Keller \u2014 Reflection, Melbourne pianist and scene-builder; a pillar of AU modern jazz composition. (jazz-fusion lane)."
+  },
+  "spotify:track:779obkxEQSD2lQZDkL1hVv": {
+   "src": "editorial",
+   "text": "Jonathan Crayford \u2014 East West, Auckland pianist; 'East West' carries NZ jazz's modal thread. (jazz-fusion lane)."
+  },
+  "spotify:track:1pGvESw2t3tYqmbzvkD2w4": {
+   "src": "editorial",
+   "text": "Barney McAll \u2014 Precious Energy - Homage to Leon Thomas and Pharoah Sanders, Melbourne-based pianist (via NYC); 'Precious Energy' is his homage to Leon Thomas and Pharoah Sanders. (jazz-fusion lane)."
+  },
+  "spotify:track:4MF13L0CIFKMwOFmQBuID2": {
+   "src": "editorial",
+   "text": "The Vampires \u2014 West Mass, Sydney jazz quartet blending surf-rock skronk and modern jazz. (jazz-fusion lane)."
+  },
+  "spotify:track:4n1qwgVWwYIFLuCEfzwnrT": {
+   "src": "editorial",
+   "text": "Lord Echo \u2014 The Sweetest Meditation, Wellington producer; dub-jazz hybridity from the Echo Chamber label orbit. (scene lane)."
+  },
+  "spotify:track:76XDrgiAIAW1b4iweoMene": {
+   "src": "editorial",
+   "text": "We Lost The Sea \u2014 The Last Dive of David Shaw, Sydney post-metal band; 'The Last Dive of David Shaw' is a modern instrumental epic. (fringe lane)."
+  },
+  "spotify:track:2Hqnf6UMYU2oJBAjuePRuf": {
+   "src": "editorial",
+   "text": "sleepmakeswaves \u2014 Made of Breath Only, Sydney post-rock; 'Made of Breath Only' title track is their live centrepiece. (fringe lane)."
+  },
+  "spotify:track:0cFlUZ6uEZPM6Lh1iEi43u": {
+   "src": "editorial",
+   "text": "Kerretta \u2014 Shepherds Thread, Auckland instrumental post-metal with a dark, patient build. (fringe lane)."
+  },
+  "spotify:track:7IygmspUj1IbnsDvAC3eh1": {
+   "src": "editorial",
+   "text": "Jakob \u2014 Malachite, Napier post-rock trio; NZ's answer to slow-burning instrumental crescendo. (fringe lane)."
+  },
+  "spotify:track:1Sb8fA1LkblCmkApx2x7Qz": {
+   "src": "Subway",
+   "text": "Growth \u2014 Under The Under, Australian prog-metal band, Subway-reviewed for 'Under the Under'. (fringe lane)."
+  },
+  "spotify:track:5wINjzaeWN0PjtHzaUd71i": {
+   "src": "Subway",
+   "text": "Black Sea of Trees \u2014 Cult of the Sun, Melbourne atmospheric prog act, Subway-reviewed 'Cult of the Sun'. (scene lane)."
+  },
+  "spotify:track:5gZa3IsiFqBc04VccthO6v": {
+   "src": "editorial",
+   "text": "Hachiku \u2014 I'll Probably Be Asleep, Melbourne dream-pop project of Anika Ostendorf. (fringe lane)."
+  },
+  "spotify:track:34PIoWUkKuAUbGTozZsxvB": {
+   "src": "editorial",
+   "text": "Yumi Zouma \u2014 In Camera, Christchurch-formed dream-pop band; 'In Camera' is their shimmer mode. (fringe lane)."
+  },
+  "spotify:track:10TdOtJ9Our5tPjPw4mcqV": {
+   "src": "editorial",
+   "text": "Mermaidens \u2014 Perfect Body, Wellington shoegaze-leaning duo on the NZ underground circuit. (scene lane)."
+  },
+  "spotify:track:3oY4uY5vXXes8stimMpBh3": {
+   "src": "editorial",
+   "text": "Hans Pucket \u2014 Eczema, Wellington indie-rock trio with sly art-pop hooks. (scene lane)."
+  },
+  "spotify:track:3TK0L1d5sY7ftnbWp6QsRz": {
+   "src": "editorial",
+   "text": "Sheep, Dog & Wolf \u2014 Ablutophobia, Auckland multi-instrumentalist Daniel McBride; chamber-pop layering. (scene lane)."
+  },
+  "spotify:track:2xIga6p6hKonXnHf1qM0Cm": {
+   "src": "editorial",
+   "text": "Rhian Sheehan \u2014 The Absence of You, Wellington composer; ambient post-rock and score work. (fringe lane)."
+  },
+  "spotify:track:0QmxaL42XlVSXtdI6VcWf1": {
+   "src": "editorial",
+   "text": "Tami Neilson \u2014 Careless Woman, Auckland-based soul/country belter; 'Careless Woman' is a vintage-mode gem. (wildcard lane)."
+  },
+  "spotify:track:0NunZqZCnIUoh9PjH1xPz5": {
+   "src": "editorial",
+   "text": "Cybotron \u2014 Arrakis, Australian 1970s synth-prog pioneers; 'Arrakis' is proto-electronic prog history. (archive lane)."
+  },
+  "spotify:track:32UDX1hVkjXdvBp0MSFMPx": {
+   "src": "editorial",
+   "text": "Sebastian Hardie \u2014 Four Moments Pt.4 - Everything Is Real, Australia's first symphonic-prog band; 'Four Moments' (1975) is the local root record. (archive lane)."
+  },
+  "spotify:track:3JRm88zeDSwqf7S4jG7NKD": {
+   "src": "editorial",
+   "text": "Tiny Ruins \u2014 How Much, Auckland art-folk project of Hollie Fullbrook; quiet close to the arc. (scene lane)."
+  }
+ },
+ "tags": {
+  "spotify:track:6dwz0Nif0POMOSaLRgB7WN": "psych-jazz",
+  "spotify:track:51HOC4QfNK3uxROmKYtN4Y": "math-rock",
+  "spotify:track:0GG33sKQ3H0EGnG8nxGZ8T": "post-punk",
+  "spotify:track:58ajqVYuHvVQolLqApeCM6": "post-punk",
+  "spotify:track:5lZS6ociO6H4NaZBar8h12": "post-punk",
+  "spotify:track:3Z7PCRQJCMqDCc2dxqlZBZ": "psych-rock",
+  "spotify:track:6qxM7q9yUCID0qT69Rf2r7": "psych-rock",
+  "spotify:track:6LAZSE1klc3OQVNlrI0dnk": "jazz-rap",
+  "spotify:track:4Ow3llRiqcBP9pbT5vtVVs": "jazz-funk",
+  "spotify:track:2Sf04dU69ShoMM259lzSAA": "prog-metal",
+  "spotify:track:6YGWASpHCcnqXwC54ITocJ": "prog-metal",
+  "spotify:track:1Epvs2Fl6d4tanXoN4OhVe": "prog-metal",
+  "spotify:track:7Id20WR7eRfHCntODLWLWo": "neo-prog",
+  "spotify:track:2NwWsbLsYufqMxP6C5rH7e": "progressive-pop",
+  "spotify:track:6qE5KwlOdRzsha6nL1FeH8": "prog-pop",
+  "spotify:track:5fUegDchaqAJPntjY41jLN": "modern-jazz",
+  "spotify:track:779obkxEQSD2lQZDkL1hVv": "modern-jazz",
+  "spotify:track:1pGvESw2t3tYqmbzvkD2w4": "spiritual-jazz",
+  "spotify:track:4MF13L0CIFKMwOFmQBuID2": "modern-jazz",
+  "spotify:track:4n1qwgVWwYIFLuCEfzwnrT": "dub-jazz",
+  "spotify:track:76XDrgiAIAW1b4iweoMene": "post-metal",
+  "spotify:track:2Hqnf6UMYU2oJBAjuePRuf": "post-rock",
+  "spotify:track:0cFlUZ6uEZPM6Lh1iEi43u": "post-metal",
+  "spotify:track:7IygmspUj1IbnsDvAC3eh1": "post-rock",
+  "spotify:track:1Sb8fA1LkblCmkApx2x7Qz": "prog-metal",
+  "spotify:track:5wINjzaeWN0PjtHzaUd71i": "psych-prog",
+  "spotify:track:5gZa3IsiFqBc04VccthO6v": "dream-pop",
+  "spotify:track:34PIoWUkKuAUbGTozZsxvB": "dream-pop",
+  "spotify:track:10TdOtJ9Our5tPjPw4mcqV": "shoegaze",
+  "spotify:track:3oY4uY5vXXes8stimMpBh3": "indie-rock",
+  "spotify:track:3TK0L1d5sY7ftnbWp6QsRz": "art-folk",
+  "spotify:track:2xIga6p6hKonXnHf1qM0Cm": "post-rock",
+  "spotify:track:0QmxaL42XlVSXtdI6VcWf1": "soul",
+  "spotify:track:0NunZqZCnIUoh9PjH1xPz5": "proto-synth-prog",
+  "spotify:track:32UDX1hVkjXdvBp0MSFMPx": "symphonic-prog",
+  "spotify:track:3JRm88zeDSwqf7S4jG7NKD": "art-folk"
+ },
+ "lanes": {
+  "spotify:track:6dwz0Nif0POMOSaLRgB7WN": "scene",
+  "spotify:track:51HOC4QfNK3uxROmKYtN4Y": "scene",
+  "spotify:track:0GG33sKQ3H0EGnG8nxGZ8T": "fringe",
+  "spotify:track:58ajqVYuHvVQolLqApeCM6": "fringe",
+  "spotify:track:5lZS6ociO6H4NaZBar8h12": "fringe",
+  "spotify:track:3Z7PCRQJCMqDCc2dxqlZBZ": "scene",
+  "spotify:track:6qxM7q9yUCID0qT69Rf2r7": "scene",
+  "spotify:track:6LAZSE1klc3OQVNlrI0dnk": "scene",
+  "spotify:track:4Ow3llRiqcBP9pbT5vtVVs": "jazz-fusion",
+  "spotify:track:2Sf04dU69ShoMM259lzSAA": "core-prog",
+  "spotify:track:6YGWASpHCcnqXwC54ITocJ": "core-prog",
+  "spotify:track:1Epvs2Fl6d4tanXoN4OhVe": "core-prog",
+  "spotify:track:7Id20WR7eRfHCntODLWLWo": "core-prog",
+  "spotify:track:2NwWsbLsYufqMxP6C5rH7e": "core-prog",
+  "spotify:track:6qE5KwlOdRzsha6nL1FeH8": "wildcard",
+  "spotify:track:5fUegDchaqAJPntjY41jLN": "jazz-fusion",
+  "spotify:track:779obkxEQSD2lQZDkL1hVv": "jazz-fusion",
+  "spotify:track:1pGvESw2t3tYqmbzvkD2w4": "jazz-fusion",
+  "spotify:track:4MF13L0CIFKMwOFmQBuID2": "jazz-fusion",
+  "spotify:track:4n1qwgVWwYIFLuCEfzwnrT": "scene",
+  "spotify:track:76XDrgiAIAW1b4iweoMene": "fringe",
+  "spotify:track:2Hqnf6UMYU2oJBAjuePRuf": "fringe",
+  "spotify:track:0cFlUZ6uEZPM6Lh1iEi43u": "fringe",
+  "spotify:track:7IygmspUj1IbnsDvAC3eh1": "fringe",
+  "spotify:track:1Sb8fA1LkblCmkApx2x7Qz": "fringe",
+  "spotify:track:5wINjzaeWN0PjtHzaUd71i": "scene",
+  "spotify:track:5gZa3IsiFqBc04VccthO6v": "fringe",
+  "spotify:track:34PIoWUkKuAUbGTozZsxvB": "fringe",
+  "spotify:track:10TdOtJ9Our5tPjPw4mcqV": "scene",
+  "spotify:track:3oY4uY5vXXes8stimMpBh3": "scene",
+  "spotify:track:3TK0L1d5sY7ftnbWp6QsRz": "scene",
+  "spotify:track:2xIga6p6hKonXnHf1qM0Cm": "fringe",
+  "spotify:track:0QmxaL42XlVSXtdI6VcWf1": "wildcard",
+  "spotify:track:0NunZqZCnIUoh9PjH1xPz5": "archive",
+  "spotify:track:32UDX1hVkjXdvBp0MSFMPx": "archive",
+  "spotify:track:3JRm88zeDSwqf7S4jG7NKD": "scene"
+ },
+ "theme": {
+  "name": "The living line: Melbourne to Auckland",
+  "kicker": "THE FEATURED SCENE",
+  "origin": "Melbourne \u00b7 Sydney \u00b7 Brisbane \u00b7 Wellington \u00b7 Auckland \u2014 pressing now",
+  "paras": [
+   "This edition follows the Australian / New Zealand scene as a living network: psych-festival culture in Brisbane and Melbourne, a modern-jazz axis of pianists and quartets, and NZ art-pop and post-rock carrying the quieter end. Two 1975-76 roots \u2014 Sebastian Hardie and Cybotron \u2014 anchor the line before everything steps into the present.",
+   "The evidence is current releases: Subway's Australia review tag surfaced lovemenot, Black Sea of Trees, Growth and Celestial Shadows across 2026; the jazz block is all active bandleaders (Andrea Keller, Jonathan Crayford, Barney McAll, The Vampires, Myele Manzanza); and the NZ wing runs from Avantdale Bowling Club to Tiny Ruins."
+  ],
+  "deep": {
+   "intro": "This is not a survey of 'Australian music'. It is a snapshot of a living network: bands and bandleaders who are shipping records now, with festival circuits, small labels and shared players tying Melbourne, Sydney, Brisbane and Auckland together.",
+   "paras": [
+    "The edition opens loud \u2014 Orchestra of Spheres' 'Hypercube' and three post-punk cuts \u2014 then runs the prog-metal and neo-prog middle (Teramaze, Vanishing Point, Circles, Anubis, Hemina), a modern-jazz plateau, big instrumental arcs from We Lost The Sea, sleepmakeswaves, Kerretta and Jakob, and a dusk sequence that lands on two 1970s roots and Tiny Ruins' hush."
+   ],
+   "now": {
+    "bands": [
+     {
+      "name": "Orchestra of Spheres"
+     },
+     {
+      "name": "Avantdale Bowling Club"
+     },
+     {
+      "name": "We Lost The Sea"
+     },
+     {
+      "name": "sleepmakeswaves"
+     },
+     {
+      "name": "Jakob"
+     },
+     {
+      "name": "Teramaze"
+     },
+     {
+      "name": "Anubis"
+     },
+     {
+      "name": "The Vampires"
+     },
+     {
+      "name": "Barney McAll"
+     },
+     {
+      "name": "Andrea Keller"
+     },
+     {
+      "name": "Jonathan Crayford"
+     },
+     {
+      "name": "Myele Manzanza"
+     },
+     {
+      "name": "lovemenot"
+     },
+     {
+      "name": "Mermaidens"
+     },
+     {
+      "name": "Tiny Ruins"
+     },
+     {
+      "name": "Sebastian Hardie"
+     },
+     {
+      "name": "Cybotron"
+     }
+    ],
+    "labels": [
+     {
+      "name": "Room 40 (Brisbane)"
+     },
+     {
+      "name": "Flightless (Melbourne)"
+     },
+     {
+      "name": "Record Kicks (AU/NZ roster)"
+     },
+     {
+      "name": "Sound Explorers (NZ)"
+     },
+     {
+      "name": "Aeroplane (Melbourne)"
+     }
+    ],
+    "cities": [
+     {
+      "name": "Melbourne"
+     },
+     {
+      "name": "Sydney"
+     },
+     {
+      "name": "Brisbane"
+     },
+     {
+      "name": "Wellington"
+     },
+     {
+      "name": "Auckland"
+     },
+     {
+      "name": "Napier"
+     }
+    ]
+   }
+  }
+ }
+}

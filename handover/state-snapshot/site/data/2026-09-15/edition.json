@@ -1,0 +1,417 @@
+{
+  "week": 4,
+  "date": "2026-09-15",
+  "scene": "Latin American",
+  "scene_mode": "living",
+  "scene_reason": "This edition follows a living network rather than claiming a single Latin American sound: small labels, independent rooms, and musicians treating prog as a current vocabulary across rock, improvisation, local history and experiment.",
+  "scene_angle": "What Latin America is pressing right now: tango-fusion, psych-prog and modern composition across the southern cone and Mexico.",
+  "playlist_id": "6SNvYDgLzNTPdWmHihwXGz",
+  "playlist_url": "https://open.spotify.com/playlist/6SNvYDgLzNTPdWmHihwXGz",
+  "playlist_title": "Prog & Jazz Discovery — 2026-09-15 · Latin America",
+  "editor_note": "Fifth edition: the week's harvest from Prog Rock Journal, Louder's Tracks Of The Week, The Progressive Subway, A Closer Listen, The Free Jazz Collective and more, with a spotlight on Latin America's active prog network.",
+  "sources": {
+    "TOTW": {
+      "name": "Prog — Tracks Of The Week",
+      "outlet": "Louder (loudersound.com/prog)",
+      "url": "https://www.loudersound.com/music/music-videos/great-new-prog-tracks-from-chimp-bridge-north-sea-echoes-the-ocean-and-more-in-progs-brand-new-tracks-of-the-week",
+      "note": "harvested for the 2026-09-15 edition"
+    },
+    "Progspace": {
+      "name": "The Progspace — album releases",
+      "outlet": "theprogspace.com",
+      "url": "https://theprogspace.com/album_releases/",
+      "note": "harvested for the 2026-09-15 edition"
+    },
+    "TPM": {
+      "name": "The PROG Mind",
+      "outlet": "theprogmind.com",
+      "url": "https://theprogmind.com/",
+      "note": "harvested for the 2026-09-15 edition"
+    },
+    "Subway": {
+      "name": "The Progressive Subway",
+      "outlet": "theprogressivesubway.com",
+      "url": "https://theprogressivesubway.com/",
+      "note": "harvested for the 2026-09-15 edition"
+    },
+    "ACL": {
+      "name": "A Closer Listen",
+      "outlet": "acloserlisten.com",
+      "url": "https://acloserlisten.com/",
+      "note": "harvested for the 2026-09-15 edition"
+    },
+    "TPA": {
+      "name": "The Progressive Avenue",
+      "outlet": "theprogressiveavenue.com",
+      "url": "https://theprogressiveavenue.com/",
+      "note": "harvested for the 2026-09-15 edition"
+    },
+    "FJC": {
+      "name": "The Free Jazz Collective",
+      "outlet": "freejazzblog.org",
+      "url": "https://www.freejazzblog.org/",
+      "note": "harvested for the 2026-09-15 edition"
+    },
+    "reserve": {
+      "name": "Reserve pool",
+      "outlet": "carried from prior week candidates",
+      "url": "",
+      "note": "harvested for the 2026-09-15 edition"
+    },
+    "ArcticDrones": {
+      "name": "Arctic Drones",
+      "outlet": "arcticdrones.com",
+      "url": "https://arcticdrones.com/",
+      "note": "harvested for the 2026-09-15 edition"
+    },
+    "ProgRockJournal": {
+      "name": "Prog Rock Journal",
+      "outlet": "progrockjournal.com",
+      "url": "https://progrockjournal.com/",
+      "note": "harvested for the 2026-09-15 edition"
+    },
+    "Bandcamp": {
+      "name": "Bandcamp discovery",
+      "outlet": "bandcamp.com",
+      "url": "https://bandcamp.com/",
+      "note": "harvested for the 2026-09-15 edition"
+    },
+    "AllAboutJazz": {
+      "name": "All About Jazz",
+      "outlet": "allaboutjazz.com",
+      "url": "https://www.allaboutjazz.com/",
+      "note": "harvested for the 2026-09-15 edition"
+    },
+    "EARMILK": {
+      "name": "EARMILK",
+      "outlet": "earmilk.com",
+      "url": "https://earmilk.com/",
+      "note": "harvested for the 2026-09-15 edition"
+    },
+    "postrock": {
+      "name": "r/postrock / post-rock press",
+      "outlet": "reddit.com/r/postrock",
+      "url": "https://www.reddit.com/r/postrock/",
+      "note": "harvested for the 2026-09-15 edition"
+    },
+    "PRJ_trigemino": {
+      "name": "Prog Rock Journal — Trigémino review",
+      "outlet": "progrockjournal.com",
+      "url": "https://progrockjournal.com/review-trigemino-corre-hacia-tu-vida/",
+      "note": "scene spotlight"
+    },
+    "PRJ_chercan": {
+      "name": "Prog Rock Journal — Chercán single",
+      "outlet": "progrockjournal.com",
+      "url": "https://progrockjournal.com/news-valdivias-chercan-return-with-new-single-pareidolia-offering-a-first-glimpse-into-their-upcoming-album/",
+      "note": "scene spotlight"
+    },
+    "PRJ_teonanacatl": {
+      "name": "Prog Rock Journal — Teonanácatl single",
+      "outlet": "progrockjournal.com",
+      "url": "https://progrockjournal.com/news-mexican-progressive-rock-band-teonanacatl-unveil-transcendent-new-single-tloque-nahuaque/",
+      "note": "scene spotlight"
+    },
+    "AAJ_nebbia": {
+      "name": "All About Jazz — Camila Nebbia",
+      "outlet": "allaboutjazz.com",
+      "url": "https://www.allaboutjazz.com/a-reflection-distorts-over-water-camila-nebbia-relative-pitch-records",
+      "note": "scene spotlight"
+    },
+    "pitchfork_papangu": {
+      "name": "Pitchfork — Papangu: Celestial review",
+      "outlet": "pitchfork.com",
+      "url": "https://pitchfork.com/reviews/albums/papangu-celestial/",
+      "note": "scene spotlight"
+    }
+  },
+  "blurbs": {
+    "spotify:track:4DveGzSdH8PjQlO4jaHh1B": {
+      "src": "TOTW",
+      "text": "Ølyp — Molden, harvested from TOTW (prog-metal, core-prog lane)."
+    },
+    "spotify:track:5UZc8Hmpi6xPNWmvxJLNG7": {
+      "src": "TOTW",
+      "text": "Quivira — The Turk / Follow the Wind, harvested from TOTW (classic-prog, core-prog lane)."
+    },
+    "spotify:track:1q6aGcnb5kmWVYcgtGeXi3": {
+      "src": "TOTW",
+      "text": "The Samuel Jackson Five — Temporary Happiness Revival, harvested from TOTW (post-rock, fringe lane)."
+    },
+    "spotify:track:3LqMNCq6dHAgj1KqHiaqbj": {
+      "src": "TOTW",
+      "text": "Ditch the Demon — Meat Honey, harvested from TOTW (psych-prog, fringe lane)."
+    },
+    "spotify:track:6lgbD5vT02P2eGzufC4X6c": {
+      "src": "Progspace",
+      "text": "Hopsydian — HEAVENLY, harvested from Progspace (melodic-prog, core-prog lane)."
+    },
+    "spotify:track:2jWyozgYnDbQdiYl2Topma": {
+      "src": "TPM",
+      "text": "The Fierce & the Dead — The 1234, harvested from TPM (post-prog, core-prog lane)."
+    },
+    "spotify:track:1wvqTKEiY37viebTez17Wa": {
+      "src": "TPM",
+      "text": "Built for the Future — The Empire State, harvested from TPM (prog-metal, core-prog lane)."
+    },
+    "spotify:track:5AvQPcH51VkPMYShOgnWEN": {
+      "src": "TPM",
+      "text": "Artificial Astronaut — The Vermin and The Virtue, harvested from TPM (pop-prog, core-prog lane)."
+    },
+    "spotify:track:1YsIOaE65UOT2vUYeW0svi": {
+      "src": "Subway",
+      "text": "Marceline — ILL, harvested from Subway (crossover-prog, core-prog lane)."
+    },
+    "spotify:track:5MxCaceNSrQiTCKEz3dhQT": {
+      "src": "Subway",
+      "text": "DJ URUTAU — MC Uirapuru, harvested from Subway (avant-prog, core-prog lane)."
+    },
+    "spotify:track:7LAr61uicUhPTs8JRcgbsJ": {
+      "src": "ACL",
+      "text": "hubris. — Death, harvested from ACL (post-prog, core-prog lane)."
+    },
+    "spotify:track:2jKsP66gOCm0FJKEhuZ6yd": {
+      "src": "TPA",
+      "text": "St. Barbe — Shoal, harvested from TPA (math-jazz, jazz-fusion lane)."
+    },
+    "spotify:track:0CUQSWHVD1Pja0uEWmEXJj": {
+      "src": "FJC",
+      "text": "Irene Aranda — May the games begin, harvested from FJC (prepared-piano, jazz-fusion lane)."
+    },
+    "spotify:track:4sjT8tgB4qaYdablbmn0im": {
+      "src": "FJC",
+      "text": "Believe — Nature's God, harvested from FJC (free-jazz, fringe lane)."
+    },
+    "spotify:track:5QReIH9VMDvs0UMDDCUeqf": {
+      "src": "reserve",
+      "text": "Kolm — Entheotheosis, harvested from reserve (avant-prog, core-prog lane)."
+    },
+    "spotify:track:1qswZl8uMCrxRhGIFKreRx": {
+      "src": "ACL",
+      "text": "Crying Laughing — Ricemeat, harvested from ACL (jazz-funk, jazz-fusion lane)."
+    },
+    "spotify:track:06fNdTImfNYELjxlrnr8Mr": {
+      "src": "ACL",
+      "text": "AV Sunset — The Cheerleading Elite, harvested from ACL (post-rock, fringe lane)."
+    },
+    "spotify:track:0oiDCPDeFiY4QnihnrbplF": {
+      "src": "ACL",
+      "text": "walakos — Sapphire, harvested from ACL (electronic, wildcard lane)."
+    },
+    "spotify:track:1Vseh9OV3UGBlIzP1KpazM": {
+      "src": "ArcticDrones",
+      "text": "To Die On Ice — BACCANALE, harvested from ArcticDrones (nu-jazz, jazz-fusion lane)."
+    },
+    "spotify:track:6FBSd6grNLJftTGU4dRdTQ": {
+      "src": "ProgRockJournal",
+      "text": "Lobo Del Hombre — Tiemblatierra, harvested from ProgRockJournal (heavy-psych, fringe lane)."
+    },
+    "spotify:track:7uPkN9U3D1tvC7ymPvvxGG": {
+      "src": "ProgRockJournal",
+      "text": "Featured-scene entry from Teonanacatl — part of this edition's Latin American spotlight (psych-prog)."
+    },
+    "spotify:track:7n0y9YG8XWZ1I9pgZkfRku": {
+      "src": "ProgRockJournal",
+      "text": "Featured-scene entry from Papangu — part of this edition's Latin American spotlight (avant-fusion)."
+    },
+    "spotify:track:2MaB84nqWxwEtPPX2dOUkS": {
+      "src": "Bandcamp",
+      "text": "Featured-scene entry from Sistemas Inestables — part of this edition's Latin American spotlight (prog-rock)."
+    },
+    "spotify:track:47lig5qO2BdC9h4kvhiRe4": {
+      "src": "ProgRockJournal",
+      "text": "Trigémino — Corre hacia tu vida, harvested from ProgRockJournal (symphonic-prog, scene lane)."
+    },
+    "spotify:track:5RYTux9Ksp15E832Hr7WXY": {
+      "src": "ProgRockJournal",
+      "text": "Florazar — Las Palabras, harvested from ProgRockJournal (atmospheric-prog, scene lane)."
+    },
+    "spotify:track:2CGbNHD25QrxqSKg87Kdgg": {
+      "src": "ProgRockJournal",
+      "text": "Chercán — Pareidolia, harvested from ProgRockJournal (avant-fusion, scene lane)."
+    },
+    "spotify:track:2aiFSnI2HvT7tpVWaCCAcU": {
+      "src": "ProgRockJournal",
+      "text": "Featured-scene entry from Odisea Tango XXII — part of this edition's Latin American spotlight (tango-fusion)."
+    },
+    "spotify:track:7J9z7ujGFICKZQbDYZPu1i": {
+      "src": "AllAboutJazz",
+      "text": "Featured-scene entry from Camila Nebbia — part of this edition's Latin American spotlight (free-improv)."
+    },
+    "spotify:track:0P4ntUPzcNX5YxDvZ2sZWw": {
+      "src": "EARMILK",
+      "text": "Diles que no me maten — No me, harvested from EARMILK (avant-rock, wildcard lane)."
+    },
+    "spotify:track:2rIMoZmeocD9kwTLGdvaxi": {
+      "src": "reserve",
+      "text": "Shwesmo — Digital Elephants, harvested from reserve (jazztronica, jazz-fusion lane)."
+    },
+    "spotify:track:1ymbpzCx4oQeV4kiiA0HQ3": {
+      "src": "Subway",
+      "text": "Shabti — Ambrosia and Lamb’s Blood, harvested from Subway (psych-prog, core-prog lane)."
+    },
+    "spotify:track:6UOyEYQqZDNUWeqThGbKEe": {
+      "src": "postrock",
+      "text": "Glorious 70mm — The Experience of Nonexistence, harvested from postrock (post-rock, fringe lane)."
+    },
+    "spotify:track:2BaYxqJq7LHi5VY39MqL9R": {
+      "src": "postrock",
+      "text": "Hour — Ghost Bridge, harvested from postrock (chamber-rock, fringe lane)."
+    },
+    "spotify:track:0Snkdq3Q14e0p3HPGRh2rL": {
+      "src": "postrock",
+      "text": "Blue Lake — Routine I, harvested from postrock (modern-composition, fringe lane)."
+    }
+  },
+  "tags": {
+    "spotify:track:4DveGzSdH8PjQlO4jaHh1B": "prog-metal",
+    "spotify:track:5UZc8Hmpi6xPNWmvxJLNG7": "classic-prog",
+    "spotify:track:1q6aGcnb5kmWVYcgtGeXi3": "post-rock",
+    "spotify:track:3LqMNCq6dHAgj1KqHiaqbj": "psych-prog",
+    "spotify:track:6lgbD5vT02P2eGzufC4X6c": "melodic-prog",
+    "spotify:track:2jWyozgYnDbQdiYl2Topma": "post-prog",
+    "spotify:track:1wvqTKEiY37viebTez17Wa": "prog-metal",
+    "spotify:track:5AvQPcH51VkPMYShOgnWEN": "pop-prog",
+    "spotify:track:1YsIOaE65UOT2vUYeW0svi": "crossover-prog",
+    "spotify:track:5MxCaceNSrQiTCKEz3dhQT": "avant-prog",
+    "spotify:track:7LAr61uicUhPTs8JRcgbsJ": "post-prog",
+    "spotify:track:2jKsP66gOCm0FJKEhuZ6yd": "math-jazz",
+    "spotify:track:0CUQSWHVD1Pja0uEWmEXJj": "prepared-piano",
+    "spotify:track:4sjT8tgB4qaYdablbmn0im": "free-jazz",
+    "spotify:track:5QReIH9VMDvs0UMDDCUeqf": "avant-prog",
+    "spotify:track:1qswZl8uMCrxRhGIFKreRx": "jazz-funk",
+    "spotify:track:06fNdTImfNYELjxlrnr8Mr": "post-rock",
+    "spotify:track:0oiDCPDeFiY4QnihnrbplF": "electronic",
+    "spotify:track:1Vseh9OV3UGBlIzP1KpazM": "nu-jazz",
+    "spotify:track:6FBSd6grNLJftTGU4dRdTQ": "heavy-psych",
+    "spotify:track:7uPkN9U3D1tvC7ymPvvxGG": "psych-prog",
+    "spotify:track:7n0y9YG8XWZ1I9pgZkfRku": "avant-fusion",
+    "spotify:track:2MaB84nqWxwEtPPX2dOUkS": "prog-rock",
+    "spotify:track:47lig5qO2BdC9h4kvhiRe4": "symphonic-prog",
+    "spotify:track:5RYTux9Ksp15E832Hr7WXY": "atmospheric-prog",
+    "spotify:track:2CGbNHD25QrxqSKg87Kdgg": "avant-fusion",
+    "spotify:track:2aiFSnI2HvT7tpVWaCCAcU": "tango-fusion",
+    "spotify:track:7J9z7ujGFICKZQbDYZPu1i": "free-improv",
+    "spotify:track:0P4ntUPzcNX5YxDvZ2sZWw": "avant-rock",
+    "spotify:track:2rIMoZmeocD9kwTLGdvaxi": "jazztronica",
+    "spotify:track:1ymbpzCx4oQeV4kiiA0HQ3": "psych-prog",
+    "spotify:track:6UOyEYQqZDNUWeqThGbKEe": "post-rock",
+    "spotify:track:2BaYxqJq7LHi5VY39MqL9R": "chamber-rock",
+    "spotify:track:0Snkdq3Q14e0p3HPGRh2rL": "modern-composition"
+  },
+  "lanes": {
+    "spotify:track:4DveGzSdH8PjQlO4jaHh1B": "core-prog",
+    "spotify:track:5UZc8Hmpi6xPNWmvxJLNG7": "core-prog",
+    "spotify:track:1q6aGcnb5kmWVYcgtGeXi3": "fringe",
+    "spotify:track:3LqMNCq6dHAgj1KqHiaqbj": "fringe",
+    "spotify:track:6lgbD5vT02P2eGzufC4X6c": "core-prog",
+    "spotify:track:2jWyozgYnDbQdiYl2Topma": "core-prog",
+    "spotify:track:1wvqTKEiY37viebTez17Wa": "core-prog",
+    "spotify:track:5AvQPcH51VkPMYShOgnWEN": "core-prog",
+    "spotify:track:1YsIOaE65UOT2vUYeW0svi": "core-prog",
+    "spotify:track:5MxCaceNSrQiTCKEz3dhQT": "core-prog",
+    "spotify:track:7LAr61uicUhPTs8JRcgbsJ": "core-prog",
+    "spotify:track:2jKsP66gOCm0FJKEhuZ6yd": "jazz-fusion",
+    "spotify:track:0CUQSWHVD1Pja0uEWmEXJj": "jazz-fusion",
+    "spotify:track:4sjT8tgB4qaYdablbmn0im": "fringe",
+    "spotify:track:5QReIH9VMDvs0UMDDCUeqf": "core-prog",
+    "spotify:track:1qswZl8uMCrxRhGIFKreRx": "jazz-fusion",
+    "spotify:track:06fNdTImfNYELjxlrnr8Mr": "fringe",
+    "spotify:track:0oiDCPDeFiY4QnihnrbplF": "wildcard",
+    "spotify:track:1Vseh9OV3UGBlIzP1KpazM": "jazz-fusion",
+    "spotify:track:6FBSd6grNLJftTGU4dRdTQ": "fringe",
+    "spotify:track:7uPkN9U3D1tvC7ymPvvxGG": "fringe",
+    "spotify:track:7n0y9YG8XWZ1I9pgZkfRku": "archive",
+    "spotify:track:2MaB84nqWxwEtPPX2dOUkS": "scene",
+    "spotify:track:47lig5qO2BdC9h4kvhiRe4": "scene",
+    "spotify:track:5RYTux9Ksp15E832Hr7WXY": "scene",
+    "spotify:track:2CGbNHD25QrxqSKg87Kdgg": "scene",
+    "spotify:track:2aiFSnI2HvT7tpVWaCCAcU": "jazz-fusion",
+    "spotify:track:7J9z7ujGFICKZQbDYZPu1i": "fringe",
+    "spotify:track:0P4ntUPzcNX5YxDvZ2sZWw": "wildcard",
+    "spotify:track:2rIMoZmeocD9kwTLGdvaxi": "jazz-fusion",
+    "spotify:track:1ymbpzCx4oQeV4kiiA0HQ3": "core-prog",
+    "spotify:track:6UOyEYQqZDNUWeqThGbKEe": "fringe",
+    "spotify:track:2BaYxqJq7LHi5VY39MqL9R": "fringe",
+    "spotify:track:0Snkdq3Q14e0p3HPGRh2rL": "fringe"
+  },
+  "theme": {
+    "name": "Latin American prog & fusion",
+    "kicker": "THE FEATURED SCENE",
+    "origin": "Buenos Aires · Santiago · Valdivia · Mexico City · João Pessoa — pressed this year",
+    "paras": [
+      "This is not a claim that Latin America has one progressive sound. It is a claim about infrastructure: small labels, independent rooms, and musicians who treat prog as a living vocabulary rather than a museum style. The records in this edition keep crossing borders—between rock and improvisation, local history and present-tense experiment, composition and noise—without needing to announce a common school.",
+      "Buenos Aires is the clearest hinge. Trigémino brings a 1976 lineage into a new recording, with Jorge Minissale and Juan “Pollo” Raffo reconnecting Argentine rock’s past to the present. On the same Viajero Inmovil orbit, Odisea Tango XXII turns bandoneon, synthesizer and jazz-fusion into something younger and stranger: a group of players aged fifteen to twenty-four writing from the Conurbano Sur. The point is not nostalgia or succession. It is a scene where memory remains usable.",
+      "From there the map widens without becoming a checklist. Sistemas Inestables and Chercán show two Chilean angles—Santiago’s precise instrumental architecture and Valdivia’s sax-and-flute avant-prog. Teonanacatl carries a Mexico City ensemble into a Nahuatl title and a seven-piece arrangement. Papangu’s João Pessoa records Brazil’s northeastern inheritance onto analog tape, while Argentine saxophonist Camila Nebbia’s Berlin-based collaboration makes the diaspora part of the geography too. These are not examples arranged to prove a thesis; they are the pressure points that made this week’s playlist cohere."
+    ],
+    "deep": {
+      "intro": "This is not a claim that Latin America has one progressive sound. It is a claim about infrastructure: small labels, independent rooms, and musicians who treat prog as a living vocabulary rather than a museum style.",
+      "paras": [
+        "The records in this edition keep crossing borders—between rock and improvisation, local history and present-tense experiment, composition and noise—without needing to announce a common school. The shared thread is not a genre formula; it is the willingness to make difficult, specific music where a scene can actually hear itself.",
+        "Buenos Aires is the clearest hinge. Trigémino brings a 1976 lineage into a new recording, with Jorge Minissale and Juan “Pollo” Raffo reconnecting Argentine rock’s past to the present. On the same Viajero Inmovil orbit, Odisea Tango XXII turns bandoneon, synthesizer and jazz-fusion into something younger and stranger: players aged fifteen to twenty-four writing from the Conurbano Sur. The point is not nostalgia or succession. It is a scene where memory remains usable.",
+        "From there the map widens without becoming a checklist. Sistemas Inestables and Chercán show two Chilean angles—Santiago’s precise instrumental architecture and Valdivia’s sax-and-flute avant-prog. Teonanacatl carries a Mexico City ensemble into a Nahuatl title and a seven-piece arrangement. Papangu’s João Pessoa records Brazil’s northeastern inheritance onto analog tape, while Argentine saxophonist Camila Nebbia’s Berlin-based collaboration makes the diaspora part of the geography too. These are the pressure points that made this week’s playlist cohere."
+      ],
+      "outro": "The result is a map held together by practice rather than branding: records made now, connected by curiosity, labor and the small infrastructures that let ambitious music travel.",
+      "now": {
+        "bands": [
+          {
+            "name": "Trigemino"
+          },
+          {
+            "name": "Odisea Tango XXII"
+          },
+          {
+            "name": "Sistemas Inestables"
+          },
+          {
+            "name": "Chercan"
+          },
+          {
+            "name": "Teonanacatl"
+          },
+          {
+            "name": "Camila Nebbia"
+          },
+          {
+            "name": "Papangu"
+          },
+          {
+            "name": "Abrete Gandul"
+          }
+        ],
+        "labels": [
+          {
+            "name": "Viajero Inmovil (Buenos Aires)"
+          },
+          {
+            "name": "Azafran Media (Mexico)"
+          },
+          {
+            "name": "Deck (Brazil)"
+          },
+          {
+            "name": "Relative Pitch (NYC)"
+          }
+        ],
+        "cities": [
+          {
+            "name": "Buenos Aires"
+          },
+          {
+            "name": "Santiago"
+          },
+          {
+            "name": "Valdivia"
+          },
+          {
+            "name": "Mexico City"
+          },
+          {
+            "name": "Joao Pessoa"
+          }
+        ]
+      },
+      "outro": "Every artist above shipped a record or single within the last year; label and city trails come from the pinned reviews in this edition."
+    }
+  }
+}

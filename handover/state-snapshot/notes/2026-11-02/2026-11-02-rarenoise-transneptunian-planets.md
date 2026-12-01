@@ -1,0 +1,11 @@
+---
+description: "- date: 2026-11-02"
+---
+- date: 2026-11-02
+- source: RareNoise
+- source_key: RareNoise
+- url: https://www.rarenoiserecords.com/releases/transneptunian-planets/
+- title: Transneptunian Planets | RareNoiseRecords
+- excerpt: Product by-artist line reads "by J.Peter Schwalm and Stephan Thelen"; page dated datePublished 2022-03-15 — catalog title, not 2026 release news.
+- tracks: []
+- note: No tracklist present on the product page; not a new 2026 release.

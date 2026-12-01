@@ -1,0 +1,469 @@
+{
+ "week": 3,
+ "date": "2026-09-08",
+ "scene": "Scandinavia",
+ "scene_mode": "living",
+ "scene_reason": "Six of the spotlight records come out of one Oslo circle: Hubro and Rune Grammofon share a player pool, and Apneseth's ten-piece alone contains four musicians with records of their own on these labels.",
+ "scene_angle": "What Norway, Sweden and Finland are pressing right now: post-rock melancholy, jazz-trained players, small-label cooperatives.",
+ "playlist_id": "0kQZECSBUO2v6K2nYcsm2S",
+ "playlist_url": "https://open.spotify.com/playlist/0kQZECSBUO2v6K2nYcsm2S",
+ "playlist_title": "Prog & Jazz Discovery — 2026-09-08 · Scandinavia",
+ "editor_note": "Third edition: the week's singles from Prog, The Progressive Subway, The PROG Mind, A Closer Listen and the Free Jazz Collective, plus a spotlight on Oslo's label circle — Hubro, Rune Grammofon and the players they share. Two archive reaches: Spheroe (Lyon, 1972) and Neil Ardley (London, 1976).",
+ "sources": {
+  "TOTW": {
+   "name": "Prog — Tracks Of The Week (4 Sep 2026)",
+   "outlet": "Louder (loudersound.com/prog)",
+   "author": "Jerry Ewing",
+   "date": "2026-09-04",
+   "url": "https://www.loudersound.com/music/music-videos/cool-new-prog-you-need-to-hear-from-downes-braide-association-clive-nolan-north-sea-echoes-the-ocean-and-more-in-progs-brand-new-tracks-of-the-week",
+   "note": "North Sea Echoes, Boss Keloid, DBA, Clive Nolan, Godsticks, The Ocean, Raphael Weinroth-Browne."
+  },
+  "TOTW_prior": {
+   "name": "Prog — Tracks Of The Week (21 Aug 2026)",
+   "outlet": "Louder (loudersound.com/prog)",
+   "author": "Jerry Ewing",
+   "date": "2026-08-21",
+   "url": "https://www.loudersound.com/music/music-videos/cool-new-prog-from-lonely-robot-eivor-colin-moulding-cult-of-luna-and-more-in-progs-brand-new-tracks-of-the-week",
+   "note": "Prior column, harvested for stragglers still in eligibility: Lonely Robot, Eivør, Cult Of Luna, Gates Of Kiev, Aisles, Rodrigo Padavano."
+  },
+  "Progspace_hub": {
+   "name": "The Progspace — releases hub",
+   "outlet": "theprogspace.com",
+   "url": "https://theprogspace.com/",
+   "note": "Release roundups; this week's Karda Estra (Verkligheten-era remaster cycle) surfaced here."
+  },
+  "Subway": {
+   "name": "The Progressive Subway reviews",
+   "outlet": "theprogressivesubway.com",
+   "url": "https://theprogressivesubway.com/",
+   "note": "Review desk: Mohini Dey, Holissstik, Coma Control, Xié Gòu, Oddland, Urakka this week."
+  },
+  "TPM_jahrund": {
+   "name": "The PROG Mind — Jahrund, Inverted Paradise",
+   "outlet": "theprogmind.com",
+   "author": "The Prog Mind",
+   "date": "2026-08-26",
+   "url": "https://theprogmind.com/2026/08/26/jahrund-inverted-paradise/",
+   "note": "\"A gritty, emotionally numb album.\""
+  },
+  "TPM_okgoodnight": {
+   "name": "The PROG Mind — Ok Goodnight, stop/go",
+   "outlet": "theprogmind.com",
+   "author": "The Prog Mind",
+   "date": "2026-08-14",
+   "url": "https://theprogmind.com/2026/08/14/ok-goodnight-stop-go/",
+   "note": "\"A grower of an album.\""
+  },
+  "TPM_siiga": {
+   "name": "The PROG Mind — Siiga, Nostalgia Burns",
+   "outlet": "theprogmind.com",
+   "author": "The Prog Mind",
+   "date": "2026-07-30",
+   "url": "https://theprogmind.com/2026/07/30/siiga-nostalgia-burns/",
+   "note": "\"A warm dose of reality.\""
+  },
+  "ACL_klara": {
+   "name": "A Closer Listen — Klara Lewis, Opening",
+   "outlet": "acloserlisten.com",
+   "author": "postrockcafe",
+   "date": "2026-08-31",
+   "url": "https://acloserlisten.com/2026/08/31/klara-lewis-opening/",
+   "note": "\"Ta Min Hand establishes the baseline from which the album will drift, like a small vessel upon the sea.\""
+  },
+  "ACL_justyna": {
+   "name": "A Closer Listen — Justyna Jablonska, Unforeseen",
+   "outlet": "acloserlisten.com",
+   "author": "postrockcafe",
+   "date": "2026-08-30",
+   "url": "https://acloserlisten.com/2026/08/30/justyna-jablonska-unforeseen/",
+   "note": "\"Drips with the confidence of exploration... a metaphor for the immigrant experience.\""
+  },
+  "ACL_zake": {
+   "name": "A Closer Listen — zakè, Tide Requiem for the Low Sea",
+   "outlet": "acloserlisten.com",
+   "author": "a closer listen",
+   "date": "2026-08-29",
+   "url": "https://acloserlisten.com/2026/08/29/zake-tide-requiem-for-the-low-sea/",
+   "note": "End-of-summer requiem: \"Summer is ending. We must not say this out loud.\""
+  },
+  "ACL_postrock": {
+   "name": "A Closer Listen — Fall Music Preview: Rock, Post-Rock, Folk & Jazz",
+   "outlet": "acloserlisten.com",
+   "author": "a closer listen",
+   "date": "2025-09-05",
+   "url": "https://acloserlisten.com/2025/09/05/fall-music-preview-rock-post-rock-folk-jazz-5/",
+   "note": "Source for Det enda bl.a. (Sweden) and Ancient Infinity Orchestra."
+  },
+  "FJC_threadgill": {
+   "name": "The Free Jazz Collective — Threadgill / Iyer / Prieto, Fifteen",
+   "outlet": "freejazzblog.org",
+   "author": "The Free Jazz Collective",
+   "date": "2026-08-31",
+   "url": "https://www.freejazzblog.org/2026/08/henry-threadgill-vijay-iyer-dafnis.html",
+   "note": "\"Ensemble polyrhythms... you can literally tap your foot along.\""
+  },
+  "FJC_sml": {
+   "name": "The Free Jazz Collective — SML, Spontaneous Music Live",
+   "outlet": "freejazzblog.org",
+   "author": "The Free Jazz Collective",
+   "date": "2026-08-26",
+   "url": "https://www.freejazzblog.org/2026/08/sml-spontaneous-music-live.html",
+   "note": "\"Ecstatic minimalism... music to 'turn on, tune in, and drop out', except that you don't need drugs.\""
+  },
+  "FJC_angles": {
+   "name": "The Free Jazz Collective — Angles 4 and Martin Küchen",
+   "outlet": "freejazzblog.org",
+   "author": "Stef Gijssels",
+   "date": "2026-09-06",
+   "url": "https://www.freejazzblog.org/2026/09/angles-4-and-martin-kuchen-liner-notes.html",
+   "note": "\"A warm homecoming... deeply familiar, yet the same power and vigour as their very first performances.\""
+  },
+  "Subway_mohini": {
+   "name": "The Progressive Subway — Mohini Dey, The Dey Way",
+   "outlet": "theprogressivesubway.com",
+   "author": "Attila",
+   "date": "2026-08-31",
+   "url": "https://theprogressivesubway.com/2026/08/31/review-mohini-dey-the-dey-way/",
+   "note": "Jazz fusion/progressive rock; recommended for Snarky Puppy and Thank You Scientist fans."
+  },
+  "Subway_holissstik": {
+   "name": "The Progressive Subway — Holissstik, Chapter 1: This Endless Solitude",
+   "outlet": "theprogressivesubway.com",
+   "author": "Cory",
+   "date": "2026-08-30",
+   "url": "https://theprogressivesubway.com/2026/08/30/review-holissstik-chapter-1-this-endless-solitude/",
+   "note": "Trip hop, electronica, art rock; for Manes, Ulver, Massive Attack listeners."
+  },
+  "Subway_comactrl": {
+   "name": "The Progressive Subway — Coma Control, Shed the Sleep",
+   "outlet": "theprogressivesubway.com",
+   "author": "Clay",
+   "date": "2026-08-29",
+   "url": "https://theprogressivesubway.com/2026/08/29/review-coma-control-shed-the-sleep/",
+   "note": "\"And on the count of three you will wake up.\""
+  },
+  "SPHEROE": {
+   "name": "Prog Rock Journal — Spheroe archive reissue",
+   "outlet": "progrockjournal.com",
+   "author": "Jacopo Vigezzi",
+   "date": "2026-08-03",
+   "url": "https://progrockjournal.com/news-spheroe-musea-records-release-the-self-titled-album-as-part-of-their-bandcamp-archive/",
+   "note": "French late-70s jazz-rock, formed Lyon 1972; Musea Bandcamp archive reissue."
+  },
+  "ARDLEY": {
+   "name": "Tracking Angle — Neil Ardley's Kaleidoscope reissue",
+   "outlet": "trackingangle.com",
+   "author": "Tracking Angle",
+   "date": "2026-01-10",
+   "url": "https://trackingangle.com/music/over-the-rainbow-new-light-shed-on-neil-ardleys-masterpiece",
+   "note": "1976 Decca original reissued by Gearbox/Be With Records; British orchestral jazz revived."
+  },
+  "HUBRO": {
+   "name": "Hubro (label catalog)",
+   "outlet": "hubromusic.bandcamp.com",
+   "url": "https://hubromusic.bandcamp.com/",
+   "note": "Oslo label for \"the vital Norwegian jazz and improvised music scene\" — scene-lane source."
+  }
+ },
+ "blurbs": {
+  "spotify:track:1Za2guKW3Dfm3Hm2LkYozz": {
+   "src": "TOTW",
+   "text": "Wigan sludge-prog veterans. Nine-minute opener from the October Church Road record — knotted riffs, patient build, the loudest thing here this week."
+  },
+  "spotify:track:4CEmt7CQhC6lBKRKNcUSG7": {
+   "src": "Subway_mohini",
+   "text": "Twenty-something Indian bassist who plays like gravity is a rumor. Second album in two years."
+  },
+  "spotify:track:6NBYEv8bL0V2w1xMitNYak": {
+   "src": "TOTW",
+   "text": "Welsh trio, new single from VOiD, about people who manufacture drama to stay center-stage. The riffs took more rehearsal than the band let on."
+  },
+  "spotify:track:4A8IvzojoxrVkCEFpD2MJe": {
+   "src": "FJC_angles",
+   "text": "Swedish quartet twenty years in, playing what Gijssels calls their personal standards — fierce, Mingus-rooted free jazz."
+  },
+  "spotify:track:3lQi8tyt2mKdCTaeTz5w0k": {
+   "src": "TOTW_prior",
+   "text": "Faroese singer, dark electronic ballad from October's Tungl. Two people, one silence, no way through it."
+  },
+  "spotify:track:565O058MiKeyViODGCXnCA": {
+   "src": "Subway_comactrl",
+   "text": "Hypnotic heavy prog that counts you down and never wakes you up. Seething Hunger is the restless center of Shed the Sleep."
+  },
+  "spotify:track:3S4eppvnUjzSCwqKFNhGSS": {
+   "src": "FJC_sml",
+   "text": "LA collective recorded live at Zebulon with almost no post-production. Minimal motifs stretched until they trance out."
+  },
+  "spotify:track:0lr0xnyd24j9rGRknsnZCo": {
+   "src": "TPM_jahrund",
+   "text": "German prog-metal about android anxiety. Gritty, emotionally numb, exactly as advertised."
+  },
+  "spotify:track:1QQbPOSQeiBpH1vMtWH7Ey": {
+   "src": "ACL_postrock",
+   "text": "Jagged German math-rock with a dance pulse — the title means dying jumping. High on the year-lists for a reason."
+  },
+  "spotify:track:2G2dppChdVC0xPCK82bxk2": {
+   "src": "TPM_okgoodnight",
+   "text": "Boston band braiding prog with cabaret and jazz chords. stop/go keeps unfolding around the fifth listen; give it that many."
+  },
+  "spotify:track:08QfUgpwXPxbWI0Vrpui21": {
+   "src": "ACL_postrock",
+   "text": "Post-rock, noise rock and math-rock in one of the year's most-hooked underground records. spitting copper is the single for a reason."
+  },
+  "spotify:track:3K9DpQDyV0DhBbr3mpudGr": {
+   "src": "TOTW_prior",
+   "text": "John Mitchell's last album under this name, out September 11. Opens with a call to arms against gaslighting — his angriest and best."
+  },
+  "spotify:track:0P6NSQ78J7fpLsGX9wadAO": {
+   "src": "TPM_siiga",
+   "text": "Understated alt-prog about memory. Warm, unfussy, hard to shake."
+  },
+  "spotify:track:5Y5LqhLGFtTc9zzdZ74l0b": {
+   "src": "FJC_threadgill",
+   "text": "Threadgill, Iyer and Prieto on one record — three bandleaders, no collision. You can tap your foot to it, which nobody saw coming."
+  },
+  "spotify:track:1SpjprGx2zL9Vfdn0mWPVQ": {
+   "src": "ACL_postrock",
+   "text": "Stockholm band straddling post-rock and jazz; the debut lands October 24. The single asks, in Swedish, whether one life is enough."
+  },
+  "spotify:track:5vq34zrO8fH5E2S7WkhPHV": {
+   "src": "TOTW",
+   "text": "Eleven minutes named for a Patagonian inlet — last hope in Spanish, a passage that leads to a glacier, not the strait."
+  },
+  "spotify:track:4ep6eru773xlSR7BNTlO7Q": {
+   "src": "HUBRO",
+   "text": "Bergen trio folding Norwegian song, electronics and improvisation into one room. It shouldn't cohere this well; it does."
+  },
+  "spotify:track:4mHJWRkZTVRNyXxPrC7ixd": {
+   "src": "HUBRO",
+   "text": "Slide guitar and coastal blues from Norway's west coast. Minnesota sounds written on a dock."
+  },
+  "spotify:track:6Pra8SDZMrJ5wNBqC0wG5Y": {
+   "src": "HUBRO",
+   "text": "The centerpiece of this edition: a ten-piece suite around Apneseth's hardanger fiddle, with Lauvdal, Hulbækmo and Nystrøm in the band."
+  },
+  "spotify:track:43cVQjviep63ppUWLi0dcO": {
+   "src": "HUBRO",
+   "text": "Døgnville is Norwegian for out of synch with time and place; Hauge wrote the album in exactly that state. Strir is its most exposed minute."
+  },
+  "spotify:track:5jKofmoXf4VbfscoOHWJPo": {
+   "src": "HUBRO",
+   "text": "Seventh trio record in sixteen years. Hymn-simple piano jazz; Sepia Sky opens it at dusk."
+  },
+  "spotify:track:6n2BeQHi5bbngaNPwXWMGc": {
+   "src": "HUBRO",
+   "text": "Mirror-quiet guitar variations with Ikue Mori and Sam Gendel — the one spotlight record that books players from outside the Oslo pool, on purpose."
+  },
+  "spotify:track:5pDS9d8eREvwGW90Ya5Diw": {
+   "src": "SPHEROE",
+   "text": "Lyon, 1972: jazz-rock with Rido Bayonne on bass, reissued by Musea this August. Fuse lit."
+  },
+  "spotify:track:7vn0OZTc4YrzBjmJcbthme": {
+   "src": "ARDLEY",
+   "text": "British orchestral jazz from 1976, back in print via Gearbox. Rainbow 1 opens the suite in full flight."
+  },
+  "spotify:track:30LTny1tneIuxLiqqms6CW": {
+   "src": "ACL_postrock",
+   "text": "Leeds big-band collective channeling Don Cherry's humanitarian jazz. Warm, uptempo, a chorus of voices."
+  },
+  "spotify:track:7Ldw13ilAQTve8j1jdQtvY": {
+   "src": "Subway_holissstik",
+   "text": "Trip hop, electronica and art rock herded into one chapter, filed next to Manes and Ulver. The cats mostly behave."
+  },
+  "spotify:track:0hoTrNM99bXkYU3PzZIoWH": {
+   "src": "TOTW",
+   "text": "Matheos and Alder, the Fates Warning pair, off the metal path — a plain, beautiful song from How to Cast a Shadow."
+  },
+  "spotify:track:5bjf1hDRzTA8FlTXJiZrWQ": {
+   "src": "TOTW",
+   "text": "Upbeat Downes Braide keyboards hiding a lyric about your own mind working against you. From September's Trauma."
+  },
+  "spotify:track:1aSdzNXA7n9nAYuH76jWGb": {
+   "src": "Progspace_hub",
+   "text": "Wileman's Swindon one-man orchestra, reworking his 2006 album for a new remaster. Chamber-prog with film-score shadow."
+  },
+  "spotify:track:71DVDEZySy4xJ3GSfrDGZj": {
+   "src": "TOTW",
+   "text": "Canadian cellist. The piece began as a dance-company commission and became the apex of Empyrean; Reflection is the album cut."
+  },
+  "spotify:track:34APUK0DOcbFaAeHUmETrZ": {
+   "src": "ACL_justyna",
+   "text": "Cello debut, Polish-born and Scotland-based: bird migration set next to human migration, neither played for the obvious metaphor."
+  },
+  "spotify:track:6PuZDMKIErAGpsgfdd2X7v": {
+   "src": "ACL_klara",
+   "text": "Swedish electronicist. Ta Min Hand is the fixed point her album Opening drifts away from — small vessel, big sea."
+  },
+  "spotify:track:7ikMnGJOItrMB5gOcnFjTj": {
+   "src": "ACL_zake",
+   "text": "Sustained tone as an end-of-summer requiem. Nothing resolves; that is the point."
+  },
+  "spotify:track:30papUQl5jIxAxfKeTAg64": {
+   "src": "ACL_postrock",
+   "text": "Nashville ambient duo at the top of the 2026 post-rock lists. Held breath and slow light — closer material."
+  }
+ },
+ "tags": {
+  "spotify:track:1Za2guKW3Dfm3Hm2LkYozz": "prog-metal",
+  "spotify:track:4CEmt7CQhC6lBKRKNcUSG7": "fusion",
+  "spotify:track:6NBYEv8bL0V2w1xMitNYak": "prog-metal",
+  "spotify:track:4A8IvzojoxrVkCEFpD2MJe": "free-jazz",
+  "spotify:track:3lQi8tyt2mKdCTaeTz5w0k": "art-pop",
+  "spotify:track:565O058MiKeyViODGCXnCA": "prog-metal",
+  "spotify:track:3S4eppvnUjzSCwqKFNhGSS": "jazztronica",
+  "spotify:track:0lr0xnyd24j9rGRknsnZCo": "prog-metal",
+  "spotify:track:1QQbPOSQeiBpH1vMtWH7Ey": "post-rock",
+  "spotify:track:2G2dppChdVC0xPCK82bxk2": "fusion",
+  "spotify:track:08QfUgpwXPxbWI0Vrpui21": "math-rock",
+  "spotify:track:3K9DpQDyV0DhBbr3mpudGr": "melodic-prog",
+  "spotify:track:0P6NSQ78J7fpLsGX9wadAO": "alt-prog",
+  "spotify:track:5Y5LqhLGFtTc9zzdZ74l0b": "modern-jazz",
+  "spotify:track:1SpjprGx2zL9Vfdn0mWPVQ": "post-rock",
+  "spotify:track:5vq34zrO8fH5E2S7WkhPHV": "post-metal",
+  "spotify:track:4ep6eru773xlSR7BNTlO7Q": "norwegian-prog",
+  "spotify:track:4mHJWRkZTVRNyXxPrC7ixd": "norwegian-guitar",
+  "spotify:track:6Pra8SDZMrJ5wNBqC0wG5Y": "norwegian-jazz",
+  "spotify:track:43cVQjviep63ppUWLi0dcO": "norwegian-jazz",
+  "spotify:track:5jKofmoXf4VbfscoOHWJPo": "norwegian-jazz",
+  "spotify:track:6n2BeQHi5bbngaNPwXWMGc": "norwegian-guitar",
+  "spotify:track:5pDS9d8eREvwGW90Ya5Diw": "jazz-rock",
+  "spotify:track:7vn0OZTc4YrzBjmJcbthme": "orchestral-jazz",
+  "spotify:track:30LTny1tneIuxLiqqms6CW": "modern-jazz",
+  "spotify:track:7Ldw13ilAQTve8j1jdQtvY": "avant-metal",
+  "spotify:track:0hoTrNM99bXkYU3PzZIoWH": "alt-prog",
+  "spotify:track:5bjf1hDRzTA8FlTXJiZrWQ": "melodic-prog",
+  "spotify:track:1aSdzNXA7n9nAYuH76jWGb": "chamber-prog",
+  "spotify:track:71DVDEZySy4xJ3GSfrDGZj": "cello-prog",
+  "spotify:track:34APUK0DOcbFaAeHUmETrZ": "modern-composition",
+  "spotify:track:6PuZDMKIErAGpsgfdd2X7v": "ambient",
+  "spotify:track:7ikMnGJOItrMB5gOcnFjTj": "ambient",
+  "spotify:track:30papUQl5jIxAxfKeTAg64": "ambient"
+ },
+ "lanes": {
+  "spotify:track:1Za2guKW3Dfm3Hm2LkYozz": "core-prog",
+  "spotify:track:4CEmt7CQhC6lBKRKNcUSG7": "core-prog",
+  "spotify:track:6NBYEv8bL0V2w1xMitNYak": "core-prog",
+  "spotify:track:4A8IvzojoxrVkCEFpD2MJe": "jazz-fusion",
+  "spotify:track:3lQi8tyt2mKdCTaeTz5w0k": "core-prog",
+  "spotify:track:565O058MiKeyViODGCXnCA": "jazz-fusion",
+  "spotify:track:3S4eppvnUjzSCwqKFNhGSS": "jazz-fusion",
+  "spotify:track:0lr0xnyd24j9rGRknsnZCo": "core-prog",
+  "spotify:track:1QQbPOSQeiBpH1vMtWH7Ey": "fringe",
+  "spotify:track:2G2dppChdVC0xPCK82bxk2": "jazz-fusion",
+  "spotify:track:08QfUgpwXPxbWI0Vrpui21": "fringe",
+  "spotify:track:3K9DpQDyV0DhBbr3mpudGr": "core-prog",
+  "spotify:track:0P6NSQ78J7fpLsGX9wadAO": "wildcard",
+  "spotify:track:5Y5LqhLGFtTc9zzdZ74l0b": "jazz-fusion",
+  "spotify:track:1SpjprGx2zL9Vfdn0mWPVQ": "fringe",
+  "spotify:track:5vq34zrO8fH5E2S7WkhPHV": "core-prog",
+  "spotify:track:4ep6eru773xlSR7BNTlO7Q": "scene",
+  "spotify:track:4mHJWRkZTVRNyXxPrC7ixd": "scene",
+  "spotify:track:6Pra8SDZMrJ5wNBqC0wG5Y": "scene",
+  "spotify:track:43cVQjviep63ppUWLi0dcO": "scene",
+  "spotify:track:5jKofmoXf4VbfscoOHWJPo": "wildcard",
+  "spotify:track:6n2BeQHi5bbngaNPwXWMGc": "wildcard",
+  "spotify:track:5pDS9d8eREvwGW90Ya5Diw": "archive",
+  "spotify:track:7vn0OZTc4YrzBjmJcbthme": "archive",
+  "spotify:track:30LTny1tneIuxLiqqms6CW": "jazz-fusion",
+  "spotify:track:7Ldw13ilAQTve8j1jdQtvY": "jazz-fusion",
+  "spotify:track:0hoTrNM99bXkYU3PzZIoWH": "core-prog",
+  "spotify:track:5bjf1hDRzTA8FlTXJiZrWQ": "core-prog",
+  "spotify:track:1aSdzNXA7n9nAYuH76jWGb": "core-prog",
+  "spotify:track:71DVDEZySy4xJ3GSfrDGZj": "core-prog",
+  "spotify:track:34APUK0DOcbFaAeHUmETrZ": "fringe",
+  "spotify:track:6PuZDMKIErAGpsgfdd2X7v": "fringe",
+  "spotify:track:7ikMnGJOItrMB5gOcnFjTj": "fringe",
+  "spotify:track:30papUQl5jIxAxfKeTAg64": "fringe"
+ },
+ "theme": {
+  "name": "Scandinavia",
+  "kicker": "THE FEATURED SCENE",
+  "origin": "Oslo · Bergen · Helsinki · Stockholm — pressed this year",
+  "paras": [
+   "Why Scandinavia this week: the release calendar answered for us. Six of the spotlight records land within one small circle of Oslo labels, all pressed in the last year and a half — when that many good records share a postal code, that's the story.",
+   "The scene underneath them has been building for fifty years. Norway put jazz through its conservatories and paid for it with state arts money, and the world heard the result early: Jan Garbarek's spare, atmospheric records for ECM in the seventies defined what critics still call the Nordic tone. That tone never went away. It just moved home — off the German label and onto domestic ones, Rune Grammofon since the late nineties and Hubro since 2009, both treating each record as an art object, down to Yokoland designing every Hubro sleeve. Helsinki runs the same play through We Jazz — a magazine, a festival, and a label feeding each other.",
+   "What comes out of it now is jazz players who grew up on post-rock patience: melody first, slow builds, folk instruments like the hardanger fiddle inside improvised music, force when the piece needs it. This edition carries the current run — Apneseth's ten-piece suite, Hauge's fever-state trio, Building Instrument's songs, Kallevåg's coastal blues, Eriksen's hymn-simple piano, and Urheim's deliberate reach outside the circle for Ikue Mori and Sam Gendel."
+  ],
+  "deep": {
+   "intro": "The story of the scene this edition samples from — where the Nordic tone came from, who keeps it running, and why these six records are the current proof of life.",
+   "paras": [
+    "Start with the anomaly: a small, cold, oil-rich country deciding, decades ago, that improvising musicians deserved salaries. Norway's state arts funding and regional conservatories produced more working jazz players per capita than almost anywhere, and the export version of that sound — Garbarek's stately, reverb-heavy saxophone on ECM — taught the world to hear Nordic jazz as weather: cool, spacious, patient.",
+    "The domestic labels inherited it. Rune Grammofon, running since the late nineties, gave Norwegian improvisers a home that numbered its catalog like a library and hired designers (Yokoland, Kim Hiorthøy) instead of using band photos. Hubro, since 2009, narrowed the focus to what it calls the vital Norwegian jazz and improvised music scene — mostly Oslo, mostly players who circulate through each other's records. We Jazz does the same job in Helsinki with a magazine and festival attached. None of these labels will ever have a hit; that's not the business. The business is a documented, continuing scene.",
+    "The current crop sounds like what it is: conservatory chops with no need to prove them, song-forms borrowed from pop and folk, dynamics borrowed from post-rock, and the hardanger fiddle — Apneseth's instrument, with its sympathetic strings that hum under what you play — carrying a folk tradition into rooms it was never built for. Hauge writes in a døgnville state, out of synch with time; Kallevåg plays blues shaped by the western coast; Eriksen writes hymns you could hum. Urheim's record is the control experiment: same sensibility, outside players booked on purpose, Mori's electronics and Gendel's saxophone instead of the usual Oslo names.",
+    "Stockholm sends Det enda bl.a., part post-rock, part jazz, debut out October 24 — evidence the sensibility travels. Two archive picks reach outside the story entirely, as they should: Spheroe's 1972 Lyon jazz-rock and Neil Ardley's 1976 British orchestral jazz, both back in print this year."
+   ],
+   "now": {
+    "bands": [
+     {
+      "name": "Erlend Apneseth",
+      "note": "hardanger fiddle in a ten-piece band — Song over støv (Hubro)",
+      "here": true
+     },
+     {
+      "name": "Liv Andrea Hauge Trio",
+      "note": "døgnville: jazz written in a fever state (Hubro)",
+      "here": true
+     },
+     {
+      "name": "Building Instrument",
+      "note": "Bergen song-fusion with Mari Kvien Brunvoll (Hubro)",
+      "here": true
+     },
+     {
+      "name": "Trond Kallevåg",
+      "note": "Norwegian coastal blues — Minnesota (Hubro)",
+      "here": true
+     },
+     {
+      "name": "Espen Eriksen Trio",
+      "note": "melodic trio hymns — Almost There (Rune Grammofon)",
+      "here": true
+     },
+     {
+      "name": "Stein Urheim",
+      "note": "mirror-quiet variations with Ikue Mori, Sam Gendel and Siv Øyunn Kjenstad",
+      "here": true
+     },
+     {
+      "name": "Det enda bl.a.",
+      "note": "Stockholm: part post-rock, part jazz — debut due October 24",
+      "here": true
+     }
+    ],
+    "labels": [
+     {
+      "name": "Hubro",
+      "note": "Oslo label for the vital Norwegian jazz and improvised music scene"
+     },
+     {
+      "name": "Rune Grammofon",
+      "note": "Oslo home for Espen Eriksen's trio hymns and Stein Urheim's abstractions"
+     },
+     {
+      "name": "We Jazz Records",
+      "note": "Helsinki's parallel small-label node in the Scandinavian scene"
+     }
+    ],
+    "cities": [
+     {
+      "name": "Oslo",
+      "note": "the label and player network's centre of gravity"
+     },
+     {
+      "name": "Bergen",
+      "note": "home to Building Instrument's song-fusion and Hubro's coastal orbit"
+     },
+     {
+      "name": "Helsinki",
+      "note": "the Finnish node around We Jazz Records"
+     },
+     {
+      "name": "Stockholm",
+      "note": "the Swedish post-rock and jazz outlier Det enda bl.a."
+     }
+    ]
+   },
+   "outro": "Play Song over støv first. Then pick any credit on it and follow the name — inside two hops you'll be back in this section, which is the whole point of a scene."
+  }
+ }
+}

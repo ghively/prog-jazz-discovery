@@ -1,0 +1,74 @@
+{
+ "schema": "prog-discovery/handoff/v1",
+ "date": "2026-09-28",
+ "week": 8,
+ "playlist_id": "11ICYhpvFMVU47TjHNSeHY",
+ "playlist_url": "https://open.spotify.com/playlist/11ICYhpvFMVU47TjHNSeHY",
+ "track_count": 39,
+ "scene": "East Asian Jazz",
+ "scene_mode": "living",
+ "lane_counts": {
+  "scene": 17,
+  "wildcard": 2,
+  "core-prog": 5,
+  "jazz-fusion": 6,
+  "archive": 2,
+  "fringe": 7
+ },
+ "source_counts": {
+  "editorial": 37,
+  "TheJazzWord": 2
+ },
+ "tag_counts": {
+  "jp-math-jazz": 1,
+  "jp-jazz-fusion": 2,
+  "jp-jazz-funk": 2,
+  "jp-jazz-hiphop": 1,
+  "wildcard": 2,
+  "tw-electro": 1,
+  "cn-psychedelic": 1,
+  "kr-free-jazz": 1,
+  "kr-prog-fusion": 1,
+  "kr-gugak-postrock": 1,
+  "cn-post-rock": 1,
+  "jp-jazzy-hiphop": 1,
+  "jp-jazz-combo": 1,
+  "jp-jazz-nyc": 1,
+  "jp-jazz-piano": 2,
+  "norwegian-prog": 1,
+  "australian-prog": 1,
+  "welsh-prog": 1,
+  "ukrainian-prog": 1,
+  "chamber-prog": 1,
+  "modern-jazz-trio": 1,
+  "mainstream-jazz": 1,
+  "metal-jazz": 1,
+  "kr-contemporary-jazz": 1,
+  "latin-jazz": 1,
+  "keyband-fusion": 1,
+  "archive": 2,
+  "slovenian-jazz": 1,
+  "minimal-electronica": 1,
+  "greek-neoclassical": 1,
+  "acoustic-post-rock": 1,
+  "texan-post-rock": 1,
+  "chamber-folk": 1,
+  "jp-neoclassical": 1
+ },
+ "effective_preferences": {
+  "source": "user-entered preferences.json \u2014 never Spotify listening history",
+  "include": [],
+  "exclude": [],
+  "boost": [],
+  "counts": {
+   "include": 0,
+   "exclude": 0,
+   "boost": 0
+  }
+ },
+ "site_url": "https://music.hively.dev/2026-09-28/",
+ "qa": {
+  "exit": 0,
+  "ran_at": "2026-09-29T08:10:06+00:00"
+ }
+}

@@ -1,0 +1,63 @@
+{
+ "schema": "prog-discovery/handoff/v1",
+ "date": "2026-09-21",
+ "week": 7,
+ "playlist_id": "3mhGCWPIofkm2hrZ16lgeG",
+ "playlist_url": "https://open.spotify.com/playlist/3mhGCWPIofkm2hrZ16lgeG",
+ "track_count": 36,
+ "scene": "Aus / NZ",
+ "scene_mode": "living",
+ "lane_counts": {
+  "scene": 11,
+  "fringe": 11,
+  "jazz-fusion": 5,
+  "core-prog": 5,
+  "wildcard": 2,
+  "archive": 2
+ },
+ "source_counts": {
+  "editorial": 33,
+  "Subway": 3
+ },
+ "tag_counts": {
+  "psych-jazz": 1,
+  "math-rock": 1,
+  "post-punk": 3,
+  "psych-rock": 2,
+  "jazz-rap": 1,
+  "jazz-funk": 1,
+  "prog-metal": 4,
+  "neo-prog": 1,
+  "progressive-pop": 1,
+  "prog-pop": 1,
+  "modern-jazz": 3,
+  "spiritual-jazz": 1,
+  "dub-jazz": 1,
+  "post-metal": 2,
+  "post-rock": 3,
+  "psych-prog": 1,
+  "dream-pop": 2,
+  "shoegaze": 1,
+  "indie-rock": 1,
+  "art-folk": 2,
+  "soul": 1,
+  "proto-synth-prog": 1,
+  "symphonic-prog": 1
+ },
+ "effective_preferences": {
+  "source": "user-entered preferences.json \u2014 never Spotify listening history",
+  "include": [],
+  "exclude": [],
+  "boost": [],
+  "counts": {
+   "include": 0,
+   "exclude": 0,
+   "boost": 0
+  }
+ },
+ "site_url": "https://music.hively.dev/2026-09-21/",
+ "qa": {
+  "exit": 0,
+  "ran_at": "2026-09-21T14:17:49+00:00"
+ }
+}

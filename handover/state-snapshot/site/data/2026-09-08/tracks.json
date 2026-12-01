@@ -1,0 +1,486 @@
+{
+ "name": "Prog & Jazz Discovery — 2026-09-08 · Scandinavia",
+ "description": "Week 3 · featured scene: Scandinavia. Editorial discovery — core prog &#x2F; jazz-fusion &#x2F; fringe lanes.",
+ "images": [
+  {
+   "height": 640,
+   "url": "https://mosaic.scdn.co/640/ab67616d00001e0226e36ce31c33c8458dc6aa9bab67616d00001e025dd60be9a027ecc37f7514e1ab67616d00001e0282922af2ee6d40432cb3250eab67616d00001e02ec38885dd432cb360f96379d",
+   "width": 640
+  },
+  {
+   "height": 300,
+   "url": "https://mosaic.scdn.co/300/ab67616d00001e0226e36ce31c33c8458dc6aa9bab67616d00001e025dd60be9a027ecc37f7514e1ab67616d00001e0282922af2ee6d40432cb3250eab67616d00001e02ec38885dd432cb360f96379d",
+   "width": 300
+  },
+  {
+   "height": 60,
+   "url": "https://mosaic.scdn.co/60/ab67616d00001e0226e36ce31c33c8458dc6aa9bab67616d00001e025dd60be9a027ecc37f7514e1ab67616d00001e0282922af2ee6d40432cb3250eab67616d00001e02ec38885dd432cb360f96379d",
+   "width": 60
+  }
+ ],
+ "followers": 0,
+ "total": 34,
+ "tracks": [
+  {
+   "name": "Landslide",
+   "uri": "spotify:track:1Za2guKW3Dfm3Hm2LkYozz",
+   "duration_ms": 562056,
+   "artists": [
+    "Boss Keloid"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/4zwLxPj8Rz2X2QV12DnHnk",
+   "album": "Landslide",
+   "album_art": "https://i.scdn.co/image/ab67616d0000485182922af2ee6d40432cb3250e",
+   "release_date": "2026-09-03",
+   "url": "https://open.spotify.com/track/1Za2guKW3Dfm3Hm2LkYozz"
+  },
+  {
+   "name": "The Dey Way",
+   "uri": "spotify:track:4CEmt7CQhC6lBKRKNcUSG7",
+   "duration_ms": 323000,
+   "artists": [
+    "Mohini Dey",
+    "Gergo Borlai"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/3jGVx8ZyTVFWokbgl6BDdo",
+   "album": "THE DEY WAY",
+   "album_art": "https://i.scdn.co/image/ab67616d000048515dd60be9a027ecc37f7514e1",
+   "release_date": "2026-07-20",
+   "url": "https://open.spotify.com/track/4CEmt7CQhC6lBKRKNcUSG7"
+  },
+  {
+   "name": "Hold Back - Single Edit",
+   "uri": "spotify:track:6NBYEv8bL0V2w1xMitNYak",
+   "duration_ms": 272469,
+   "artists": [
+    "Godsticks"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/4f9bg9nBDgRggB00fkcvnr",
+   "album": "Hold Back",
+   "album_art": "https://i.scdn.co/image/ab67616d0000485126e36ce31c33c8458dc6aa9b",
+   "release_date": "2026-09-01",
+   "url": "https://open.spotify.com/track/6NBYEv8bL0V2w1xMitNYak"
+  },
+  {
+   "name": "Every Woman Is a Tree",
+   "uri": "spotify:track:4A8IvzojoxrVkCEFpD2MJe",
+   "duration_ms": 498649,
+   "artists": [
+    "Angles 4"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/0VI8JVnsusmyPeudmaY1J0",
+   "album": "Angles 4",
+   "album_art": "https://i.scdn.co/image/ab67616d00004851ec38885dd432cb360f96379d",
+   "release_date": "2026-08-21",
+   "url": "https://open.spotify.com/track/4A8IvzojoxrVkCEFpD2MJe"
+  },
+  {
+   "name": "Verjugarðar / Walls",
+   "uri": "spotify:track:3lQi8tyt2mKdCTaeTz5w0k",
+   "duration_ms": 274000,
+   "artists": [
+    "Eivør"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/2dB4ya2W1Gvng8gjWSPu2H",
+   "album": "Verjugarðar / Walls",
+   "album_art": "https://i.scdn.co/image/ab67616d0000485161254af1b573073fdd4611dc",
+   "release_date": "2026-08-19",
+   "url": "https://open.spotify.com/track/3lQi8tyt2mKdCTaeTz5w0k"
+  },
+  {
+   "name": "Seething Hunger",
+   "uri": "spotify:track:565O058MiKeyViODGCXnCA",
+   "duration_ms": 426767,
+   "artists": [
+    "Coma Control"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/23xLyxvaWX2xR53JeiRRP9",
+   "album": "Shed the Sleep",
+   "album_art": "https://i.scdn.co/image/ab67616d0000485154cd26c777fca77a4caea6c3",
+   "release_date": "2026-08-14",
+   "url": "https://open.spotify.com/track/565O058MiKeyViODGCXnCA"
+  },
+  {
+   "name": "The Drums",
+   "uri": "spotify:track:3S4eppvnUjzSCwqKFNhGSS",
+   "duration_ms": 1426586,
+   "artists": [
+    "SML"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/5k8cbLF5EZnAhwDvHN6Toj",
+   "album": "Spontaneous Music Live",
+   "album_art": "https://i.scdn.co/image/ab67616d00004851f247a6b56a768a9b6c1d0250",
+   "release_date": "2026-06-26",
+   "url": "https://open.spotify.com/track/3S4eppvnUjzSCwqKFNhGSS"
+  },
+  {
+   "name": "Your Girl Android Has No Blood",
+   "uri": "spotify:track:0lr0xnyd24j9rGRknsnZCo",
+   "duration_ms": 191794,
+   "artists": [
+    "Jahrund"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/3hwB1EOyN7sZygMw5QXAUj",
+   "album": "Inverted Paradise",
+   "album_art": "https://i.scdn.co/image/ab67616d000048516136f628d06e5c48fc027105",
+   "release_date": "2026-01-23",
+   "url": "https://open.spotify.com/track/0lr0xnyd24j9rGRknsnZCo"
+  },
+  {
+   "name": "Pornomiseria",
+   "uri": "spotify:track:1QQbPOSQeiBpH1vMtWH7Ey",
+   "duration_ms": 880524,
+   "artists": [
+    "Hesse Kassel"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/5H88ECGf9hb6CqElLAKgld",
+   "album": "Morir Saltando",
+   "album_art": "https://i.scdn.co/image/ab67616d0000485152596a34b1f7d17b7decf9d4",
+   "release_date": "2026-07-15",
+   "url": "https://open.spotify.com/track/1QQbPOSQeiBpH1vMtWH7Ey"
+  },
+  {
+   "name": "No Sound",
+   "uri": "spotify:track:2G2dppChdVC0xPCK82bxk2",
+   "duration_ms": 269248,
+   "artists": [
+    "Ok Goodnight"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/0aYVGmEupopeFTcX7aFMIc",
+   "album": "stop/go",
+   "album_art": "https://i.scdn.co/image/ab67616d00004851174c675ac9825fa194723b4d",
+   "release_date": "2026-06-12",
+   "url": "https://open.spotify.com/track/2G2dppChdVC0xPCK82bxk2"
+  },
+  {
+   "name": "Like Spitting Out Copper",
+   "uri": "spotify:track:08QfUgpwXPxbWI0Vrpui21",
+   "duration_ms": 249850,
+   "artists": [
+    "Rhododendron"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/576wY2HLrzkNb4faMfAASt",
+   "album": "Ascent Effort",
+   "album_art": "https://i.scdn.co/image/ab67616d0000485192236cc083aa53db13c061f1",
+   "release_date": "2026-05-15",
+   "url": "https://open.spotify.com/track/08QfUgpwXPxbWI0Vrpui21"
+  },
+  {
+   "name": "Show The Way",
+   "uri": "spotify:track:3K9DpQDyV0DhBbr3mpudGr",
+   "duration_ms": 279306,
+   "artists": [
+    "Lonely Robot"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/6QsBFBEWHLod7IqInyBOjJ",
+   "album": "Show The Way",
+   "album_art": "https://i.scdn.co/image/ab67616d00004851b2fc3ed88ff8205675304387",
+   "release_date": "2026-08-18",
+   "url": "https://open.spotify.com/track/3K9DpQDyV0DhBbr3mpudGr"
+  },
+  {
+   "name": "Nostalgia Burns",
+   "uri": "spotify:track:0P6NSQ78J7fpLsGX9wadAO",
+   "duration_ms": 357600,
+   "artists": [
+    "Siiga"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/0clzNEJT9mlytQHxiXV1AH",
+   "album": "Nostalgia Burns",
+   "album_art": "https://i.scdn.co/image/ab67616d0000485136461e20a2a021a0c9af39c3",
+   "release_date": "2026-06-12",
+   "url": "https://open.spotify.com/track/0P6NSQ78J7fpLsGX9wadAO"
+  },
+  {
+   "name": "Last Night",
+   "uri": "spotify:track:5Y5LqhLGFtTc9zzdZ74l0b",
+   "duration_ms": 316626,
+   "artists": [
+    "Henry Threadgill",
+    "Vijay Iyer",
+    "Dafnis Prieto"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/0bSP8obSwEpc8XEOE7qc63",
+   "album": "Fifteen",
+   "album_art": "https://i.scdn.co/image/ab67616d00004851895ca849663e51b4f2e1d940",
+   "release_date": "2026-08-21",
+   "url": "https://open.spotify.com/track/5Y5LqhLGFtTc9zzdZ74l0b"
+  },
+  {
+   "name": "Med ett liv i behåll?",
+   "uri": "spotify:track:1SpjprGx2zL9Vfdn0mWPVQ",
+   "duration_ms": 246901,
+   "artists": [
+    "Det enda bl.a."
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/2jXrbY1NM059zfSK0UDaSq",
+   "album": "Med ett liv i behåll?",
+   "album_art": "https://i.scdn.co/image/ab67616d0000485113e5fcc22e41b5130b0b4add",
+   "release_date": "2025-08-29",
+   "url": "https://open.spotify.com/track/1SpjprGx2zL9Vfdn0mWPVQ"
+  },
+  {
+   "name": "Ultima Esperanza, Pt. I",
+   "uri": "spotify:track:5vq34zrO8fH5E2S7WkhPHV",
+   "duration_ms": 447320,
+   "artists": [
+    "The Ocean"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/6fuALtryzj4cq7vkglKLxq",
+   "album": "Ultima Esperanza",
+   "album_art": "https://i.scdn.co/image/ab67616d0000485159155ce1e5b1cd1294e124e5",
+   "release_date": "2026-09-01",
+   "url": "https://open.spotify.com/track/5vq34zrO8fH5E2S7WkhPHV"
+  },
+  {
+   "name": "Hand/Vindfang",
+   "uri": "spotify:track:4ep6eru773xlSR7BNTlO7Q",
+   "duration_ms": 308904,
+   "artists": [
+    "Building Instrument",
+    "Mari Kvien Brunvoll",
+    "Øyvind Hegg-Lunde"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/6LSdIzdX1VC5p1Qun9PKNZ",
+   "album": "Månen, Armadillo",
+   "album_art": "https://i.scdn.co/image/ab67616d000048513b6884f9cc23fc09e73078ca",
+   "release_date": "2025-03-14",
+   "url": "https://open.spotify.com/track/4ep6eru773xlSR7BNTlO7Q"
+  },
+  {
+   "name": "Twins of Træna",
+   "uri": "spotify:track:4mHJWRkZTVRNyXxPrC7ixd",
+   "duration_ms": 222053,
+   "artists": [
+    "Trond Kallevåg"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/4lcCxjuWA9pwb2P5zv2NKo",
+   "album": "Minnesota",
+   "album_art": "https://i.scdn.co/image/ab67616d00004851a9e8aecd6bd2b062cb0aa63e",
+   "release_date": "2025-10-24",
+   "url": "https://open.spotify.com/track/4mHJWRkZTVRNyXxPrC7ixd"
+  },
+  {
+   "name": "Song over støv",
+   "uri": "spotify:track:6Pra8SDZMrJ5wNBqC0wG5Y",
+   "duration_ms": 532626,
+   "artists": [
+    "Erlend Apneseth",
+    "Mats Eilertsen",
+    "Hans Hulbækmo",
+    "Veslemøy Narvesen",
+    "Selma French",
+    "Helga Myhr",
+    "Rasmus Kjorstad",
+    "Henriette Eilertsen",
+    "Anja Lauvdal",
+    "Rolf-Erik Nystrøm",
+    "Frode Haltli"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/47XLetaBm2boEYp4X66W9C",
+   "album": "Song over støv",
+   "album_art": "https://i.scdn.co/image/ab67616d00004851ffa00704ac60ba4347971254",
+   "release_date": "2025-04-04",
+   "url": "https://open.spotify.com/track/6Pra8SDZMrJ5wNBqC0wG5Y"
+  },
+  {
+   "name": "Strir",
+   "uri": "spotify:track:43cVQjviep63ppUWLi0dcO",
+   "duration_ms": 308786,
+   "artists": [
+    "Liv Andrea Hauge Trio"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/7jGCarlGKFKrBQwYtpKWsg",
+   "album": "Døgnville",
+   "album_art": "https://i.scdn.co/image/ab67616d00004851e6e1bca611473895dad8263b",
+   "release_date": "2025-09-05",
+   "url": "https://open.spotify.com/track/43cVQjviep63ppUWLi0dcO"
+  },
+  {
+   "name": "Sepia Sky",
+   "uri": "spotify:track:5jKofmoXf4VbfscoOHWJPo",
+   "duration_ms": 283653,
+   "artists": [
+    "Espen Eriksen Trio"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/57BkYLMXOYqJ7KHFhd1VST",
+   "album": "Sepia Sky",
+   "album_art": "https://i.scdn.co/image/ab67616d00004851fff507a154388f37c0ce131b",
+   "release_date": "2026-08-21",
+   "url": "https://open.spotify.com/track/5jKofmoXf4VbfscoOHWJPo"
+  },
+  {
+   "name": "Speilbølger",
+   "uri": "spotify:track:6n2BeQHi5bbngaNPwXWMGc",
+   "duration_ms": 329547,
+   "artists": [
+    "Stein Urheim",
+    "Ikue Mori",
+    "Sam Gendel",
+    "Hans P. Kjorstad",
+    "Siv Øyunn Kjenstad"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/50k1VrOI3Er6LWH9D5fZsY",
+   "album": "Speilstillevariasjoner",
+   "album_art": "https://i.scdn.co/image/ab67616d00004851a3b9beaf27cbdb958de3418e",
+   "release_date": "2025-01-31",
+   "url": "https://open.spotify.com/track/6n2BeQHi5bbngaNPwXWMGc"
+  },
+  {
+   "name": "Deconnection",
+   "uri": "spotify:track:5pDS9d8eREvwGW90Ya5Diw",
+   "duration_ms": 195266,
+   "artists": [
+    "Spheroe"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/1Sz6rlRTiYiuMAbp11cTde",
+   "album": "Spheroe",
+   "album_art": "https://i.scdn.co/image/ab67616d00004851fb86dc249dbb18702cd6e0a1",
+   "release_date": "2010-02-25",
+   "url": "https://open.spotify.com/track/5pDS9d8eREvwGW90Ya5Diw"
+  },
+  {
+   "name": "Rainbow 1",
+   "uri": "spotify:track:7vn0OZTc4YrzBjmJcbthme",
+   "duration_ms": 578720,
+   "artists": [
+    "Neil Ardley"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/5USolWK9HbWLfMFQIMWIIN",
+   "album": "Kaleidoscope Of Rainbows",
+   "album_art": "https://i.scdn.co/image/ab67616d0000485143272a243c86d4d070c0a7b4",
+   "release_date": "1976-01-01",
+   "url": "https://open.spotify.com/track/7vn0OZTc4YrzBjmJcbthme"
+  },
+  {
+   "name": "Chant for Don Cherry",
+   "uri": "spotify:track:30LTny1tneIuxLiqqms6CW",
+   "duration_ms": 287640,
+   "artists": [
+    "Ancient Infinity Orchestra"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/3dGPvXs2gnNuw2RkIQKPqR",
+   "album": "It's Always About Love",
+   "album_art": "https://i.scdn.co/image/ab67616d00004851b926d0b75820976d0480072a",
+   "release_date": "2025-09-26",
+   "url": "https://open.spotify.com/track/30LTny1tneIuxLiqqms6CW"
+  },
+  {
+   "name": "This Endless Solitude",
+   "uri": "spotify:track:7Ldw13ilAQTve8j1jdQtvY",
+   "duration_ms": 394000,
+   "artists": [
+    "Holissstik"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/2kUEjjZJGqkwgszR0HQ8IK",
+   "album": "Chapter 1: This Endless Solitude",
+   "album_art": "https://i.scdn.co/image/ab67616d00004851947e0836c072c0181305f42a",
+   "release_date": "2026-08-14",
+   "url": "https://open.spotify.com/track/7Ldw13ilAQTve8j1jdQtvY"
+  },
+  {
+   "name": "Good Enough",
+   "uri": "spotify:track:0hoTrNM99bXkYU3PzZIoWH",
+   "duration_ms": 211245,
+   "artists": [
+    "North Sea Echoes"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/2lXEyPmJvYFSO1QfRx9emZ",
+   "album": "How to Cast a Shadow",
+   "album_art": "https://i.scdn.co/image/ab67616d000048513785b3d02af50bd9e09a15da",
+   "release_date": "2026-07-24",
+   "url": "https://open.spotify.com/track/0hoTrNM99bXkYU3PzZIoWH"
+  },
+  {
+   "name": "Hello Hello - Single Version",
+   "uri": "spotify:track:5bjf1hDRzTA8FlTXJiZrWQ",
+   "duration_ms": 215000,
+   "artists": [
+    "Downes Braide Association"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/2lwQweG5DZDcLyMkISrnmE",
+   "album": "Hello Hello",
+   "album_art": "https://i.scdn.co/image/ab67616d00004851b0f0d6c1f5722141508bd17a",
+   "release_date": "2026-09-01",
+   "url": "https://open.spotify.com/track/5bjf1hDRzTA8FlTXJiZrWQ"
+  },
+  {
+   "name": "The Alpha and the Omega - 2023 Remaster",
+   "uri": "spotify:track:1aSdzNXA7n9nAYuH76jWGb",
+   "duration_ms": 430049,
+   "artists": [
+    "Karda Estra"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/1JesYCsddfPuQyAuwjnSvR",
+   "album": "The Age of Science and Enlightenment (Expanded and remastered 2023)",
+   "album_art": "https://i.scdn.co/image/ab67616d00004851f7ad188d65d2a2847efa2955",
+   "release_date": "2023-03-01",
+   "url": "https://open.spotify.com/track/1aSdzNXA7n9nAYuH76jWGb"
+  },
+  {
+   "name": "Reflection",
+   "uri": "spotify:track:71DVDEZySy4xJ3GSfrDGZj",
+   "duration_ms": 296546,
+   "artists": [
+    "Raphael Weinroth-Browne"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/7GxwPVTgM5k16pUqTlYjdc",
+   "album": "Dissolution",
+   "album_art": "https://i.scdn.co/image/ab67616d0000485194316b6aa3be66d4a7ac4f7c",
+   "release_date": "2026-09-04",
+   "url": "https://open.spotify.com/track/71DVDEZySy4xJ3GSfrDGZj"
+  },
+  {
+   "name": "Unforeseen",
+   "uri": "spotify:track:34APUK0DOcbFaAeHUmETrZ",
+   "duration_ms": 273562,
+   "artists": [
+    "Justyna Jablonska"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/1Ubjoq7VV2mpEEvs2u5lpf",
+   "album": "Unforeseen",
+   "album_art": "https://i.scdn.co/image/ab67616d00004851b932cadb9efb5b64d78d0192",
+   "release_date": "2026-07-24",
+   "url": "https://open.spotify.com/track/34APUK0DOcbFaAeHUmETrZ"
+  },
+  {
+   "name": "Ta Min Hand",
+   "uri": "spotify:track:6PuZDMKIErAGpsgfdd2X7v",
+   "duration_ms": 206000,
+   "artists": [
+    "Klara Lewis"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/0kyeczWICSebymos0FqJvt",
+   "album": "Ta Min Hand",
+   "album_art": "https://i.scdn.co/image/ab67616d00004851569cbeb1a298136aa6f5a1a5",
+   "release_date": "2026-07-03",
+   "url": "https://open.spotify.com/track/6PuZDMKIErAGpsgfdd2X7v"
+  },
+  {
+   "name": "Tide Requiem for the Low Sea",
+   "uri": "spotify:track:7ikMnGJOItrMB5gOcnFjTj",
+   "duration_ms": 1365957,
+   "artists": [
+    "zakè"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/22becwc1PhY3lSxHM3YThr",
+   "album": "Tide Requiem for the Low Sea",
+   "album_art": "https://i.scdn.co/image/ab67616d0000485184a609a89746aa898a37d338",
+   "release_date": "2026-09-02",
+   "url": "https://open.spotify.com/track/7ikMnGJOItrMB5gOcnFjTj"
+  },
+  {
+   "name": "The Unsetting Sun",
+   "uri": "spotify:track:30papUQl5jIxAxfKeTAg64",
+   "duration_ms": 414106,
+   "artists": [
+    "Hammock"
+   ],
+   "artist_spotify": "https://open.spotify.com/artist/0VOR7Ie9xUSb45fzIIVJQ1",
+   "album": "The Second Coming Was a Moonrise",
+   "album_art": "https://i.scdn.co/image/ab67616d000048514511c3903f69c802e9ad446d",
+   "release_date": "2026-05-22",
+   "url": "https://open.spotify.com/track/30papUQl5jIxAxfKeTAg64"
+  }
+ ]
+}

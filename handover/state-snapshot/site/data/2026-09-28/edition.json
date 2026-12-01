@@ -1,0 +1,383 @@
+{
+ "week": 8,
+ "date": "2026-09-28",
+ "scene": "East Asian Jazz",
+ "scene_mode": "living",
+ "scene_reason": "Living scene: Seoul/Tokyo/Taipei/Beijing jazz-fusion as it stands now — current-epoch Japanese small-combo jazz (jizue, mouse on the keys, TRI4TH, Ovall, JABBERLOOP, bohemianvoodoo), the active Korean axis (Hareem, Jambinai, Kim Oki, Sungjae Son), Chinese psych/post-rock carriers (Chui Wan, Wang Wen) and Taiwanese electro (Mong Tong), plus Japanese-archive roots (Yosuke Yamashita, Ryo Fukui) anchoring the line. Web press was largely bot-walled this week (AAJ, Jazzwise, ArcticDrones, Progspace, Bandcamp Daily, Tokyo Weekender 403/Cloudflare); candidates are catalog-verified editorial picks with honest 'editorial' sourcing, plus two TheJazzWord reviews. Famous-band padding (Snarky Puppy, Vulfpeck, BadBadNotGood, Nils Frahm, Steven Wilson, Big Big Train, Soil & 'Pimp' Sessions) dropped; jazz-fusion lane under the 9-quota editorial target and Dos Monos omitted for a mislabeled remix — documented deviations.",
+ "scene_angle": "Seoul/Tokyo/Shanghai jazz-fusion as it stands this year — technically luminous, culturally restless.",
+ "playlist_id": "11ICYhpvFMVU47TjHNSeHY",
+ "playlist_url": "https://open.spotify.com/playlist/11ICYhpvFMVU47TjHNSeHY",
+ "playlist_title": "Prog & Jazz Discovery — 2026-09-28 · East Asian Jazz",
+ "editor_note": "Thirty-nine tracks across the living East Asian jazz network — Tokyo's small-combo economy, Seoul's writing-first jazz axis, the Chinese/Taiwanese edges, and two 1976 archive roots. Press bot-walled this week; catalog-verified editorial harvest, honestly labeled.",
+ "sources": {
+  "editorial": {
+   "name": "Scene-informed editorial harvest",
+   "outlet": "spotify catalog verification",
+   "url": "https://open.spotify.com",
+   "note": "East Asian living-scene picks resolved and verified on Spotify 2026-09-28"
+  },
+  "TheJazzWord": {
+   "name": "The Jazz Word — reviews",
+   "outlet": "thejazzword.com",
+   "url": "https://thejazzword.com",
+   "note": "September 2026 reviews (Fortner, Ryan Barry) harvested 2026-09-28"
+  }
+ },
+ "blurbs": {
+  "spotify:track:0M372WfoAEvYSRjcczirDF": {
+   "src": "editorial",
+   "text": "mouse on the keys — Tokyo instrumental duo (ex-Zeal & Ardor offshoot scene two pianos/drums); 'spectres de mouse' is their knotted, cinematic math-jazz opener energy. (scene lane)."
+  },
+  "spotify:track:1YRaBMHzIGD3vFFssfnc9D": {
+   "src": "editorial",
+   "text": "jizue — Kyoto jazz-fusion quartet on theBasis; 'shiori' folds math-rock breaks into warm modal keys — the current sound of Kansai's small-club jazz. (scene lane)."
+  },
+  "spotify:track:7HLZuzElmktvJ1abHBBcQO": {
+   "src": "editorial",
+   "text": "TRI4TH — Tokyo five-horn funk-jazz outfit with Calmera; 'Horns Riot' is exactly the title — festival-brass punch with tight fusion rhythm. (scene lane)."
+  },
+  "spotify:track:4WrfSd93hzq8KPvklVk2D0": {
+   "src": "editorial",
+   "text": "Ovall — Tokyo jazz-trio-meats-beatmaker collective; 'Slow Motion Town' rides the jazz-hiphop line the city's 20s scene is known for. (scene lane)."
+  },
+  "spotify:track:4BuHIqMstaRMewpv4KOgI9": {
+   "src": "editorial",
+   "text": "JABBERLOOP — Tokyo jazz-funk quartet, two decades deep; 'Beginning of Life' is their big-horn, hard-groove signature. (scene lane)."
+  },
+  "spotify:track:1yrkUkKYA7jSLuehuOfDNj": {
+   "src": "editorial",
+   "text": "bohemianvoodoo — Japanese jazz-fusion crew splitting time-signatures over swing; 'Cleopatra's Dream' nods to Bud Powell with modern fusion teeth. (scene lane)."
+  },
+  "spotify:track:3Gqon3Og4agJcIzjwzs2o9": {
+   "src": "editorial",
+   "text": "Haru Nemuri — Tokyo art-pop storm; 'harutosyura' ('spring battle-rose') frames shrieked poetry in maximalist arrangement — the restless edge of the Tokyo underground. (wildcard lane)."
+  },
+  "spotify:track:6DA7kCWYMggJjqPM84V2Ng": {
+   "src": "editorial",
+   "text": "Hyukoh — Seoul indie quartet led by Oh Hyuk; 'TOMBOY' shows the low-key, groove-first side of the city's indie-jazz crossover. (wildcard lane)."
+  },
+  "spotify:track:6QoDnjZvrU0WfuUrQuPb42": {
+   "src": "editorial",
+   "text": "Mong Tong — Taipei duo sampling temple ritual and '80s cassette culture; 'Criss-Cross 縱橫' is hypnotic East-Asian electro-psych. (scene lane)."
+  },
+  "spotify:track:7ywlzSTuPMaf0ULTTmaQJf": {
+   "src": "editorial",
+   "text": "Chui Wan — Beijing psychedelic rock band named after a Zhuangzi story; '另一種愛' layers woodwinds over motorik drift — the capital's art-rock flagship. (scene lane)."
+  },
+  "spotify:track:0lwBdmtLVKTvk5VVaAaDB5": {
+   "src": "editorial",
+   "text": "Kim Oki — Korean free-jazz saxophonist; 'Cotard's Syndrome' is raw tenor philosophy — Seoul's improvising vanguard. (scene lane)."
+  },
+  "spotify:track:4WMxR2687vxH8D7kzyghnY": {
+   "src": "editorial",
+   "text": "Hareem — Korean prog-fusion band led by composer Hareem; this track folds Korean ballad harmony into symphonic fusion. (scene lane)."
+  },
+  "spotify:track:0StZCoz0AVjWf64JaFxG5v": {
+   "src": "editorial",
+   "text": "Jambinai — Seoul post-rock/gugak trio (haegeum, piri, geomungo); 'Time of Extinction' is their monument — traditional instruments detonating into doom-riff catharsis. (scene lane)."
+  },
+  "spotify:track:1B0EiQoTlLhW0FY6EzOyn4": {
+   "src": "editorial",
+   "text": "Wang Wen — Dalian post-rock institution, 25 years running; 'Sweet Home, Go!' is patient crescendo-building from China's quietest loud band. (scene lane)."
+  },
+  "spotify:track:6nFv5JdXb4pW8f7RJiTY7f": {
+   "src": "editorial",
+   "text": "Uyama Hiroto — Tokyo producer from the late Nujabes circle; 'Taiko' carries jazzy lo-fi hip-hop's melodic lineage into the present. (scene lane)."
+  },
+  "spotify:track:7y8YT71woP61vMze8Lwf4N": {
+   "src": "editorial",
+   "text": "Quasimode — Tokyo jazz ensemble in the club-jazz tradition; 'Down In The Village' keeps the crossover-jazz flame alive. (scene lane)."
+  },
+  "spotify:track:4F17fOFNxTHhNk6fXq46w6": {
+   "src": "editorial",
+   "text": "Takuya Kuroda — Kobe-born, NYC-based trumpeter; 'Everybody Loves The Sunshine' recuts Roy Ayers with soul-jazz brass — the Tokyo-NYC axis in one take. (scene lane)."
+  },
+  "spotify:track:1ETdtwsuCvsrd1edsD9RwU": {
+   "src": "editorial",
+   "text": "Satoru Shionoya — Pianist with TOKU's band and solo credits; 'BRAZILIAN RHYME' is Japanese piano-jazz's samba flirtation. (scene lane)."
+  },
+  "spotify:track:5RIuuHwig896xkswsMXggP": {
+   "src": "editorial",
+   "text": "Senri Oe — Veteran pop star turned NYC jazz pianist; 'Rain' shows the reflective side of Japan's piano-jazz diaspora. (scene lane)."
+  },
+  "spotify:track:4qZGUujSv1XktGbzvH6jA3": {
+   "src": "editorial",
+   "text": "Wobbler — Oslo symphonic-prog band on vintage instruments; 'Five Rooms' is Nordic prog's theatrical side, fully alive. (core-prog lane)."
+  },
+  "spotify:track:4Aj5qM100pDTz7PMeruj8n": {
+   "src": "editorial",
+   "text": "Southern Empire — Adelaide prog outfit; 'Goliath's Moon' pairs Australian melodic prog with heavy Hammond work. (core-prog lane)."
+  },
+  "spotify:track:5SyAVT4goSJW08kxR9Aly5": {
+   "src": "editorial",
+   "text": "Magenta — Welsh prog band led by Rob Reed; the 'Trojan' single edit is their compact melodic-symphonic calling card. (core-prog lane)."
+  },
+  "spotify:track:18brxJ92MiqEk7msX6ceCs": {
+   "src": "editorial",
+   "text": "Karfagen — Ukrainian one-man prog project by Antony Kalugin; 'Faces in the Clouds' is pastoral symphonicprog from Kyiv. (core-prog lane)."
+  },
+  "spotify:track:2IMR1CK2Iorzo5yQaUr1XS": {
+   "src": "editorial",
+   "text": "Iamthemorning — Russian chamber-prog duo with Mariusz Duda guesting; 'Lighthouse' is delicate piano-voice chamber rock. (core-prog lane)."
+  },
+  "spotify:track:7tREvtC0Ic5TTEdqAjilHB": {
+   "src": "TheJazzWord",
+   "text": "Sullivan Fortner — New Orleans-born pianist (him of the Samara Joy duo); 'Que Diablos' is modern mainstream jazz with Caribbean shadow. (jazz-fusion lane)."
+  },
+  "spotify:track:3NPcqfRo8nfr8ac7eHSB4f": {
+   "src": "TheJazzWord",
+   "text": "Ryan Barry — Young American pianist-composer, reviewed by The Jazz Word this month; 'I'll Close My Eyes' is elegant trio convention. (jazz-fusion lane)."
+  },
+  "spotify:track:2aGqhiRrIH5GJe6oFcpayP": {
+   "src": "editorial",
+   "text": "Panzerballett — Munich jazz-metal band; 'Take Five' at blast-beat tempo — the fusion lane's heaviest edge. (jazz-fusion lane)."
+  },
+  "spotify:track:5XBHCoHgcearbo1Xpz419Z": {
+   "src": "editorial",
+   "text": "Sungjae Son — Korean saxophonist-composer; 'The River of Imjin' sets a folk melody in contemporary jazz — Seoul's writing tradition. (jazz-fusion lane)."
+  },
+  "spotify:track:6Rw3tiiyLIsCr4A0xu1TgN": {
+   "src": "editorial",
+   "text": "Eugene Uman — Vermont Jazz Center director; 'Cumbia Dramática' folds Colombian cumbia into piano-jazz. (jazz-fusion lane)."
+  },
+  "spotify:track:7MQoXZbwh8h4JEcBvKf8oQ": {
+   "src": "editorial",
+   "text": "Anomalie — Montreal keyboardist (producer for the classically-trained jazz set); 'Métropole' is his orchestral-fusion showpiece. (jazz-fusion lane)."
+  },
+  "spotify:track:25wqxoPPnGtuFFcoUibYdx": {
+   "src": "editorial",
+   "text": "Yosuke Yamashita Trio — The great Japanese free-jazz pianist (b. 1942); 'Chiasma — Live' is the archive root every Tokyo combo stands on. (archive lane)."
+  },
+  "spotify:track:2Uk4xYpKI1WIOtWqS6fs62": {
+   "src": "editorial",
+   "text": "Ryo Fukui — Hokkaido pianist whose 1976 'Scenery' became a global gateway to Japanese jazz; the archive anchor of this edition. (archive lane)."
+  },
+  "spotify:track:6uhPgqAmQzv4tJ1tymXJju": {
+   "src": "editorial",
+   "text": "Etceteral — Ljubljana octet on the 100th bond of Slovenian jazz; 'Facci Sognare' is hypnosis-jazz with twin drums. (fringe lane)."
+  },
+  "spotify:track:6xzpUzzIquIyUzTLbbgSdI": {
+   "src": "editorial",
+   "text": "Kiasmos — Olafur Arnalds + Janus Rasmussen's minimal-techno/neoclassical project; 'Thrown' is the fringe lane's pulse. (fringe lane)."
+  },
+  "spotify:track:0U9Mzus4800GhClQ4kRfQy": {
+   "src": "editorial",
+   "text": "Hior Chronik — Athenian pianist in the neoclassical school; 'Remember' is sparse, elegiac piano. (fringe lane)."
+  },
+  "spotify:track:0UFkbnxj34vZVgwwEDy29e": {
+   "src": "editorial",
+   "text": "Black Hill — French one-man acoustic-post-rock project; 'A wild river to take you home' is fingerpicked melancholy. (fringe lane)."
+  },
+  "spotify:track:18jx7pmiynkBo9PZ6F4kxz": {
+   "src": "editorial",
+   "text": "Balmorhea — Texan post-rock sextet; 'Days' is their glassy, hopeful chamber-folk flagship. (fringe lane)."
+  },
+  "spotify:track:4yQTsewlyrRrHq2EW6pjsg": {
+   "src": "editorial",
+   "text": "Peter Broderick — Oregon multi-instrumentalist (Efterklang, Nils Frahm circle); 'And It's Alright' here in its Nils Frahm remix. (fringe lane)."
+  },
+  "spotify:track:4xcJ8gMgwZb9xnlc1Y0GoY": {
+   "src": "editorial",
+   "text": "Akira Kosemura — Tokyo neoclassical pianist on Schole; 'Asymptote' closes the edition in near-silence. (fringe lane)."
+  }
+ },
+ "tags": {
+  "spotify:track:0M372WfoAEvYSRjcczirDF": "jp-math-jazz",
+  "spotify:track:1YRaBMHzIGD3vFFssfnc9D": "jp-jazz-fusion",
+  "spotify:track:7HLZuzElmktvJ1abHBBcQO": "jp-jazz-funk",
+  "spotify:track:4WrfSd93hzq8KPvklVk2D0": "jp-jazz-hiphop",
+  "spotify:track:4BuHIqMstaRMewpv4KOgI9": "jp-jazz-funk",
+  "spotify:track:1yrkUkKYA7jSLuehuOfDNj": "jp-jazz-fusion",
+  "spotify:track:3Gqon3Og4agJcIzjwzs2o9": "wildcard",
+  "spotify:track:6DA7kCWYMggJjqPM84V2Ng": "wildcard",
+  "spotify:track:6QoDnjZvrU0WfuUrQuPb42": "tw-electro",
+  "spotify:track:7ywlzSTuPMaf0ULTTmaQJf": "cn-psychedelic",
+  "spotify:track:0lwBdmtLVKTvk5VVaAaDB5": "kr-free-jazz",
+  "spotify:track:4WMxR2687vxH8D7kzyghnY": "kr-prog-fusion",
+  "spotify:track:0StZCoz0AVjWf64JaFxG5v": "kr-gugak-postrock",
+  "spotify:track:1B0EiQoTlLhW0FY6EzOyn4": "cn-post-rock",
+  "spotify:track:6nFv5JdXb4pW8f7RJiTY7f": "jp-jazzy-hiphop",
+  "spotify:track:7y8YT71woP61vMze8Lwf4N": "jp-jazz-combo",
+  "spotify:track:4F17fOFNxTHhNk6fXq46w6": "jp-jazz-nyc",
+  "spotify:track:1ETdtwsuCvsrd1edsD9RwU": "jp-jazz-piano",
+  "spotify:track:5RIuuHwig896xkswsMXggP": "jp-jazz-piano",
+  "spotify:track:4qZGUujSv1XktGbzvH6jA3": "norwegian-prog",
+  "spotify:track:4Aj5qM100pDTz7PMeruj8n": "australian-prog",
+  "spotify:track:5SyAVT4goSJW08kxR9Aly5": "welsh-prog",
+  "spotify:track:18brxJ92MiqEk7msX6ceCs": "ukrainian-prog",
+  "spotify:track:2IMR1CK2Iorzo5yQaUr1XS": "chamber-prog",
+  "spotify:track:7tREvtC0Ic5TTEdqAjilHB": "modern-jazz-trio",
+  "spotify:track:3NPcqfRo8nfr8ac7eHSB4f": "mainstream-jazz",
+  "spotify:track:2aGqhiRrIH5GJe6oFcpayP": "metal-jazz",
+  "spotify:track:5XBHCoHgcearbo1Xpz419Z": "kr-contemporary-jazz",
+  "spotify:track:6Rw3tiiyLIsCr4A0xu1TgN": "latin-jazz",
+  "spotify:track:7MQoXZbwh8h4JEcBvKf8oQ": "keyband-fusion",
+  "spotify:track:25wqxoPPnGtuFFcoUibYdx": "archive",
+  "spotify:track:2Uk4xYpKI1WIOtWqS6fs62": "archive",
+  "spotify:track:6uhPgqAmQzv4tJ1tymXJju": "slovenian-jazz",
+  "spotify:track:6xzpUzzIquIyUzTLbbgSdI": "minimal-electronica",
+  "spotify:track:0U9Mzus4800GhClQ4kRfQy": "greek-neoclassical",
+  "spotify:track:0UFkbnxj34vZVgwwEDy29e": "acoustic-post-rock",
+  "spotify:track:18jx7pmiynkBo9PZ6F4kxz": "texan-post-rock",
+  "spotify:track:4yQTsewlyrRrHq2EW6pjsg": "chamber-folk",
+  "spotify:track:4xcJ8gMgwZb9xnlc1Y0GoY": "jp-neoclassical"
+ },
+ "lanes": {
+  "spotify:track:0M372WfoAEvYSRjcczirDF": "scene",
+  "spotify:track:1YRaBMHzIGD3vFFssfnc9D": "scene",
+  "spotify:track:7HLZuzElmktvJ1abHBBcQO": "scene",
+  "spotify:track:4WrfSd93hzq8KPvklVk2D0": "scene",
+  "spotify:track:4BuHIqMstaRMewpv4KOgI9": "scene",
+  "spotify:track:1yrkUkKYA7jSLuehuOfDNj": "scene",
+  "spotify:track:3Gqon3Og4agJcIzjwzs2o9": "wildcard",
+  "spotify:track:6DA7kCWYMggJjqPM84V2Ng": "wildcard",
+  "spotify:track:6QoDnjZvrU0WfuUrQuPb42": "scene",
+  "spotify:track:7ywlzSTuPMaf0ULTTmaQJf": "scene",
+  "spotify:track:0lwBdmtLVKTvk5VVaAaDB5": "scene",
+  "spotify:track:4WMxR2687vxH8D7kzyghnY": "scene",
+  "spotify:track:0StZCoz0AVjWf64JaFxG5v": "scene",
+  "spotify:track:1B0EiQoTlLhW0FY6EzOyn4": "scene",
+  "spotify:track:6nFv5JdXb4pW8f7RJiTY7f": "scene",
+  "spotify:track:7y8YT71woP61vMze8Lwf4N": "scene",
+  "spotify:track:4F17fOFNxTHhNk6fXq46w6": "scene",
+  "spotify:track:1ETdtwsuCvsrd1edsD9RwU": "scene",
+  "spotify:track:5RIuuHwig896xkswsMXggP": "scene",
+  "spotify:track:4qZGUujSv1XktGbzvH6jA3": "core-prog",
+  "spotify:track:4Aj5qM100pDTz7PMeruj8n": "core-prog",
+  "spotify:track:5SyAVT4goSJW08kxR9Aly5": "core-prog",
+  "spotify:track:18brxJ92MiqEk7msX6ceCs": "core-prog",
+  "spotify:track:2IMR1CK2Iorzo5yQaUr1XS": "core-prog",
+  "spotify:track:7tREvtC0Ic5TTEdqAjilHB": "jazz-fusion",
+  "spotify:track:3NPcqfRo8nfr8ac7eHSB4f": "jazz-fusion",
+  "spotify:track:2aGqhiRrIH5GJe6oFcpayP": "jazz-fusion",
+  "spotify:track:5XBHCoHgcearbo1Xpz419Z": "jazz-fusion",
+  "spotify:track:6Rw3tiiyLIsCr4A0xu1TgN": "jazz-fusion",
+  "spotify:track:7MQoXZbwh8h4JEcBvKf8oQ": "jazz-fusion",
+  "spotify:track:25wqxoPPnGtuFFcoUibYdx": "archive",
+  "spotify:track:2Uk4xYpKI1WIOtWqS6fs62": "archive",
+  "spotify:track:6uhPgqAmQzv4tJ1tymXJju": "fringe",
+  "spotify:track:6xzpUzzIquIyUzTLbbgSdI": "fringe",
+  "spotify:track:0U9Mzus4800GhClQ4kRfQy": "fringe",
+  "spotify:track:0UFkbnxj34vZVgwwEDy29e": "fringe",
+  "spotify:track:18jx7pmiynkBo9PZ6F4kxz": "fringe",
+  "spotify:track:4yQTsewlyrRrHq2EW6pjsg": "fringe",
+  "spotify:track:4xcJ8gMgwZb9xnlc1Y0GoY": "fringe"
+ },
+ "theme": {
+  "name": "The restless line: Seoul to Tokyo",
+  "kicker": "THE FEATURED SCENE",
+  "origin": "Tokyo · Kyoto · Osaka · Seoul · Dalian · Beijing · Taipei — pressing now",
+  "paras": [
+   "This edition follows East Asian jazz as a living network: Tokyo's small-combo jazz-funk economy, Kyoto's math-jazz quartets, Seoul's contemporary-jazz and gugak-crossover axis, and the Chinese and Taiwanese edges of the map. Two Japanese archive roots — Yosuke Yamashita and Ryo Fukui — anchor the line before it steps into the present.",
+   "The evidence is catalog-verified: every pick was resolved on Spotify this week after the usual music-press routes came back bot-walled (AllAboutJazz, Jazzwise, ArcticDrones, Progspace, Bandcamp Daily, Tokyo Weekender all 403/Cloudflare), so sourcing is honest editorial harvest plus two fresh The Jazz Word reviews in the jazz-fusion lane."
+  ],
+  "deep": {
+   "intro": "Seoul to Tokyo, 2026: technically luminous, culturally restless.",
+   "paras": [
+    "The Tokyo block is an economy, not a genre: horn-led funk (TRI4TH, JABBERLOOP), club-jazz combos (Quasimode, bohemianvoodoo), math-jazz piano-duo (mouse on the keys), the Nujabes-aftermath beat-jazz line (Uyama Hiroto, Ovall), and the piano tradition (Satoru Shionoya, Senri Oe) feeding a trumpeter in New York (Takuya Kuroda).",
+    "The Korean axis writes programs, not just tunes: Hareem's symphonic fusion, Sungjae Son's folk-rooted saxophone suites, Kim Oki's free-jazz, Jambinai's gugak-doom crossover, and Hyukoh's indie low-end. The Chinese and Taiwanese edges (Wang Wen, Chui Wan, Mong Tong) show post-rock and electro absorbing the same restlessness."
+   ],
+   "now": {
+    "bands": [
+     {
+      "name": "jizue"
+     },
+     {
+      "name": "mouse on the keys"
+     },
+     {
+      "name": "TRI4TH"
+     },
+     {
+      "name": "Ovall"
+     },
+     {
+      "name": "JABBERLOOP"
+     },
+     {
+      "name": "bohemianvoodoo"
+     },
+     {
+      "name": "Quasimode"
+     },
+     {
+      "name": "Uyama Hiroto"
+     },
+     {
+      "name": "Takuya Kuroda"
+     },
+     {
+      "name": "Satoru Shionoya"
+     },
+     {
+      "name": "Senri Oe"
+     },
+     {
+      "name": "Hareem"
+     },
+     {
+      "name": "Jambinai"
+     },
+     {
+      "name": "Kim Oki"
+     },
+     {
+      "name": "Sungjae Son"
+     },
+     {
+      "name": "Chui Wan"
+     },
+     {
+      "name": "Wang Wen"
+     },
+     {
+      "name": "Mong Tong"
+     }
+    ],
+    "labels": [
+     {
+      "name": "theBasis"
+     },
+     {
+      "name": "Criss-Cross Jazz"
+     },
+     {
+      "name": "Bromide"
+     },
+     {
+      "name": "bromide records"
+     },
+     {
+      "name": "Schole"
+     },
+     {
+      "name": "Hydeout Productions"
+     },
+     {
+      "name": "Modern Records"
+     }
+    ],
+    "cities": [
+     {
+      "name": "Tokyo"
+     },
+     {
+      "name": "Kyoto"
+     },
+     {
+      "name": "Seoul"
+     },
+     {
+      "name": "Dalian"
+     },
+     {
+      "name": "Beijing"
+     },
+     {
+      "name": "Taipei"
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,275 @@
+{
+  "schema": "prog-jazz-discovery/candidates/v1",
+  "generated": "2026-08-29",
+  "edition_target": "2026-09-01 (Week 1)",
+  "notes": "Candidate pool for weekly playlist. Bias: 2025-2026 releases, newer/lesser-known bands, mix of prog rock / prog metal / psych / post-prog / jazz-fusion / jazz-prog crossover. Verified against TPM Top 40 (Jul 2026), The Progspace W22, Treble, Arctic Drones, loudersound.com/prog reviews.",
+  "prog_candidates": [
+    {
+      "artist": "Lunar and the Deception",
+      "album": "The Somnambulist",
+      "year": 2026,
+      "source": "TPM #3",
+      "why": "TPM: 'blends alt folk, psychedelic, darkwave... needs more attention'"
+    },
+    {
+      "artist": "Argovia",
+      "album": "Primal Repetition",
+      "year": 2026,
+      "source": "TPM #10",
+      "why": "Smooth grooving prog rock, instantly likeable"
+    },
+    {
+      "artist": "The Emerald Dawn",
+      "album": "The Land, the Sea, the Air Vol. II",
+      "year": 2026,
+      "source": "TPM #9",
+      "why": "Retro prog, ethereal + fiery grooves, UK"
+    },
+    {
+      "artist": "Exploring Birdsong",
+      "album": "Every House We Built",
+      "year": 2026,
+      "source": "TPM #14",
+      "why": "Keys/vocal forward quirky prog, debut full-length"
+    },
+    {
+      "artist": "The Paradox Twin",
+      "album": "A Romance of Many Dimensions",
+      "year": 2026,
+      "source": "TPM #17",
+      "why": "UK concept prog, new vocalist"
+    },
+    {
+      "artist": "Kolm",
+      "album": "Yugen",
+      "year": 2026,
+      "source": "TPM #18",
+      "why": "Complex psychedelic prog"
+    },
+    {
+      "artist": "We Stood Like Kings",
+      "album": "Pinocchio",
+      "year": 2026,
+      "source": "TPM #22",
+      "why": "Instrumental post-rock/prog w/ piano, Belgium"
+    },
+    {
+      "artist": "Plantoid",
+      "album": "Flare",
+      "year": 2026,
+      "source": "TPM #24",
+      "why": "Prog + math rock + fusion + shoegaze — jazz-adjacent"
+    },
+    {
+      "artist": "Nordic Giants",
+      "album": "Under Celestial Alignments",
+      "year": 2026,
+      "source": "TPM #26",
+      "why": "Keys/horns/drums cinematic"
+    },
+    {
+      "artist": "Diatom",
+      "album": "Low Light",
+      "year": 2026,
+      "source": "TPM #27",
+      "why": "Polish dark prog"
+    },
+    {
+      "artist": "inner:i",
+      "album": "Lavender",
+      "year": 2026,
+      "source": "TPM #33",
+      "why": "Grungy dark prog, 'going places'"
+    },
+    {
+      "artist": "Lynx",
+      "album": "Trinity of Suns",
+      "year": 2026,
+      "source": "TPM #32",
+      "why": "70s-inspired prog/classic rock"
+    },
+    {
+      "artist": "Lost in Psalms",
+      "album": "End of a Kalpa",
+      "year": 2026,
+      "source": "TPM #40",
+      "why": "Costa Rica prog metal debut, cosmic"
+    },
+    {
+      "artist": "EBB",
+      "album": "The Mirror",
+      "year": 2026,
+      "source": "loudersound review",
+      "why": "Scottish collective, 'profile is exploding'"
+    },
+    {
+      "artist": "Long Earth",
+      "album": "Towards The Sky",
+      "year": 2026,
+      "source": "progrockjournal",
+      "why": "Glasgow prog, 4th album, Bakeneko label"
+    },
+    {
+      "artist": "Slift",
+      "album": "Fantasia",
+      "year": 2026,
+      "source": "loudersound review",
+      "why": "French space/psych 'dizzying masterpiece'"
+    },
+    {
+      "artist": "Brass Camel",
+      "album": "Brass Camel (2026 S/T)",
+      "year": 2026,
+      "source": "Progarchy",
+      "why": "Funk-prog, Canadian"
+    },
+    {
+      "artist": "Sans Froid",
+      "album": "Back into the Womb",
+      "year": 2026,
+      "source": "Progressive Subway",
+      "why": "UK art prog, Bent Knee/KC adjacent"
+    },
+    {
+      "artist": "Dimhav",
+      "album": "TBD",
+      "year": 2026,
+      "source": "Progspace W22",
+      "why": "Progspace highlight"
+    },
+    {
+      "artist": "Shwesmo",
+      "album": "TBD",
+      "year": 2026,
+      "source": "Progspace W22",
+      "why": "Progspace highlight, djent/experimental"
+    },
+    {
+      "artist": "Lufeh",
+      "album": "TBD",
+      "year": 2026,
+      "source": "Progspace W22",
+      "why": "Brazilian/US prog metal, BTS 'The Path of Peace' era"
+    },
+    {
+      "artist": "I Built the Sky",
+      "album": "TBD",
+      "year": 2026,
+      "source": "Progspace W22",
+      "why": "Australian instrumental prog"
+    },
+    {
+      "artist": "Echoes and Signals",
+      "album": "TBD",
+      "year": 2026,
+      "source": "Progspace W22",
+      "why": "Russian prog"
+    },
+    {
+      "artist": "Project Nayuta",
+      "album": "Uniomisty",
+      "year": 2026,
+      "source": "TPA",
+      "why": "Japanese prog, 90-min concept, jaw-dropping tech"
+    },
+    {
+      "artist": "Major Parkinson",
+      "album": "Valesa Chapter II: Viva the Apocalypse",
+      "year": 2026,
+      "source": "Treble/NathanOnShuffle",
+      "why": "Norwegian eclectic 'pronk'"
+    }
+  ],
+  "jazz_fusion_candidates": [
+    {
+      "artist": "Mike Murray",
+      "album": "Convergence",
+      "year": 2026,
+      "source": "Progressive Subway",
+      "why": "Jazz fusion + prog, Canada, Snarky Puppy/Sungazer adjacent"
+    },
+    {
+      "artist": "Last Scene Alive",
+      "album": "World Class Pep Talk",
+      "year": 2026,
+      "source": "Arctic Drones",
+      "why": "Prog jazz fusion / jazztronica, US"
+    },
+    {
+      "artist": "PAON",
+      "album": "Philosophie du Soi",
+      "year": 2026,
+      "source": "AOTY user #1 jazz fusion",
+      "why": "Art pop / jazz fusion, French"
+    },
+    {
+      "artist": "Knats",
+      "album": "A Great Day in Newcastle",
+      "year": 2026,
+      "source": "AOTY user #3",
+      "why": "UK jazz-rock/jazz poetry"
+    },
+    {
+      "artist": "Bruno Pernadas",
+      "album": "unlikely, maybe",
+      "year": 2026,
+      "source": "AOTY",
+      "why": "Portuguese jazz fusion / neo-psychedelia"
+    },
+    {
+      "artist": "Orbital Ensemble",
+      "album": "Continua",
+      "year": 2026,
+      "source": "Backseat Mafia 89/100",
+      "why": "Rock/jazz/nu-samba fusion"
+    },
+    {
+      "artist": "Janel Leppin",
+      "album": "Ensemble Volcanic Ash: To March Is To Love",
+      "year": 2026,
+      "source": "FB jazz roundups",
+      "why": "Modern jazz, cellist"
+    },
+    {
+      "artist": "Spectrum Orchestrum",
+      "album": "Noziroh",
+      "year": 2026,
+      "source": "FB jazz roundups",
+      "why": "Jazz+prog, 12-min epics"
+    },
+    {
+      "artist": "Luz de Riada",
+      "album": "Rizoma",
+      "year": 2026,
+      "source": "FB jazz roundups",
+      "why": "Mexican avant/RIO"
+    },
+    {
+      "artist": "Beat Love Oracle",
+      "album": "Radical Risk",
+      "year": 2026,
+      "source": "FB jazz roundups",
+      "why": "Avant fusion"
+    }
+  ],
+  "exclusions": [
+    "Muse",
+    "Devin Townsend",
+    "Karnivool",
+    "Puscifer",
+    "Evergrey",
+    "Big Big Train",
+    "Ulver",
+    "Mono",
+    "Draconian",
+    "A.A. Williams",
+    "Einar Solberg",
+    "Lunatic Soul",
+    "Soen",
+    "Airbag",
+    "Nightwish",
+    "Tool",
+    "Dream Theater",
+    "Slift? (keep — still under 100k listeners)"
+  ]
+}

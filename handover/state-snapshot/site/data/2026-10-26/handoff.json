@@ -1,0 +1,77 @@
+{
+ "schema": "prog-discovery/handoff/v1",
+ "date": "2026-10-26",
+ "week": 12,
+ "playlist_id": "19Yk1hKhy9BuDYeKyNW6Fb",
+ "playlist_url": "https://open.spotify.com/playlist/19Yk1hKhy9BuDYeKyNW6Fb",
+ "track_count": 38,
+ "scene": "Lead Bass",
+ "scene_mode": "moment",
+ "lane_counts": {
+  "scene": 5,
+  "archive": 2,
+  "core-prog": 13,
+  "jazz-fusion": 7,
+  "fringe": 11
+ },
+ "source_counts": {
+  "RareNoise": 2,
+  "MoonJune": 2,
+  "Wikipedia": 2,
+  "TOTW": 2,
+  "PRJ": 10,
+  "ProgReport": 3,
+  "Subway": 3,
+  "Jazzword": 5,
+  "TPM": 4,
+  "ACL": 4,
+  "TonyLevin.com": 1
+ },
+ "tag_counts": {
+  "touch-guitar": 1,
+  "bass-led": 2,
+  "fretless-bass": 1,
+  "new-wave-prog": 1,
+  "jazz-fusion": 1,
+  "prog-metal": 3,
+  "art-rock": 2,
+  "psych-prog": 1,
+  "djent": 1,
+  "post-metal": 2,
+  "melodic-prog": 1,
+  "crossover-prog": 2,
+  "folk-prog": 1,
+  "modern-jazz": 4,
+  "fusion": 1,
+  "post-rock": 1,
+  "tropical-prog": 1,
+  "math-rock": 1,
+  "cello-prog": 1,
+  "space-prog": 1,
+  "experimental": 1,
+  "modern-composition": 1,
+  "avant-metal": 1,
+  "symphonic-prog": 1,
+  "art-pop": 1,
+  "post-bop": 1,
+  "stoner-rock": 1,
+  "heavy-psych": 1,
+  "stick": 1
+ },
+ "effective_preferences": {
+  "source": "user-entered preferences.json \u2014 never Spotify listening history",
+  "include": [],
+  "exclude": [],
+  "boost": [],
+  "counts": {
+   "include": 0,
+   "exclude": 0,
+   "boost": 0
+  }
+ },
+ "site_url": "https://music.hively.dev/2026-10-26/",
+ "qa": {
+  "exit": 0,
+  "ran_at": "2026-10-26T20:00:21+00:00"
+ }
+}

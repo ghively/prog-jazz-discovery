@@ -1,0 +1,696 @@
+{
+ "name": "Prog & Jazz Discovery — 2026-10-19 · Paris 1970",
+ "description": "Week 11 · featured scene: Paris 1970. Editorial discovery — core prog &#x2F; jazz-fusion &#x2F; fringe lanes.",
+ "images": [
+  {
+   "url": "https://i.scdn.co/image/ab67616d0000b273e2b5ce76fbc47f4f00a1c628"
+  }
+ ],
+ "total": 40,
+ "tracks": [
+  {
+   "uri": "spotify:track:0ArLyyBD9Swge5yPiNzNEx",
+   "name": "Kobaïa",
+   "artist": "Magma",
+   "artists": [
+    "Magma"
+   ],
+   "album": "Kobaïa",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273e2b5ce76fbc47f4f00a1c628",
+   "release_date": "1970-01-01",
+   "duration_ms": 608813,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0ArLyyBD9Swge5yPiNzNEx",
+   "lane": "archive",
+   "tag": "zeuhl",
+   "source": "Wikipedia"
+  },
+  {
+   "uri": "spotify:track:5Je9kJhkbpYMzMji0OdoGY",
+   "name": "Incipit Tragaedia",
+   "artist": "Shub Niggurath",
+   "artists": [
+    "Shub Niggurath"
+   ],
+   "album": "Les Morts Vont Vite",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273cab0951b196f6bf45651bf16",
+   "release_date": "2009-12-10",
+   "duration_ms": 946266,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5Je9kJhkbpYMzMji0OdoGY",
+   "lane": "archive",
+   "tag": "rock in opposition",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:3QmVIx9zL3fOmMkcwfgUNi",
+   "name": "Mimi",
+   "artist": "Etron Fou Leloublan",
+   "artists": [
+    "Etron Fou Leloublan"
+   ],
+   "album": "Les poumons gonflés",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273d634949f1f1c1307e7b5e191",
+   "release_date": "1982",
+   "duration_ms": 179293,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3QmVIx9zL3fOmMkcwfgUNi",
+   "lane": "archive",
+   "tag": "rock in opposition",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:66rfysnD03uqdSJRQgtwTF",
+   "name": "Joyl",
+   "artist": "Zao",
+   "artists": [
+    "Zao"
+   ],
+   "album": "Shekina",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273829393d9137f1b15ed126dd8",
+   "release_date": "1975",
+   "duration_ms": 234160,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/66rfysnD03uqdSJRQgtwTF",
+   "lane": "archive",
+   "tag": "zeuhl",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:3elIkBzbWu7K5SSAJz5q5x",
+   "name": "Booldemug",
+   "artist": "Weidorje",
+   "artists": [
+    "Weidorje"
+   ],
+   "album": "Weidorje",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2733cb39266a8fe43a4ce0deca6",
+   "release_date": "2009-12-12",
+   "duration_ms": 430173,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3elIkBzbWu7K5SSAJz5q5x",
+   "lane": "archive",
+   "tag": "zeuhl-fusion",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:3pbd7PVrdt48P38WXFq1pX",
+   "name": "Sortie 134, pt. 2",
+   "artist": "Art Zoyd",
+   "artists": [
+    "Art Zoyd"
+   ],
+   "album": "Le mariage du ciel et de l'enfer (Musique du ballet de Roland Petit 1985)",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273647f1b93a23b0b51150ade0c",
+   "release_date": "1985",
+   "duration_ms": 222946,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3pbd7PVrdt48P38WXFq1pX",
+   "lane": "archive",
+   "tag": "chamber-rock",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:2ZLVx0z10QCtONN9OZHDIO",
+   "name": "Virgin Swedish Blues",
+   "artist": "Heldon",
+   "artists": [
+    "Heldon"
+   ],
+   "album": "It's Always Rock 'n' Roll (Heldon III)",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273fe8b0e93335fb9de2938e750",
+   "release_date": "2018-06-22",
+   "duration_ms": 450106,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2ZLVx0z10QCtONN9OZHDIO",
+   "lane": "archive",
+   "tag": "electronique",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:78eRemCR0KSDSCQza0E0CP",
+   "name": "1st Mouvement",
+   "artist": "Cyrille Verdeaux",
+   "artists": [
+    "Cyrille Verdeaux"
+   ],
+   "album": "Clearlight Symphony",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2736be9754fd7cbe653f1a93191",
+   "release_date": "1975",
+   "duration_ms": 1229666,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/78eRemCR0KSDSCQza0E0CP",
+   "lane": "archive",
+   "tag": "prog",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:3YxyPZWWJ4ked0PFaGrnzH",
+   "name": "Den första vilan",
+   "artist": "Khadavra",
+   "artists": [
+    "Khadavra"
+   ],
+   "album": "A True Image of the Infinite Mind",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2736050ed61895c10a523040354",
+   "release_date": "2014-10-02",
+   "duration_ms": 274030,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3YxyPZWWJ4ked0PFaGrnzH",
+   "lane": "archive",
+   "tag": "space rock",
+   "source": "PRJ"
+  },
+  {
+   "uri": "spotify:track:3r1jp7hDprNe7ct9RCdtOO",
+   "name": "Nivraym",
+   "artist": "Koenjihyakkei",
+   "artists": [
+    "Koenjihyakkei"
+   ],
+   "album": "Nivraym",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273938b7c2912bfe3b1cf12d088",
+   "release_date": "2009-04-14",
+   "duration_ms": 339800,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3r1jp7hDprNe7ct9RCdtOO",
+   "lane": "scene",
+   "tag": "zeuhl",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:0gOaJ646z6OJv4lLDpjfDt",
+   "name": "Mata Zyklek",
+   "artist": "Angine de Poitrine",
+   "artists": [
+    "Angine de Poitrine"
+   ],
+   "album": "Vol.II",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2734821b77fd92093513d7634b5",
+   "release_date": "2026-04-03",
+   "duration_ms": 369863,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0gOaJ646z6OJv4lLDpjfDt",
+   "lane": "scene",
+   "tag": "zeuhl",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:6z4AndgBQ35NlCb7mDs0sz",
+   "name": "Twisted Stems: The Heliotrope",
+   "artist": "Guapo",
+   "artists": [
+    "Guapo"
+   ],
+   "album": "Elixirs",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27317139e446947ba9215fc65f4",
+   "release_date": "2008-02-26",
+   "duration_ms": 452560,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6z4AndgBQ35NlCb7mDs0sz",
+   "lane": "scene",
+   "tag": "psych-prog",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:5WTRQQ7wpSZ38vO9iRvzaH",
+   "name": "Smile",
+   "artist": "Cheer-Accident",
+   "artists": [
+    "Cheer-Accident"
+   ],
+   "album": "Introducing Lemon",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2735e6147fa04e4cd68f363c073",
+   "release_date": "2007-08-15",
+   "duration_ms": 301613,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5WTRQQ7wpSZ38vO9iRvzaH",
+   "lane": "scene",
+   "tag": "avant-rock",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:6yo9OMjChkQbsdPP0vpnmk",
+   "name": "Eina",
+   "artist": "Toundra",
+   "artists": [
+    "Toundra"
+   ],
+   "album": "Siete",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273eb27ac857019e01334c55fc7",
+   "release_date": "2026-10-09",
+   "duration_ms": 428564,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6yo9OMjChkQbsdPP0vpnmk",
+   "lane": "scene",
+   "tag": "instrumental post-rock",
+   "source": "PRJ"
+  },
+  {
+   "uri": "spotify:track:3bok7IaX8Kf0ofNfzMNgvB",
+   "name": "Pedestal",
+   "artist": "Boss Keloid",
+   "artists": [
+    "Boss Keloid"
+   ],
+   "album": "Pedestal",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273e6d791f3f8102a692fcf50c4",
+   "release_date": "2026-10-06",
+   "duration_ms": 463393,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3bok7IaX8Kf0ofNfzMNgvB",
+   "lane": "core-prog",
+   "tag": "heavy-prog",
+   "source": "TOTW"
+  },
+  {
+   "uri": "spotify:track:21KSV3p4lENuzUNSBVgVrE",
+   "name": "Terrifying Angels",
+   "artist": "Pure Reason Revolution",
+   "artists": [
+    "Pure Reason Revolution",
+    "Annicke Shireen"
+   ],
+   "album": "Terrifying Angels",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2731419710359ec8f74dde30527",
+   "release_date": "2026-09-25",
+   "duration_ms": 746194,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/21KSV3p4lENuzUNSBVgVrE",
+   "lane": "core-prog",
+   "tag": "prog",
+   "source": "TPA"
+  },
+  {
+   "uri": "spotify:track:2ns0HPsoqZebb2OGPgoyWz",
+   "name": "Scattering Like Flies",
+   "artist": "The Pineapple Thief",
+   "artists": [
+    "The Pineapple Thief"
+   ],
+   "album": "Far and Wide",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273a1f8aa601b58eb18793f5f07",
+   "release_date": "2026-10-09",
+   "duration_ms": 396743,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2ns0HPsoqZebb2OGPgoyWz",
+   "lane": "core-prog",
+   "tag": "prog",
+   "source": "TPA"
+  },
+  {
+   "uri": "spotify:track:46Rap7SUIuUJ1MpKnDD8n6",
+   "name": "Star Trek",
+   "artist": "Michel St-Pere",
+   "artists": [
+    "Michel St-Pere"
+   ],
+   "album": "Like Father Like Son",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2737fd9188c88e82464907b2d9d",
+   "release_date": "2026-10-15",
+   "duration_ms": 80784,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/46Rap7SUIuUJ1MpKnDD8n6",
+   "lane": "core-prog",
+   "tag": "prog",
+   "source": "TPA"
+  },
+  {
+   "uri": "spotify:track:23AJmWdEKV4wCCtgeHYWL2",
+   "name": "Xenolith",
+   "artist": "Motorik Road Trip",
+   "artists": [
+    "Motorik Road Trip"
+   ],
+   "album": "Xenolith",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273243f4fb2aa3d00eac918fd01",
+   "release_date": "2026-10-15",
+   "duration_ms": 315466,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/23AJmWdEKV4wCCtgeHYWL2",
+   "lane": "fringe",
+   "tag": "heavy psych",
+   "source": "PRJ"
+  },
+  {
+   "uri": "spotify:track:3onB18NlG7aRIArsPQYOt2",
+   "name": "Blessings in Silk, Saffron, and Naran-Ji",
+   "artist": "Kraanerg",
+   "artists": [
+    "Kraanerg"
+   ],
+   "album": "Aria for Labellum Tongues",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273d00948c68ce821c0edd45312",
+   "release_date": "2026-09-04",
+   "duration_ms": 675639,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3onB18NlG7aRIArsPQYOt2",
+   "lane": "fringe",
+   "tag": "avant-rock",
+   "source": "TPA"
+  },
+  {
+   "uri": "spotify:track:4kXiknBT3mTfJal2uAXpi6",
+   "name": "Og mánin græt / And The Moon Cried",
+   "artist": "Eivør",
+   "artists": [
+    "Eivør"
+   ],
+   "album": "Tungl",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273838b36167cf8669e386aa099",
+   "release_date": "2026-10-16",
+   "duration_ms": 263040,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4kXiknBT3mTfJal2uAXpi6",
+   "lane": "wildcard",
+   "tag": "art-pop",
+   "source": "TPA"
+  },
+  {
+   "uri": "spotify:track:1ymbpzCx4oQeV4kiiA0HQ3",
+   "name": "Ambrosia and Lamb’s Blood",
+   "artist": "Shabti",
+   "artists": [
+    "Shabti"
+   ],
+   "album": "Haze, Cacophony, and White Light",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273bb0090f4278a2e6df57a29ff",
+   "release_date": "2026-08-21",
+   "duration_ms": 314505,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1ymbpzCx4oQeV4kiiA0HQ3",
+   "lane": "core-prog",
+   "tag": "psych-prog",
+   "source": "Subway"
+  },
+  {
+   "uri": "spotify:track:6UOyEYQqZDNUWeqThGbKEe",
+   "name": "The Experience of Nonexistence",
+   "artist": "Glorious 70mm",
+   "artists": [
+    "Glorious 70mm"
+   ],
+   "album": "Death Is for Mortals No Longer an Evil, But a Blessing",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2730dc8e2ba47b529c569fa2c6d",
+   "release_date": "2026-09-04",
+   "duration_ms": 457500,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6UOyEYQqZDNUWeqThGbKEe",
+   "lane": "fringe",
+   "tag": "post-rock",
+   "source": "postrock"
+  },
+  {
+   "uri": "spotify:track:2BaYxqJq7LHi5VY39MqL9R",
+   "name": "Ghost Bridge",
+   "artist": "Hour",
+   "artists": [
+    "Hour"
+   ],
+   "album": "Ghost Bridge",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273f65bc828123b1282f19bf93b",
+   "release_date": "2026-08-12",
+   "duration_ms": 564554,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2BaYxqJq7LHi5VY39MqL9R",
+   "lane": "fringe",
+   "tag": "chamber-rock",
+   "source": "postrock"
+  },
+  {
+   "uri": "spotify:track:4t73fHqNZO4Jqwc7XR8IFa",
+   "name": "The Tower",
+   "artist": "Motorpsycho",
+   "artists": [
+    "Motorpsycho"
+   ],
+   "album": "The Tower",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2731616535b9e7440a5b6b47e6b",
+   "release_date": "2017-09-08",
+   "duration_ms": 521700,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4t73fHqNZO4Jqwc7XR8IFa",
+   "lane": "fringe",
+   "tag": "psych prog",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:0lcGffsOsJCqWrEHAK86if",
+   "name": "Tryptique I (a)",
+   "artist": "Setna",
+   "artists": [
+    "Setna"
+   ],
+   "album": "Guerison",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27340653815d12aee8a0312e0ca",
+   "release_date": "2014-01-01",
+   "duration_ms": 148925,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0lcGffsOsJCqWrEHAK86if",
+   "lane": "scene",
+   "tag": "avant-prog",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:0QuJ68ZJzM5V0OhEd9v8ID",
+   "name": "L'Océan",
+   "artist": "Atoll",
+   "artists": [
+    "Atoll"
+   ],
+   "album": "L'Océan",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273b8d5b514c06011a3b11ff194",
+   "release_date": "2009-12-09",
+   "duration_ms": 232653,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0QuJ68ZJzM5V0OhEd9v8ID",
+   "lane": "archive",
+   "tag": "symphonic prog",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:1EGgctzNmX9W9qDOXRn29Z",
+   "name": "Dense",
+   "artist": "Univers Zero",
+   "artists": [
+    "Univers Zero"
+   ],
+   "album": "Ceux du dehors",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273775aa26768e5b207e4624543",
+   "release_date": "2014-09-26",
+   "duration_ms": 746893,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1EGgctzNmX9W9qDOXRn29Z",
+   "lane": "archive",
+   "tag": "chamber-rock",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:0umnvVqcgr5bo97zkxcXZO",
+   "name": "Télé Bonus",
+   "artist": "Albert Marcoeur",
+   "artists": [
+    "Albert Marcoeur"
+   ],
+   "album": "Chansons Jamais Entendues À La Radio",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273aa443d2017dc14b6868660ef",
+   "release_date": "2010-04-28",
+   "duration_ms": 297426,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0umnvVqcgr5bo97zkxcXZO",
+   "lane": "archive",
+   "tag": "avant-pop",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:7qCw7FNkdhjssKOHuXQFY1",
+   "name": "Stepping Through Time",
+   "artist": "Happy the Man",
+   "artists": [
+    "Happy the Man"
+   ],
+   "album": "The Muse Awakens",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273091870cde90a4460329d6b05",
+   "release_date": "2018-05-05",
+   "duration_ms": 391813,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7qCw7FNkdhjssKOHuXQFY1",
+   "lane": "jazz-fusion",
+   "tag": "prog fusion",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:7zk4OwcJfTB7IZFrXX5erM",
+   "name": "Epilogue",
+   "artist": "Karcius",
+   "artists": [
+    "Karcius"
+   ],
+   "album": "Kaleidoscope",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2735953c6684d0b6910464d0794",
+   "release_date": "2006-06-13",
+   "duration_ms": 395240,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7zk4OwcJfTB7IZFrXX5erM",
+   "lane": "jazz-fusion",
+   "tag": "prog fusion",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:2H7Yt0dXV1StfFbWKlFxzz",
+   "name": "Death Kit Train",
+   "artist": "Cul De Sac",
+   "artists": [
+    "Cul De Sac"
+   ],
+   "album": "ECIM",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2735ec4be897188b37fdf40abe6",
+   "release_date": "2006-10-10",
+   "duration_ms": 413133,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2H7Yt0dXV1StfFbWKlFxzz",
+   "lane": "fringe",
+   "tag": "experimental rock",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:5XuIUvhR7IUJPNGPxq6a06",
+   "name": "Venin",
+   "artist": "Miriodor",
+   "artists": [
+    "Miriodor"
+   ],
+   "album": "Venin",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2734af19349a4c67675bb1da33c",
+   "release_date": "2017-06-02",
+   "duration_ms": 273573,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5XuIUvhR7IUJPNGPxq6a06",
+   "lane": "scene",
+   "tag": "chamber-prog",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:4iNCuJprpaDv5NO8SGeICO",
+   "name": "Diana",
+   "artist": "Comus",
+   "artists": [
+    "Comus"
+   ],
+   "album": "First Utterance",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273ec3450deeea1a43afc6c0c2c",
+   "release_date": "1971-01-01",
+   "duration_ms": 274333,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4iNCuJprpaDv5NO8SGeICO",
+   "lane": "archive",
+   "tag": "acid folk",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:1aU3kIcwLpxKEXgN83Zc6s",
+   "name": "El Cortejo de un Día Amarillo: Danza de las Atlántides / Locomotora Blues",
+   "artist": "Bubu",
+   "artists": [
+    "Bubu"
+   ],
+   "album": "Anabelas",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27395000d6f901f8d62c67afc79",
+   "release_date": "1978-03-21",
+   "duration_ms": 1164560,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1aU3kIcwLpxKEXgN83Zc6s",
+   "lane": "archive",
+   "tag": "avant-prog",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:35ugg6wHIHfaWxGhBK8vwr",
+   "name": "Dear Lord, No Deal",
+   "artist": "Knifeworld",
+   "artists": [
+    "Knifeworld"
+   ],
+   "album": "Dear Lord No Deal",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273e448ec23af57f117905ea73f",
+   "release_date": "2011-07-04",
+   "duration_ms": 136394,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/35ugg6wHIHfaWxGhBK8vwr",
+   "lane": "core-prog",
+   "tag": "art-rock",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:7Mgckzhenv8nOmZdBd4Qpj",
+   "name": "Imperial Winter White",
+   "artist": "Wobbler",
+   "artists": [
+    "Wobbler"
+   ],
+   "album": "Afterglow",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2731e6fa723052517565c71b312",
+   "release_date": "2009-03-30",
+   "duration_ms": 902420,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7Mgckzhenv8nOmZdBd4Qpj",
+   "lane": "core-prog",
+   "tag": "symphonic prog",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:0tOpQYnBpmDme89E2G62gl",
+   "name": "Sounds That I Hear",
+   "artist": "Airbag",
+   "artists": [
+    "Airbag"
+   ],
+   "album": "Identity",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273f4dded729907cdbff655201f",
+   "release_date": "2009-04-27",
+   "duration_ms": 449560,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0tOpQYnBpmDme89E2G62gl",
+   "lane": "core-prog",
+   "tag": "atmospheric prog",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:6F8EtuYOjD64vcA2Jawu2I",
+   "name": "Opal",
+   "artist": "Julian Lage",
+   "artists": [
+    "Julian Lage",
+    "John Medeski",
+    "Jorge Roeder",
+    "Kenny Wollesen"
+   ],
+   "album": "Scenes From Above",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27308bd7602c9ed1843110c3317",
+   "release_date": "2026-01-23",
+   "duration_ms": 249573,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6F8EtuYOjD64vcA2Jawu2I",
+   "lane": "jazz-fusion",
+   "tag": "modern fusion",
+   "source": "editorial"
+  },
+  {
+   "uri": "spotify:track:6rQWK4X3jeiNlMDgSoewY5",
+   "name": "Taklamakan",
+   "artist": "Splink",
+   "artists": [
+    "Splink"
+   ],
+   "album": "Taklamakan (Narrated Version)",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273318012902bf7e0468fdffaaf",
+   "release_date": "2026-08-31",
+   "duration_ms": 381375,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6rQWK4X3jeiNlMDgSoewY5",
+   "lane": "fringe",
+   "tag": "avant-prog",
+   "source": "editorial"
+  }
+ ]
+}

@@ -1,0 +1,378 @@
+{
+ "week": 6,
+ "date": "2026-09-17",
+ "scene": "Middle East",
+ "scene_mode": "living",
+ "scene_reason": "Living scene: the active Israeli prog/jazz axis now — Uriel Herman, Sefi Zisling, Rejoicer, Or Kantor, Itamar Borochov, Omri Mor, Eli Levin (2023-2026 releases) — with Middle-East jazz context (Yazz Ahmed, Ibrahim Maalouf, Mulatu's Ethio-jazz root). One root (Herman 'Fantasy', 2023) anchors the living line.",
+ "scene_angle": "What the Israeli/Middle-East axis is pressing now: modal jazz, quarter-tone trumpet, spiritual roots — plus this week's core prog, jazz-fusion and fringe harvest.",
+ "playlist_id": "1dJL6HghK6Tq8fGZa5ZOno",
+ "playlist_url": "https://open.spotify.com/playlist/1dJL6HghK6Tq8fGZa5ZOno",
+ "playlist_title": "Prog & Jazz Discovery — 2026-09-17 · Middle East",
+ "editor_note": "Sixth edition: fresh harvest from Prog Rock Journal, The Progressive Subway, Arctic Drones, A Closer Listen, EARMILK, Jazzwise, All About Jazz and more, spotlighting the living Israeli/Middle-East prog-jazz axis. The 2026-09-16 Latin America draft was discarded after a Week-4 overlap contamination; this edition is a clean rebuild.",
+ "sources": {
+  "ProgRockJournal": {
+   "name": "Prog Rock Journal — new music",
+   "outlet": "progrockjournal.com",
+   "url": "https://progrockjournal.com/",
+   "note": "harvested for the 2026-09-17 edition"
+  },
+  "Subway": {
+   "name": "The Progressive Subway — reviews",
+   "outlet": "theprogressivesubway.com",
+   "url": "https://www.theprogressivesubway.com/",
+   "note": "harvested for the 2026-09-17 edition"
+  },
+  "ArcticDrones": {
+   "name": "Arctic Drones — reviews",
+   "outlet": "arcticdrones.com",
+   "url": "https://arcticdrones.com/",
+   "note": "harvested for the 2026-09-17 edition"
+  },
+  "ACL": {
+   "name": "A Closer Listen",
+   "outlet": "acloserlisten.com",
+   "url": "https://acloserlisten.com/",
+   "note": "harvested for the 2026-09-17 edition"
+  },
+  "EARMILK": {
+   "name": "EARMILK — music news",
+   "outlet": "earmilk.com",
+   "url": "https://www.earmilk.com/",
+   "note": "harvested for the 2026-09-17 edition"
+  },
+  "Jazzwise": {
+   "name": "Jazzwise — news & video of the day",
+   "outlet": "jazzwise.com",
+   "url": "https://www.jazzwise.com/",
+   "note": "harvested for the 2026-09-17 edition"
+  },
+  "AllAboutJazz": {
+   "name": "All About Jazz — news",
+   "outlet": "allaboutjazz.com",
+   "url": "https://www.allaboutjazz.com/",
+   "note": "harvested for the 2026-09-17 edition"
+  },
+  "Bandcamp": {
+   "name": "Bandcamp — artist pages",
+   "outlet": "bandcamp.com",
+   "url": "https://bandcamp.com/",
+   "note": "harvested for the 2026-09-17 edition"
+  },
+  "JazzTimes": {
+   "name": "JazzTimes — news",
+   "outlet": "jazztimes.com",
+   "url": "https://jazztimes.com/",
+   "note": "harvested for the 2026-09-17 edition"
+  },
+  "Progspace": {
+   "name": "The Progspace — album releases",
+   "outlet": "theprogspace.com",
+   "url": "https://theprogspace.com/album_releases/",
+   "note": "harvested for the 2026-09-17 edition"
+  },
+  "TheProgReport": {
+   "name": "The Prog Report",
+   "outlet": "progreport.com",
+   "url": "https://progreport.com/",
+   "note": "harvested for the 2026-09-17 edition"
+  },
+  "postrock": {
+   "name": "r/postrock weekly thread",
+   "outlet": "reddit.com/r/postrock",
+   "url": "https://www.reddit.com/r/postrock/",
+   "note": "harvested for the 2026-09-17 edition"
+  }
+ },
+ "blurbs": {
+  "spotify:track:0a7Oeh4He5d4KN6LAeK98U": {
+   "src": "ProgRockJournal",
+   "text": "Crystal Throne — Electrical Savior, harvested from ProgRockJournal (prog-metal, core-prog lane)."
+  },
+  "spotify:track:1nGrG9RRzLNgOD3iaCgVIU": {
+   "src": "ArcticDrones",
+   "text": "TO DIE ON ICE — BACCANALE, harvested from ArcticDrones (avant-prog, jazz-fusion lane)."
+  },
+  "spotify:track:7ufC5gSxPz7oSm6QsAoDvI": {
+   "src": "ProgRockJournal",
+   "text": "End Of Abyss — Sound of Soul - Single Edit, harvested from ProgRockJournal (prog-metal, core-prog lane)."
+  },
+  "spotify:track:75IuJ5mhcPjKzMcrwCwuVY": {
+   "src": "Progspace",
+   "text": "Temple Fang — Harvest Angel, harvested from Progspace (stoner-rock, core-prog lane)."
+  },
+  "spotify:track:71PYAprySf99uUnYmUfr3T": {
+   "src": "ProgRockJournal",
+   "text": "Luiz Toffoli — Shadows of a Man, harvested from ProgRockJournal (horror-prog, wildcard lane)."
+  },
+  "spotify:track:0tEy3eFIbZoixosoNyFeXV": {
+   "src": "ProgRockJournal",
+   "text": "Seed — Deluded, harvested from ProgRockJournal (classic-prog, core-prog lane)."
+  },
+  "spotify:track:1GtLXnvdBqvhCIZMTjg1mz": {
+   "src": "ProgRockJournal",
+   "text": "Team Dokus — On the Way Down - Alt., harvested from ProgRockJournal (archival-prog, archive lane)."
+  },
+  "spotify:track:7vwYb1PAQWgMjj0nuHdTJf": {
+   "src": "ProgRockJournal",
+   "text": "Dunes — Velvet, harvested from ProgRockJournal (stoner-prog, core-prog lane)."
+  },
+  "spotify:track:5elfbMw1duZUaXwrTwGJO8": {
+   "src": "Jazzwise",
+   "text": "Scene root: Herman's 'Fantasy' (Different Eyes, 2023) — the Israeli pianist whose Jazzwise 'Video of the Day' moment anchored this edition's living scene."
+  },
+  "spotify:track:2RYWPwWOUQ1MpfSmnFeVwY": {
+   "src": "Jazzwise",
+   "text": "'Nigun' (2026) — Brooklyn-based Israeli trumpeter turning Hasidic melody into spiritual jazz."
+  },
+  "spotify:track:4fPUc97yDXTYcA9qnJuDh7": {
+   "src": "TheProgReport",
+   "text": "Marbin — Israeli Jazz, harvested from TheProgReport (prog-jazz, wildcard lane)."
+  },
+  "spotify:track:080D9CKASKmJx8dvgrkXYW": {
+   "src": "JazzTimes",
+   "text": "Zisling's 'Brothers' remixed by Beno — Tel Aviv's psych-jazz trumpeter still pressing forward in 2026."
+  },
+  "spotify:track:12diTcbnK9qfb6UYwYsFww": {
+   "src": "Jazzwise",
+   "text": "'Zajal' (2024) — quarter-tone trumpet bridging Beirut and Paris."
+  },
+  "spotify:track:4VphI9dm5VEwzBpl7gC5m5": {
+   "src": "Jazzwise",
+   "text": "'Forest Bathing' from Shinrin Yoku (2026) — the 'high priestess of psychedelic Arabic jazz'."
+  },
+  "spotify:track:0y8q4NNuPRmvK5TgnCoSom": {
+   "src": "AllAboutJazz",
+   "text": "Shalosh — Once Upon a Melody, harvested from AllAboutJazz (piano-trio, jazz-fusion lane)."
+  },
+  "spotify:track:6wl7VgpiktlBajMANgBMos": {
+   "src": "AllAboutJazz",
+   "text": "Sasi Shalom — Idob, harvested from AllAboutJazz (modern-jazz, jazz-fusion lane)."
+  },
+  "spotify:track:08ZJjhxv5q4WV1BKJ5sevc": {
+   "src": "Jazzwise",
+   "text": "'Movement Twelve — Lament' from Melodies of Light — Andalusian-Moroccan color through an Israeli pianist's hands."
+  },
+  "spotify:track:5s1HCAMaeSPoIthDe5ss8y": {
+   "src": "AllAboutJazz",
+   "text": "Dan Pugach Nonet — Sleigh Ride, harvested from AllAboutJazz (large-ensemble, jazz-fusion lane)."
+  },
+  "spotify:track:3dFdLh2t0AxP9dIevv4om4": {
+   "src": "AllAboutJazz",
+   "text": "Assif Tsahar — One Cymbole, harvested from AllAboutJazz (israeli-freejazz, archive lane)."
+  },
+  "spotify:track:2SPwgQ7lyEuNs6OWioSjM2": {
+   "src": "Progspace",
+   "text": "GROS COEUR — Euphorie, harvested from Progspace (post-punk, fringe lane)."
+  },
+  "spotify:track:6n1Vuf1eaqjXKR50Ss9ElD": {
+   "src": "ArcticDrones",
+   "text": "Moon Mother — World in a Glass Jar, harvested from ArcticDrones (post-rock, fringe lane)."
+  },
+  "spotify:track:4JC6fQW44qSu2vMsoUhCDg": {
+   "src": "EARMILK",
+   "text": "Oruã — Maldição - 2016-2026, harvested from EARMILK (kraut-psych, fringe lane)."
+  },
+  "spotify:track:3ua4LXWDCwUDuj5kMVWOEL": {
+   "src": "ArcticDrones",
+   "text": "Macro/micro — De-empty, harvested from ArcticDrones (idm-postrock, fringe lane)."
+  },
+  "spotify:track:4tt42ehqWDISMVJ50OJ2Ow": {
+   "src": "Jazzwise",
+   "text": "'Hayom' (Aug 2026) — fresh from the Jerusalem jazz ecosystem."
+  },
+  "spotify:track:3cntzPV6ymDoEOC3qQA3Se": {
+   "src": "Bandcamp",
+   "text": "'A Traveling Light' from California Space Craft (2026) — the Raw Tapes don's floating keyboard jazz."
+  },
+  "spotify:track:2SCcdtlvpJunqnLnsspCeu": {
+   "src": "Bandcamp",
+   "text": "Kantor's 'Escape from Snake Island' (Snake Island, 2025) — cinematic, questing modern Israeli jazz."
+  },
+  "spotify:track:5T9FuQnjR2VMqE7g2frh8z": {
+   "src": "Bandcamp",
+   "text": "Ben Aylon — Sama Dom, harvested from Bandcamp (world-fusion, fringe lane)."
+  },
+  "spotify:track:7yeptms13BcYZULsy0bbl2": {
+   "src": "Jazzwise",
+   "text": "Asaf Sirkis — Dream, harvested from Jazzwise (jazz-drums, jazz-fusion lane)."
+  },
+  "spotify:track:7h38c40tFe2HvwTw8yzA54": {
+   "src": "Jazzwise",
+   "text": "Gerardo Nuñez — Estela, harvested from Jazzwise (flamenco-fusion, jazz-fusion lane)."
+  },
+  "spotify:track:74sGr91cCTExwCoOMGCIX4": {
+   "src": "ProgRockJournal",
+   "text": "Signal Meridian — The Last Resort, harvested from ProgRockJournal (classic-prog, core-prog lane)."
+  },
+  "spotify:track:35HOFnE9926iC18GqMiDlr": {
+   "src": "Bandcamp",
+   "text": "Spacetactular — Lumae, harvested from Bandcamp (electronic, fringe lane)."
+  },
+  "spotify:track:3kHdwhEfht1uRmcYbgTzfb": {
+   "src": "EARMILK",
+   "text": "SOFT VEIN — Living in Liminal Spaces, harvested from EARMILK (shoegaze, fringe lane)."
+  },
+  "spotify:track:41ZCsPg4tsD8cvOOYJPiON": {
+   "src": "EARMILK",
+   "text": "Buddha Boy aka Bodhi — Your Majesty, harvested from EARMILK (ambient-pop, fringe lane)."
+  },
+  "spotify:track:6nAFuB7oETh8jeyxCyZU8z": {
+   "src": "postrock",
+   "text": "Blue Lake — Routine I, harvested from postrock (modern-composition, fringe lane)."
+  }
+ },
+ "tags": {
+  "spotify:track:0a7Oeh4He5d4KN6LAeK98U": "prog-metal",
+  "spotify:track:1nGrG9RRzLNgOD3iaCgVIU": "avant-prog",
+  "spotify:track:7ufC5gSxPz7oSm6QsAoDvI": "prog-metal",
+  "spotify:track:75IuJ5mhcPjKzMcrwCwuVY": "stoner-rock",
+  "spotify:track:71PYAprySf99uUnYmUfr3T": "horror-prog",
+  "spotify:track:0tEy3eFIbZoixosoNyFeXV": "classic-prog",
+  "spotify:track:1GtLXnvdBqvhCIZMTjg1mz": "archival-prog",
+  "spotify:track:7vwYb1PAQWgMjj0nuHdTJf": "stoner-prog",
+  "spotify:track:5elfbMw1duZUaXwrTwGJO8": "israeli-jazz",
+  "spotify:track:2RYWPwWOUQ1MpfSmnFeVwY": "spiritual-jazz",
+  "spotify:track:4fPUc97yDXTYcA9qnJuDh7": "prog-jazz",
+  "spotify:track:080D9CKASKmJx8dvgrkXYW": "israeli-jazz",
+  "spotify:track:12diTcbnK9qfb6UYwYsFww": "arabic-jazz",
+  "spotify:track:4VphI9dm5VEwzBpl7gC5m5": "arabic-jazz",
+  "spotify:track:0y8q4NNuPRmvK5TgnCoSom": "piano-trio",
+  "spotify:track:6wl7VgpiktlBajMANgBMos": "modern-jazz",
+  "spotify:track:08ZJjhxv5q4WV1BKJ5sevc": "modal-jazz",
+  "spotify:track:5s1HCAMaeSPoIthDe5ss8y": "large-ensemble",
+  "spotify:track:3dFdLh2t0AxP9dIevv4om4": "israeli-freejazz",
+  "spotify:track:2SPwgQ7lyEuNs6OWioSjM2": "post-punk",
+  "spotify:track:6n1Vuf1eaqjXKR50Ss9ElD": "post-rock",
+  "spotify:track:4JC6fQW44qSu2vMsoUhCDg": "kraut-psych",
+  "spotify:track:3ua4LXWDCwUDuj5kMVWOEL": "idm-postrock",
+  "spotify:track:4tt42ehqWDISMVJ50OJ2Ow": "modern-jazz",
+  "spotify:track:3cntzPV6ymDoEOC3qQA3Se": "israeli-jazz",
+  "spotify:track:2SCcdtlvpJunqnLnsspCeu": "israeli-jazz",
+  "spotify:track:5T9FuQnjR2VMqE7g2frh8z": "world-fusion",
+  "spotify:track:7yeptms13BcYZULsy0bbl2": "jazz-drums",
+  "spotify:track:7h38c40tFe2HvwTw8yzA54": "flamenco-fusion",
+  "spotify:track:74sGr91cCTExwCoOMGCIX4": "classic-prog",
+  "spotify:track:35HOFnE9926iC18GqMiDlr": "electronic",
+  "spotify:track:3kHdwhEfht1uRmcYbgTzfb": "shoegaze",
+  "spotify:track:41ZCsPg4tsD8cvOOYJPiON": "ambient-pop",
+  "spotify:track:6nAFuB7oETh8jeyxCyZU8z": "modern-composition"
+ },
+ "lanes": {
+  "spotify:track:0a7Oeh4He5d4KN6LAeK98U": "core-prog",
+  "spotify:track:1nGrG9RRzLNgOD3iaCgVIU": "jazz-fusion",
+  "spotify:track:7ufC5gSxPz7oSm6QsAoDvI": "core-prog",
+  "spotify:track:75IuJ5mhcPjKzMcrwCwuVY": "core-prog",
+  "spotify:track:71PYAprySf99uUnYmUfr3T": "wildcard",
+  "spotify:track:0tEy3eFIbZoixosoNyFeXV": "core-prog",
+  "spotify:track:1GtLXnvdBqvhCIZMTjg1mz": "archive",
+  "spotify:track:7vwYb1PAQWgMjj0nuHdTJf": "core-prog",
+  "spotify:track:5elfbMw1duZUaXwrTwGJO8": "scene",
+  "spotify:track:2RYWPwWOUQ1MpfSmnFeVwY": "jazz-fusion",
+  "spotify:track:4fPUc97yDXTYcA9qnJuDh7": "wildcard",
+  "spotify:track:080D9CKASKmJx8dvgrkXYW": "scene",
+  "spotify:track:12diTcbnK9qfb6UYwYsFww": "jazz-fusion",
+  "spotify:track:4VphI9dm5VEwzBpl7gC5m5": "jazz-fusion",
+  "spotify:track:0y8q4NNuPRmvK5TgnCoSom": "jazz-fusion",
+  "spotify:track:6wl7VgpiktlBajMANgBMos": "jazz-fusion",
+  "spotify:track:08ZJjhxv5q4WV1BKJ5sevc": "jazz-fusion",
+  "spotify:track:5s1HCAMaeSPoIthDe5ss8y": "jazz-fusion",
+  "spotify:track:3dFdLh2t0AxP9dIevv4om4": "archive",
+  "spotify:track:2SPwgQ7lyEuNs6OWioSjM2": "fringe",
+  "spotify:track:6n1Vuf1eaqjXKR50Ss9ElD": "fringe",
+  "spotify:track:4JC6fQW44qSu2vMsoUhCDg": "fringe",
+  "spotify:track:3ua4LXWDCwUDuj5kMVWOEL": "fringe",
+  "spotify:track:4tt42ehqWDISMVJ50OJ2Ow": "jazz-fusion",
+  "spotify:track:3cntzPV6ymDoEOC3qQA3Se": "scene",
+  "spotify:track:2SCcdtlvpJunqnLnsspCeu": "scene",
+  "spotify:track:5T9FuQnjR2VMqE7g2frh8z": "fringe",
+  "spotify:track:7yeptms13BcYZULsy0bbl2": "jazz-fusion",
+  "spotify:track:7h38c40tFe2HvwTw8yzA54": "jazz-fusion",
+  "spotify:track:74sGr91cCTExwCoOMGCIX4": "core-prog",
+  "spotify:track:35HOFnE9926iC18GqMiDlr": "fringe",
+  "spotify:track:3kHdwhEfht1uRmcYbgTzfb": "fringe",
+  "spotify:track:41ZCsPg4tsD8cvOOYJPiON": "fringe",
+  "spotify:track:6nAFuB7oETh8jeyxCyZU8z": "fringe"
+ },
+ "theme": {
+  "name": "The living line: Tel Aviv to Beirut to Addis",
+  "kicker": "THE FEATURED SCENE",
+  "origin": "Tel Aviv · Jerusalem · Haifa · Paris · London — pressing now",
+  "paras": [
+   "This edition follows the Israeli/Middle-East prog-jazz axis as a living network: pianists, trumpeters and producers treating the region's modal traditions as raw material for now, not a museum wing. A 2023 root (Uriel Herman's 'Fantasy') opens the scene block, then everything else is 2023–2026 pressings: Sefi Zisling's remixed horn fuzz, Rejoicer's weightless keys, Itamar Borochov's Hasidic spiritual jazz, Omri Mor's Andalusian-inflected lament.",
+   "The line runs outward as well as inward: Yazz Ahmed's psychedelic Arabic jazz and Ibrahim Maalouf's quarter-tone trumpet carry the modal vocabulary westward, while Mulatu Astatke's 'Tezeta' reminds everyone where a scene's allowed ancestor lives. Around them, this week's harvest — Finnish prog-metal, UK stoner-prog, Messthhetics-style fusion, post-rock and ambient fringe — keeps the six lanes honest."
+  ],
+  "deep": {
+   "intro": "This is not a survey of 'Middle Eastern music'. It is a snapshot of a living network: Israeli and diaspora players, plus the Lebanese, Palestinian-diaspora and Ethiopian voices their scene keeps in conversation, all pressing records right now.",
+   "paras": [
+    "The edition opens on a 2023 root — Uriel Herman's 'Fantasy' — then steps entirely into the present. Sefi Zisling's horn fuzz returns remixed; Rejoicer floats keyboards over Raw Tapes; Or Kantor writes cinematic, questing small-group music; Itamar Borochov turns Hasidic nigunim into spiritual-jazz brass; Omri Mor brings Andalusian-Moroccan color to the piano; Eli Levin's 'Hayom' is weeks old.",
+    "The line runs outward too. Yazz Ahmed's psychedelic Arabic jazz and Ibrahim Maalouf's quarter-tone trumpet carry the modal vocabulary into London and Paris, while Mulatu's 'Tezeta' stays in the archive lane as the root everyone in this network still cites. Around the scene block, this week's core-prog, jazz-fusion and fringe harvest keeps the shelves honest."
+   ],
+   "outro": "Sixth edition. The 2026-09-16 Latin America draft was discarded after a Week-4 overlap contamination; this edition is the verified clean rebuild.",
+   "now": {
+    "bands": [
+     {
+      "name": "Uriel Herman Quartet"
+     },
+     {
+      "name": "Sefi Zisling"
+     },
+     {
+      "name": "Rejoicer"
+     },
+     {
+      "name": "Or Kantor"
+     },
+     {
+      "name": "Itamar Borochov"
+     },
+     {
+      "name": "Omri Mor"
+     },
+     {
+      "name": "Eli Levin"
+     },
+     {
+      "name": "Yazz Ahmed"
+     },
+     {
+      "name": "Ibrahim Maalouf"
+     },
+     {
+      "name": "Mulatu Astatke"
+     }
+    ],
+    "labels": [
+     {
+      "name": "Raw Tapes (Tel Aviv)"
+     },
+     {
+      "name": "Zone D Echoes (Paris)"
+     },
+     {
+      "name": "Whirlwind Recordings (London)"
+     },
+     {
+      "name": "Salaam Tapes"
+     }
+    ],
+    "cities": [
+     {
+      "name": "Tel Aviv"
+     },
+     {
+      "name": "Jerusalem"
+     },
+     {
+      "name": "London"
+     },
+     {
+      "name": "Paris"
+     },
+     {
+      "name": "Addis Ababa"
+     }
+    ]
+   }
+  }
+ }
+}

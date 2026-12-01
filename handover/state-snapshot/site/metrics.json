@@ -1,0 +1,37 @@
+{
+ "fonts_loaded": 5,
+ "font_sizes": [
+  "1.6em",
+  "3em",
+  "var(--fs-body)",
+  "var(--fs-h2)",
+  "var(--fs-h3)",
+  "var(--fs-kick)",
+  "var(--fs-lead)",
+  "var(--fs-mast)",
+  "var(--fs-meta)",
+  "var(--fs-tiny)"
+ ],
+ "font_size_count": 10,
+ "letter_spacings": [
+  "var(--ls-kick)",
+  "var(--ls-tight)",
+  "var(--ls-wide)"
+ ],
+ "hex_outside_root": [
+  "#000",
+  "#c8442e",
+  "#e8dcc8",
+  "#fff"
+ ],
+ "inline_styles_templates": 1,
+ "border_radius": [
+  "0 var(--rad-2) var(--rad-2) 0",
+  "50%",
+  "var(--rad-0)",
+  "var(--rad-1)",
+  "var(--rad-1) var(--rad-1) 0 0",
+  "var(--rad-2)",
+  "var(--rad-pill)"
+ ]
+}

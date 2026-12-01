@@ -1,0 +1,50 @@
+[
+ {
+  "artist": "Shabti",
+  "track": "Ambrosia and Lamb's Blood",
+  "lane": "core-prog",
+  "source": "Subway",
+  "tag": "psych-prog",
+  "uri": "spotify:track:1ymbpzCx4oQeV4kiiA0HQ3"
+ },
+ {
+  "artist": "Lobo Del Hombre",
+  "track": "Tiemblatierra",
+  "lane": "fringe",
+  "source": "Subway",
+  "tag": "heavy-psych",
+  "uri": "spotify:track:6FBSd6grNLJftTGU4dRdTQ"
+ },
+ {
+  "artist": "Teonanacatl",
+  "track": "Tloque Nahuaque",
+  "lane": "fringe",
+  "source": "Subway",
+  "tag": "psych-prog",
+  "uri": "spotify:track:7uPkN9U3D1tvC7ymPvvxGG"
+ },
+ {
+  "artist": "Glorious 70mm",
+  "track": "The Experience of Nonexistence",
+  "lane": "fringe",
+  "source": "postrock",
+  "tag": "post-rock",
+  "uri": "spotify:track:6UOyEYQqZDNUWeqThGbKEe"
+ },
+ {
+  "artist": "Hour",
+  "track": "Ghost Bridge",
+  "lane": "fringe",
+  "source": "postrock",
+  "tag": "chamber-rock",
+  "uri": "spotify:track:2BaYxqJq7LHi5VY39MqL9R"
+ },
+ {
+  "artist": "Blue Lake",
+  "track": "Routine",
+  "lane": "fringe",
+  "source": "postrock",
+  "tag": "modern-composition",
+  "uri": "spotify:track:0Snkdq3Q14e0p3HPGRh2rL"
+ }
+]

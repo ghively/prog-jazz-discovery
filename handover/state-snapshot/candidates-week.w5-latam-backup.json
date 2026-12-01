@@ -1,0 +1,269 @@
+[
+ {
+  "artist": "\u00d8lyp",
+  "track": "Molden",
+  "lane": "core-prog",
+  "source": "TOTW",
+  "tag": "prog-metal",
+  "uri": "spotify:track:4DveGzSdH8PjQlO4jaHh1B"
+ },
+ {
+  "artist": "Quivira",
+  "track": "The Turk Follow the Wind",
+  "lane": "core-prog",
+  "source": "TOTW",
+  "tag": "classic-prog"
+ },
+ {
+  "artist": "The Samuel Jackson Five",
+  "track": "Temporary Happiness Revival",
+  "lane": "fringe",
+  "source": "TOTW",
+  "tag": "post-rock",
+  "uri": "spotify:track:1q6aGcnb5kmWVYcgtGeXi3"
+ },
+ {
+  "artist": "Ditch the Demon",
+  "track": "Meat Honey",
+  "lane": "fringe",
+  "source": "TOTW",
+  "tag": "psych-prog",
+  "uri": "spotify:track:3LqMNCq6dHAgj1KqHiaqbj"
+ },
+ {
+  "artist": "Hopsydian",
+  "track": "HEAVENLY",
+  "lane": "core-prog",
+  "source": "Progspace",
+  "tag": "melodic-prog",
+  "uri": "spotify:track:6lgbD5vT02P2eGzufC4X6c"
+ },
+ {
+  "artist": "The Fierce & the Dead",
+  "track": "The 1234",
+  "lane": "core-prog",
+  "source": "TPM",
+  "tag": "post-prog",
+  "uri": "spotify:track:2jWyozgYnDbQdiYl2Topma"
+ },
+ {
+  "artist": "Built for the Future",
+  "track": "The Empire State",
+  "lane": "core-prog",
+  "source": "TPM",
+  "tag": "prog-metal",
+  "uri": "spotify:track:1wvqTKEiY37viebTez17Wa"
+ },
+ {
+  "artist": "Artificial Astronaut",
+  "track": "The Vermin and The Virtue",
+  "lane": "core-prog",
+  "source": "TPM",
+  "tag": "pop-prog",
+  "uri": "spotify:track:5AvQPcH51VkPMYShOgnWEN"
+ },
+ {
+  "artist": "Marceline",
+  "track": "ILL",
+  "lane": "core-prog",
+  "source": "Subway",
+  "tag": "crossover-prog",
+  "uri": "spotify:track:1YsIOaE65UOT2vUYeW0svi"
+ },
+ {
+  "artist": "DJ URUTAU",
+  "track": "Ornitofagia",
+  "lane": "core-prog",
+  "source": "Subway",
+  "tag": "avant-prog"
+ },
+ {
+  "artist": "hubris.",
+  "track": "White Shores",
+  "lane": "core-prog",
+  "source": "ACL",
+  "tag": "post-prog"
+ },
+ {
+  "artist": "St. Barbe",
+  "track": "Shoal",
+  "lane": "jazz-fusion",
+  "source": "TPA",
+  "tag": "math-jazz",
+  "uri": "spotify:track:2jKsP66gOCm0FJKEhuZ6yd"
+ },
+ {
+  "artist": "Irene Aranda",
+  "track": "May the games begin",
+  "lane": "jazz-fusion",
+  "source": "FJC",
+  "tag": "prepared-piano",
+  "uri": "spotify:track:0CUQSWHVD1Pja0uEWmEXJj"
+ },
+ {
+  "artist": "Believe",
+  "track": "Nature's God",
+  "lane": "fringe",
+  "source": "FJC",
+  "tag": "free-jazz",
+  "uri": "spotify:track:4sjT8tgB4qaYdablbmn0im"
+ },
+ {
+  "artist": "Kolm",
+  "track": "Entheotheosis",
+  "lane": "core-prog",
+  "source": "reserve",
+  "tag": "avant-prog",
+  "uri": "spotify:track:5QReIH9VMDvs0UMDDCUeqf"
+ },
+ {
+  "artist": "Crying Laughing",
+  "track": "Ricemeat",
+  "lane": "jazz-fusion",
+  "source": "ACL",
+  "tag": "jazz-funk",
+  "uri": "spotify:track:1qswZl8uMCrxRhGIFKreRx"
+ },
+ {
+  "artist": "AV Sunset",
+  "track": "The Cheerleading Elite",
+  "lane": "fringe",
+  "source": "ACL",
+  "tag": "post-rock",
+  "uri": "spotify:track:06fNdTImfNYELjxlrnr8Mr"
+ },
+ {
+  "artist": "walakos",
+  "track": "Sapphire",
+  "lane": "wildcard",
+  "source": "ACL",
+  "tag": "electronic",
+  "uri": "spotify:track:0oiDCPDeFiY4QnihnrbplF"
+ },
+ {
+  "artist": "To Die On Ice",
+  "track": "Panoramica Degli Abissi",
+  "lane": "jazz-fusion",
+  "source": "ArcticDrones",
+  "tag": "nu-jazz"
+ },
+ {
+  "artist": "Lobo Del Hombre",
+  "track": "Tiemblatierra",
+  "lane": "fringe",
+  "source": "ProgRockJournal",
+  "tag": "heavy-psych",
+  "uri": "spotify:track:6FBSd6grNLJftTGU4dRdTQ"
+ },
+ {
+  "artist": "Teonanacatl",
+  "track": "Tloque Nahuaque",
+  "lane": "fringe",
+  "source": "ProgRockJournal",
+  "tag": "psych-prog",
+  "uri": "spotify:track:7uPkN9U3D1tvC7ymPvvxGG"
+ },
+ {
+  "artist": "Papangu",
+  "track": "Celestial",
+  "lane": "archive",
+  "source": "ProgRockJournal",
+  "tag": "avant-fusion"
+ },
+ {
+  "artist": "Sistemas Inestables",
+  "track": "Ventus",
+  "lane": "scene",
+  "source": "Bandcamp",
+  "tag": "prog-rock",
+  "uri": "spotify:track:2MaB84nqWxwEtPPX2dOUkS"
+ },
+ {
+  "artist": "Trig\u00e9mino",
+  "track": "Corre hacia tu vida",
+  "lane": "scene",
+  "source": "ProgRockJournal",
+  "tag": "symphonic-prog",
+  "uri": "spotify:track:47lig5qO2BdC9h4kvhiRe4"
+ },
+ {
+  "artist": "Florazar",
+  "track": "Las Palabras",
+  "lane": "scene",
+  "source": "ProgRockJournal",
+  "tag": "atmospheric-prog",
+  "uri": "spotify:track:5RYTux9Ksp15E832Hr7WXY"
+ },
+ {
+  "artist": "Cherc\u00e1n",
+  "track": "Pareidolia",
+  "lane": "scene",
+  "source": "ProgRockJournal",
+  "tag": "avant-fusion",
+  "uri": "spotify:track:2CGbNHD25QrxqSKg87Kdgg"
+ },
+ {
+  "artist": "Odisea Tango XXII",
+  "track": "Oda a Violencia Rivas",
+  "lane": "jazz-fusion",
+  "source": "ProgRockJournal",
+  "tag": "tango-fusion",
+  "uri": "spotify:track:2aiFSnI2HvT7tpVWaCCAcU"
+ },
+ {
+  "artist": "Camila Nebbia",
+  "track": "Driving Through Flood Water",
+  "lane": "fringe",
+  "source": "AllAboutJazz",
+  "tag": "free-improv",
+  "uri": "spotify:track:7J9z7ujGFICKZQbDYZPu1i"
+ },
+ {
+  "artist": "Diles que no me maten",
+  "track": "No me",
+  "lane": "wildcard",
+  "source": "EARMILK",
+  "tag": "avant-rock",
+  "uri": "spotify:track:0P4ntUPzcNX5YxDvZ2sZWw"
+ },
+ {
+  "artist": "Shwesmo",
+  "track": "Digital Elephants",
+  "lane": "jazz-fusion",
+  "source": "reserve",
+  "tag": "jazztronica",
+  "uri": "spotify:track:2rIMoZmeocD9kwTLGdvaxi"
+ },
+ {
+  "artist": "Shabti",
+  "track": "Ambrosia and Lamb's Blood",
+  "lane": "core-prog",
+  "source": "Subway",
+  "tag": "psych-prog",
+  "uri": "spotify:track:1ymbpzCx4oQeV4kiiA0HQ3"
+ },
+ {
+  "artist": "Glorious 70mm",
+  "track": "The Experience of Nonexistence",
+  "lane": "fringe",
+  "source": "postrock",
+  "tag": "post-rock",
+  "uri": "spotify:track:6UOyEYQqZDNUWeqThGbKEe"
+ },
+ {
+  "artist": "Hour",
+  "track": "Ghost Bridge",
+  "lane": "fringe",
+  "source": "postrock",
+  "tag": "chamber-rock",
+  "uri": "spotify:track:2BaYxqJq7LHi5VY39MqL9R"
+ },
+ {
+  "artist": "Blue Lake",
+  "track": "Routine",
+  "lane": "fringe",
+  "source": "postrock",
+  "tag": "modern-composition",
+  "uri": "spotify:track:0Snkdq3Q14e0p3HPGRh2rL"
+ }
+]

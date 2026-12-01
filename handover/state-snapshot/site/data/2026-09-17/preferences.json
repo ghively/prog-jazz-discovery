@@ -1,0 +1,11 @@
+{
+ "source": "user-entered preferences.json \u2014 never Spotify listening history",
+ "include": [],
+ "exclude": [],
+ "boost": [],
+ "counts": {
+  "include": 0,
+  "exclude": 0,
+  "boost": 0
+ }
+}

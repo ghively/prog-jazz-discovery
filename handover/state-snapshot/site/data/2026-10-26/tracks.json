@@ -1,0 +1,646 @@
+{
+ "name": "Prog & Jazz Discovery — 2026-10-26 · Lead Bass",
+ "description": "Week 12 · featured scene: Lead Bass. Editorial discovery — core prog &#x2F; jazz-fusion &#x2F; fringe lanes.",
+ "total": 38,
+ "tracks": [
+  {
+   "uri": "spotify:track:6QrirfvsaasLLxWFKBwTG7",
+   "name": "Sky Full Of Hope",
+   "artist": "Fractal Sextet",
+   "artists": [
+    "Fractal Sextet"
+   ],
+   "album": "Sky Full Of Hope",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2738bf5cdd16126f64236cf3dc2",
+   "release_date": "2024-11-22",
+   "duration_ms": 391363,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6QrirfvsaasLLxWFKBwTG7",
+   "lane": "scene",
+   "tag": "touch-guitar"
+  },
+  {
+   "uri": "spotify:track:1UIl7VVjhDbZGLmwn7y5Se",
+   "name": "Interlude (Live)",
+   "artist": "Jo Berger Myhre",
+   "artists": [
+    "Jo Berger Myhre"
+   ],
+   "album": "Live Manoeuvres",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273f064b9ef9d8c2fcddb79479c",
+   "release_date": "2023-10-20",
+   "duration_ms": 136653,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1UIl7VVjhDbZGLmwn7y5Se",
+   "lane": "scene",
+   "tag": "bass-led"
+  },
+  {
+   "uri": "spotify:track:2zmDv9zwnLOD6tCRnuCsi6",
+   "name": "POISON SUMAC (Montreal) - Live",
+   "artist": "PAKT",
+   "artists": [
+    "PAKT"
+   ],
+   "album": "Live Montreal / Toronto 2025",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2731e281df357d966c1cd1465f6",
+   "release_date": "2025-12-16",
+   "duration_ms": 565973,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2zmDv9zwnLOD6tCRnuCsi6",
+   "lane": "scene",
+   "tag": "fretless-bass"
+  },
+  {
+   "uri": "spotify:track:5dFvXqkLm4VWrPQAPWjPf3",
+   "name": "Elephant Talk",
+   "artist": "King Crimson",
+   "artists": [
+    "King Crimson"
+   ],
+   "album": "Discipline",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273ff2d2448a42a43c281b6f556",
+   "release_date": "1981-09-22",
+   "duration_ms": 282240,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5dFvXqkLm4VWrPQAPWjPf3",
+   "lane": "archive",
+   "tag": "new-wave-prog"
+  },
+  {
+   "uri": "spotify:track:1QP66iz2yFovOspMq5XCBo",
+   "name": "Mysterious Traveler",
+   "artist": "Weather Report",
+   "artists": [
+    "Weather Report"
+   ],
+   "album": "Mysterious Traveller",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273a5a842b24130973b446ca97a",
+   "release_date": "1974",
+   "duration_ms": 439426,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1QP66iz2yFovOspMq5XCBo",
+   "lane": "archive",
+   "tag": "jazz-fusion"
+  },
+  {
+   "uri": "spotify:track:777lh6IINKkJBdC55iy2R9",
+   "name": "bleeding sky",
+   "artist": "Haken",
+   "artists": [
+    "Haken"
+   ],
+   "album": "bleeding sky",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273747e432b8ec0074986361d2b",
+   "release_date": "2026-06-11",
+   "duration_ms": 258499,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/777lh6IINKkJBdC55iy2R9",
+   "lane": "core-prog",
+   "tag": "prog-metal"
+  },
+  {
+   "uri": "spotify:track:5V6FHnJIErxlmEosZbHijy",
+   "name": "False Gods",
+   "artist": "Annicke Shireen",
+   "artists": [
+    "Annicke Shireen",
+    "Shireen"
+   ],
+   "album": "False Gods",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273ee6cc74bcb2cf6b6cad065b3",
+   "release_date": "2026-10-23",
+   "duration_ms": 262141,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5V6FHnJIErxlmEosZbHijy",
+   "lane": "core-prog",
+   "tag": "art-rock"
+  },
+  {
+   "uri": "spotify:track:2DJxX74Jdgxd9XniDzGuNR",
+   "name": "Archangel",
+   "artist": "Aunt Cynthia's Cabin",
+   "artists": [
+    "Aunt Cynthia's Cabin"
+   ],
+   "album": "Archangel",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2732216fdeb99857513d540ae92",
+   "release_date": "2026-10-23",
+   "duration_ms": 259440,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2DJxX74Jdgxd9XniDzGuNR",
+   "lane": "core-prog",
+   "tag": "psych-prog"
+  },
+  {
+   "uri": "spotify:track:4S4BNInzxs5K41hJklfVsj",
+   "name": "Vampire Souls",
+   "artist": "Jason Bieler And The Baron Von Bielski Orchestra",
+   "artists": [
+    "Jason Bieler And The Baron Von Bielski Orchestra"
+   ],
+   "album": "Vampire Souls",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2731c5090310960f82929081091",
+   "release_date": "2026-10-02",
+   "duration_ms": 257813,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4S4BNInzxs5K41hJklfVsj",
+   "lane": "core-prog",
+   "tag": "prog-metal"
+  },
+  {
+   "uri": "spotify:track:3Ei1vWB3P00VqgiDiv1fmT",
+   "name": "Jaws",
+   "artist": "Metaphoric Mind",
+   "artists": [
+    "Metaphoric Mind"
+   ],
+   "album": "Jaws",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273c0eb2365ccc6a9c2e4981a0d",
+   "release_date": "2026-10-23",
+   "duration_ms": 265506,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3Ei1vWB3P00VqgiDiv1fmT",
+   "lane": "core-prog",
+   "tag": "djent"
+  },
+  {
+   "uri": "spotify:track:4419xsMvePCWfgpItN5WZ9",
+   "name": "Vindicated",
+   "artist": "Sgàile",
+   "artists": [
+    "Sgàile"
+   ],
+   "album": "Onwards To Embrace The Echo",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2734775fb860d1260643d20ffbf",
+   "release_date": "2026-10-02",
+   "duration_ms": 653486,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4419xsMvePCWfgpItN5WZ9",
+   "lane": "core-prog",
+   "tag": "post-metal"
+  },
+  {
+   "uri": "spotify:track:3Q03yvWworNkxqx6pKJUeR",
+   "name": "Amnesia 1916 - Acoustic",
+   "artist": "Lalu",
+   "artists": [
+    "Lalu"
+   ],
+   "album": "Amnesia 1916 (Acoustic)",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27347b8dd7e250db42b60f15a57",
+   "release_date": "2023",
+   "duration_ms": 226121,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3Q03yvWworNkxqx6pKJUeR",
+   "lane": "core-prog",
+   "tag": "melodic-prog"
+  },
+  {
+   "uri": "spotify:track:1dZX1kkViiRzUw9rcOunjx",
+   "name": "Ritual De Fantasmas",
+   "artist": "Terramar",
+   "artists": [
+    "Terramar"
+   ],
+   "album": "Ritual De Fantasmas",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27356918ec2e5a1392f8c3add7a",
+   "release_date": "2026-10-23",
+   "duration_ms": 270000,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1dZX1kkViiRzUw9rcOunjx",
+   "lane": "core-prog",
+   "tag": "crossover-prog"
+  },
+  {
+   "uri": "spotify:track:3jF6o33rXRoCHXCyqDe20U",
+   "name": "Travel Through Time",
+   "artist": "Dikajee",
+   "artists": [
+    "Dikajee"
+   ],
+   "album": "Travel Through Time",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273c7cc09703c2135591592305a",
+   "release_date": "2026-10-23",
+   "duration_ms": 413266,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3jF6o33rXRoCHXCyqDe20U",
+   "lane": "core-prog",
+   "tag": "folk-prog"
+  },
+  {
+   "uri": "spotify:track:3hGT2WNh4kkNpLn1AZx15w",
+   "name": "Gitano Blouse",
+   "artist": "Dry Skull Dreams",
+   "artists": [
+    "Dry Skull Dreams"
+   ],
+   "album": "Gitano Blouse",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273a40bc3e824466d16e586c079",
+   "release_date": "2026-10-23",
+   "duration_ms": 538143,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3hGT2WNh4kkNpLn1AZx15w",
+   "lane": "core-prog",
+   "tag": "art-rock"
+  },
+  {
+   "uri": "spotify:track:4gf7DbKNvtmtpDvq7EWmaZ",
+   "name": "A Revolving Alliance",
+   "artist": "Matt Slocum",
+   "artists": [
+    "Matt Slocum"
+   ],
+   "album": "A Revolving Alliance",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27397eb638ddbf4269b978c0e72",
+   "release_date": "2026-06-19",
+   "duration_ms": 411693,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4gf7DbKNvtmtpDvq7EWmaZ",
+   "lane": "jazz-fusion",
+   "tag": "modern-jazz"
+  },
+  {
+   "uri": "spotify:track:6nV4q5T1qQPUyeW2oD0dhe",
+   "name": "Ceased To Be",
+   "artist": "TEMIC",
+   "artists": [
+    "TEMIC"
+   ],
+   "album": "Ceiba",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273173fd4ee2abdc6b383022ec0",
+   "release_date": "2026-10-02",
+   "duration_ms": 386165,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6nV4q5T1qQPUyeW2oD0dhe",
+   "lane": "jazz-fusion",
+   "tag": "prog-metal"
+  },
+  {
+   "uri": "spotify:track:20hdNbYHa5TLPfjxFC0Qjo",
+   "name": "The Reveler - Live",
+   "artist": "Chris Whiteman / John Toomey Quartet",
+   "artists": [
+    "Chris Whiteman / John Toomey Quartet"
+   ],
+   "album": "Chris Whiteman / John Toomey Quartet: Live at Révéler",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273395993af68a817d6d9455b87",
+   "release_date": "2026-10-02",
+   "duration_ms": 261420,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/20hdNbYHa5TLPfjxFC0Qjo",
+   "lane": "jazz-fusion",
+   "tag": "modern-jazz"
+  },
+  {
+   "uri": "spotify:track:5yJNv1GhcUTffqHhHsNGBI",
+   "name": "Through Shifting Time",
+   "artist": "Tadashi Goto",
+   "artists": [
+    "Tadashi Goto",
+    "James Lomenzo"
+   ],
+   "album": "Dust Logic",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273df0fbc66c2d74410911d8e3c",
+   "release_date": "2026-10-22",
+   "duration_ms": 391273,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5yJNv1GhcUTffqHhHsNGBI",
+   "lane": "jazz-fusion",
+   "tag": "fusion"
+  },
+  {
+   "uri": "spotify:track:2kpxKqFahjckw1HgsPsBbD",
+   "name": "Kyrie VII",
+   "artist": "Star of Heaven",
+   "artists": [
+    "Star of Heaven"
+   ],
+   "album": "Kyrie VII",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273d2e4746d54591c3d8ff36e52",
+   "release_date": "2026-05-27",
+   "duration_ms": 614643,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2kpxKqFahjckw1HgsPsBbD",
+   "lane": "fringe",
+   "tag": "post-rock"
+  },
+  {
+   "uri": "spotify:track:1troueqZxmwpakdFLMDrwv",
+   "name": "Sang Kancil",
+   "artist": "Leng Seong",
+   "artists": [
+    "Leng Seong"
+   ],
+   "album": "Sang Kancil",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2737355b8d64c651da37c10175a",
+   "release_date": "2026-10-09",
+   "duration_ms": 163581,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1troueqZxmwpakdFLMDrwv",
+   "lane": "fringe",
+   "tag": "tropical-prog"
+  },
+  {
+   "uri": "spotify:track:1KVkzkmFBx4A8bCma6ruKA",
+   "name": "Fabienk",
+   "artist": "Angine de Poitrine",
+   "artists": [
+    "Angine de Poitrine"
+   ],
+   "album": "Vol.II",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2734821b77fd92093513d7634b5",
+   "release_date": "2026-04-03",
+   "duration_ms": 391268,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1KVkzkmFBx4A8bCma6ruKA",
+   "lane": "fringe",
+   "tag": "math-rock"
+  },
+  {
+   "uri": "spotify:track:4UTBbvztVB6oGRl9xNtbX3",
+   "name": "Palmistry",
+   "artist": "Shy, Low",
+   "artists": [
+    "Shy, Low"
+   ],
+   "album": "Palmistry",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273c8a23b9471904ed93a5cea60",
+   "release_date": "2026-09-24",
+   "duration_ms": 436613,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4UTBbvztVB6oGRl9xNtbX3",
+   "lane": "fringe",
+   "tag": "post-metal"
+  },
+  {
+   "uri": "spotify:track:1GzdNJF5QTL4gL2GsEShEK",
+   "name": "Speed of Light",
+   "artist": "Raphael Weinroth-Browne",
+   "artists": [
+    "Raphael Weinroth-Browne"
+   ],
+   "album": "Empyrean",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2737bade32fa4dadbf43bce3924",
+   "release_date": "2026-09-11",
+   "duration_ms": 307259,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1GzdNJF5QTL4gL2GsEShEK",
+   "lane": "fringe",
+   "tag": "cello-prog"
+  },
+  {
+   "uri": "spotify:track:0SjkpZ7pjIFzqJhkmE6hZN",
+   "name": "Kuiper Belt",
+   "artist": "The Mimas Paradox",
+   "artists": [
+    "The Mimas Paradox"
+   ],
+   "album": "Resonance",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273ddf6c98207097e2d5f9c15d1",
+   "release_date": "2026-10-01",
+   "duration_ms": 500000,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0SjkpZ7pjIFzqJhkmE6hZN",
+   "lane": "fringe",
+   "tag": "space-prog"
+  },
+  {
+   "uri": "spotify:track:1DPJSPNKzDtCNJgcwSyQlm",
+   "name": "Gem",
+   "artist": "Lea Bertucci",
+   "artists": [
+    "Lea Bertucci",
+    "Michael Beharie",
+    "Bow and Arrow"
+   ],
+   "album": "Gem",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2730b91f50623d8a99e77817860",
+   "release_date": "2026-09-30",
+   "duration_ms": 599516,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1DPJSPNKzDtCNJgcwSyQlm",
+   "lane": "fringe",
+   "tag": "experimental"
+  },
+  {
+   "uri": "spotify:track:2bIojayTka901vInl5H6Ea",
+   "name": "Elevation (Version for Orchestra)",
+   "artist": "Hildur Guðnadóttir",
+   "artists": [
+    "Hildur Guðnadóttir",
+    "Deutsches Symphonie-Orchester Berlin",
+    "Robert Ames"
+   ],
+   "album": "Origins",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273ee475109dd7e7c941a674438",
+   "release_date": "2026-09-18",
+   "duration_ms": 571120,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2bIojayTka901vInl5H6Ea",
+   "lane": "fringe",
+   "tag": "modern-composition"
+  },
+  {
+   "uri": "spotify:track:5oJoOzGXqLBIuxJGHs3Mpq",
+   "name": "Badhra",
+   "artist": "Emile Parisien",
+   "artists": [
+    "Emile Parisien",
+    "Yaron Herman",
+    "Prabhu Edouard"
+   ],
+   "album": "Floating",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273734538de295cd0804a8eb497",
+   "release_date": "2026-09-25",
+   "duration_ms": 379000,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5oJoOzGXqLBIuxJGHs3Mpq",
+   "lane": "jazz-fusion",
+   "tag": "modern-jazz"
+  },
+  {
+   "uri": "spotify:track:2CucuJHpU5iHfsjZEfzX9k",
+   "name": "Midgards Eldar",
+   "artist": "Enslaved",
+   "artists": [
+    "Enslaved"
+   ],
+   "album": "Vikingligr Veldi",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27316c9c54c82ec2afcf156900b",
+   "release_date": "1994",
+   "duration_ms": 676453,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2CucuJHpU5iHfsjZEfzX9k",
+   "lane": "core-prog",
+   "tag": "avant-metal"
+  },
+  {
+   "uri": "spotify:track:4LA66AHthaEk67eLB2Fxb3",
+   "name": "World Spinning - The Final Curtain, Pt. 1",
+   "artist": "The Flower Kings",
+   "artists": [
+    "The Flower Kings"
+   ],
+   "album": "HOPE",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2731c064856749f1a272850f478",
+   "release_date": "2026-10-23",
+   "duration_ms": 188234,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4LA66AHthaEk67eLB2Fxb3",
+   "lane": "core-prog",
+   "tag": "symphonic-prog"
+  },
+  {
+   "uri": "spotify:track:0ohDXt1EWUGe1GzdbPdJvn",
+   "name": "Drekafljóð / Dragon Maiden",
+   "artist": "Eivør",
+   "artists": [
+    "Eivør"
+   ],
+   "album": "Tungl",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273838b36167cf8669e386aa099",
+   "release_date": "2026-10-16",
+   "duration_ms": 250146,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0ohDXt1EWUGe1GzdbPdJvn",
+   "lane": "fringe",
+   "tag": "art-pop"
+  },
+  {
+   "uri": "spotify:track:50qoK9Tt2sAiOvXssPRTaK",
+   "name": "The Opening",
+   "artist": "Joe Block",
+   "artists": [
+    "Joe Block"
+   ],
+   "album": "There Is Always Hope",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2738ca3cf69b7853397749b765e",
+   "release_date": "2026-09-25",
+   "duration_ms": 317439,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/50qoK9Tt2sAiOvXssPRTaK",
+   "lane": "jazz-fusion",
+   "tag": "modern-jazz"
+  },
+  {
+   "uri": "spotify:track:37vnpzqm9Nask4osr4F0qF",
+   "name": "Pieces of Dreams",
+   "artist": "Steve Wilson",
+   "artists": [
+    "Steve Wilson"
+   ],
+   "album": "Enduring Sonance",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273cd724d983b31d5d1abcb16d8",
+   "release_date": "2026-05-01",
+   "duration_ms": 364320,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/37vnpzqm9Nask4osr4F0qF",
+   "lane": "jazz-fusion",
+   "tag": "post-bop"
+  },
+  {
+   "uri": "spotify:track:6GuIWBgkfqgdQMeG18Tbyd",
+   "name": "Disaster",
+   "artist": "We Feed Machines",
+   "artists": [
+    "We Feed Machines"
+   ],
+   "album": "Procession",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273a37dbef4a17d1dcb13e4bf3a",
+   "release_date": "2025-02-21",
+   "duration_ms": 215453,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6GuIWBgkfqgdQMeG18Tbyd",
+   "lane": "fringe",
+   "tag": "stoner-rock"
+  },
+  {
+   "uri": "spotify:track:6CExc6D3TZN3n66mrpmUtZ",
+   "name": "Membrane",
+   "artist": "PVRIAH",
+   "artists": [
+    "PVRIAH"
+   ],
+   "album": "Membrane",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273eb753a88ec2c67e406a26f24",
+   "release_date": "2026-10-16",
+   "duration_ms": 519312,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6CExc6D3TZN3n66mrpmUtZ",
+   "lane": "fringe",
+   "tag": "heavy-psych"
+  },
+  {
+   "uri": "spotify:track:03wJyKd87QKIz3q2KnPIjm",
+   "name": "Bringing It Down to the Bass",
+   "artist": "Tony Levin",
+   "artists": [
+    "Tony Levin",
+    "Dominic Miller",
+    "Manu Katché",
+    "Alex Foster"
+   ],
+   "album": "Bringing It Down to the Bass",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273880f6c19067deac0e5717fa1",
+   "release_date": "2024-08-23",
+   "duration_ms": 334160,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/03wJyKd87QKIz3q2KnPIjm",
+   "lane": "scene",
+   "tag": "bass-led"
+  },
+  {
+   "uri": "spotify:track:4VvFVcieIzC37Jcqjlzalm",
+   "name": "Crack in the Sky",
+   "artist": "Stick Men",
+   "artists": [
+    "Stick Men",
+    "Markus Reuter",
+    "Tony Levin",
+    "Pat Mastelotto"
+   ],
+   "album": "Deep",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27327302bf5e272b19b4fd2b6e9",
+   "release_date": "2023-03-17",
+   "duration_ms": 344308,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4VvFVcieIzC37Jcqjlzalm",
+   "lane": "scene",
+   "tag": "stick"
+  },
+  {
+   "uri": "spotify:track:2fGKnLmyRVq8ch2m3jGM4G",
+   "name": "The Wound",
+   "artist": "Mother of Millions",
+   "artists": [
+    "Mother of Millions"
+   ],
+   "album": "T",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273548b6ae436a4e4f0f875a4a7",
+   "release_date": "2026-09-11",
+   "duration_ms": 247666,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2fGKnLmyRVq8ch2m3jGM4G",
+   "lane": "core-prog",
+   "tag": "crossover-prog"
+  }
+ ],
+ "images": [
+  {
+   "height": 640,
+   "url": "https://mosaic.scdn.co/640/ab67616d00001e021e281df357d966c1cd1465f6ab67616d00001e028bf5cdd16126f64236cf3dc2ab67616d00001e02f064b9ef9d8c2fcddb79479cab67616d00001e02ff2d2448a42a43c281b6f556",
+   "width": 640
+  },
+  {
+   "height": 300,
+   "url": "https://mosaic.scdn.co/300/ab67616d00001e021e281df357d966c1cd1465f6ab67616d00001e028bf5cdd16126f64236cf3dc2ab67616d00001e02f064b9ef9d8c2fcddb79479cab67616d00001e02ff2d2448a42a43c281b6f556",
+   "width": 300
+  },
+  {
+   "height": 60,
+   "url": "https://mosaic.scdn.co/60/ab67616d00001e021e281df357d966c1cd1465f6ab67616d00001e028bf5cdd16126f64236cf3dc2ab67616d00001e02f064b9ef9d8c2fcddb79479cab67616d00001e02ff2d2448a42a43c281b6f556",
+   "width": 60
+  }
+ ]
+}

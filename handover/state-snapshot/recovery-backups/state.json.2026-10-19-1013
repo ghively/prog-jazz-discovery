@@ -1,0 +1,410 @@
+{
+  "schema": "prog-discovery/state/v2",
+  "created": "2026-08-29",
+  "week_counter": 11,
+  "played_artists": [
+    "Argovia",
+    "Athak",
+    "Blackwater Holylight",
+    "Changing Places in the Fire",
+    "Chimpan A",
+    "Could Seed",
+    "Daoud",
+    "Dikajee",
+    "Dimhav",
+    "D\u00fcn",
+    "Etceteral",
+    "Exx\u00fbl",
+    "Eyre Llew",
+    "Hatfield & The North",
+    "Hypno5e",
+    "Ill Considered",
+    "Inner Vitriol",
+    "Jakub Tirco",
+    "Janel Leppin",
+    "Karmanjakah",
+    "Kavus Torabi",
+    "Knats",
+    "Koenjihyakkei",
+    "Kristoffer Gildenl\u00f6w",
+    "Kryptones",
+    "Last Scene Alive",
+    "Lorenzo Di Maio",
+    "Lost in Psalms",
+    "Lufeh",
+    "Lunar and the Deception",
+    "Mad Vantage",
+    "Mike Murray",
+    "Museo Rosenbach",
+    "Myra Melford",
+    "Nan\u00e1 Rizinni",
+    "National Health",
+    "Niech\u0119\u0107",
+    "Oceanrise",
+    "Oddland",
+    "Oh Hiroshima",
+    "PAON",
+    "Pattern-Seeking Animals",
+    "REZN",
+    "SUBMASQ",
+    "Source",
+    "Spectrum Orchestrum",
+    "Sum of Seven",
+    "Tanertill",
+    "The Messthetics",
+    "The Paradox Twin",
+    "The Protomen",
+    "Tigran Hamasyan",
+    "Tim Berne",
+    "Trust Fund Ozu",
+    "Visagem",
+    "Volubilis",
+    "We Stood Like Kings",
+    "We Used to Cut the Grass"
+  ],
+  "played_tracks": [
+    "spotify:track:00WnPNxk1Lmd1HqGmxIhqs",
+    "spotify:track:01XV9RtSmLIoERz6TCbuXd",
+    "spotify:track:08OsGYmEA6x1Af8WobsJQU",
+    "spotify:track:09YtNcRsr7FR2flD9nazlY",
+    "spotify:track:0GrPEhIDM0bdE93pfb3iI2",
+    "spotify:track:0Lci5APIpJjwtCt8AMLlvp",
+    "spotify:track:0PhCbeNRtuEsIMX8CYYAwv",
+    "spotify:track:0QWCGS1sD7StFSO36y4tiB",
+    "spotify:track:0aM1mCxoiwvhN5828gvLNV",
+    "spotify:track:0cEayj9GlWT2awWziRlOuL",
+    "spotify:track:0nZj6UgjZ78pYJhG36zSRU",
+    "spotify:track:0xIfYcrViPCW6lVHhRU2o2",
+    "spotify:track:10vjuLFB9dGlq4ieIqRXdH",
+    "spotify:track:18HRIcxTqwNhGhISEXZM5p",
+    "spotify:track:1K9sehA1QUYO5RfbGIRTCP",
+    "spotify:track:1LgxdaKouyxqEmG1GoWWiw",
+    "spotify:track:1hjH6c62KSPlqfkMp4J3VY",
+    "spotify:track:1rixabSyd5ixNZ7l0FyL9H",
+    "spotify:track:1spN7elqO8ae86I2snOAiR",
+    "spotify:track:2IromxtGk6yjUf3jWp9Y8E",
+    "spotify:track:2KJXQeZ2AKcaQiJjtqWaVJ",
+    "spotify:track:2NCKMGcBAK8C7QSA6C4sAQ",
+    "spotify:track:2UKQtt7xMDKcrE5oGkAfYV",
+    "spotify:track:2UqXRWH0AO8l2ecr4C6cHS",
+    "spotify:track:2Y0kBcHFWTPcZPTfFY4mR8",
+    "spotify:track:2YF72dr6r89o9bS0x3Mabf",
+    "spotify:track:2uoEFDUHqZV314Kx5Aw4S4",
+    "spotify:track:34wkpfakN81SShZCdbtdWN",
+    "spotify:track:350t84BbIGEzTwyJZWe29A",
+    "spotify:track:3F59wItYRllfGVIkFCBmQb",
+    "spotify:track:3G7vtEzg5JvWdvzR0UxBxr",
+    "spotify:track:3HtMFY0vLnXjj7eXIvPEoA",
+    "spotify:track:3LTHdYIX4Fc5Rcj75EeAfM",
+    "spotify:track:3QQa9x8oFSE8Qulp3OMe8J",
+    "spotify:track:3hl2iE2PJCtLcuGCzw2ZHS",
+    "spotify:track:3jNesgmvKCBIiQSzFKwHLB",
+    "spotify:track:3uIzddyotvprzsfJ8e6CwM",
+    "spotify:track:46pi0Hk8MwLED1NWz1OBbI",
+    "spotify:track:4CW9fj0aZMtc4652Xnr7Ha",
+    "spotify:track:4EfKHedelZj0Y6Mu5gFTkl",
+    "spotify:track:4H4EmkuWdkaNcdzGyA0hzf",
+    "spotify:track:4WlT2CKBDxLl0RL91Tz7f5",
+    "spotify:track:52WF3uli6Aj23LZJH6LqNx",
+    "spotify:track:59nNfTiRZVMJyU3efTJID2",
+    "spotify:track:5MeRLYevGwkEKqpsQSsLxH",
+    "spotify:track:5OWqeP0bdNFr1Ul2hrcBPF",
+    "spotify:track:5V4MIrVuU5HrobVKjvodfs",
+    "spotify:track:5iW8YrUo6qMtNQBTehpPeL",
+    "spotify:track:5z44rf6zPmfClQqfSugvXx",
+    "spotify:track:6N7xfL2lTWRuFS2MVbAxkl",
+    "spotify:track:70gMqrCiOHrmY8ICmCeS4J",
+    "spotify:track:73UWmak0o1rM6SQ03Oybof",
+    "spotify:track:76dHl6GuPUqb2Bo3SGYTzz",
+    "spotify:track:77Upj6QTmlbhRqesiCYgGA",
+    "spotify:track:7I4AkS4aAugbtkKW6TXXSQ",
+    "spotify:track:7f8vi4dSKX2kD5z6H0cfkA",
+    "spotify:track:7hnZg2to4y6xm3asHmJGzY",
+    "spotify:track:7mnw1JkFCDGBWmUzZlixau"
+  ],
+  "capacities": {
+    "project_id": "30925dcc-5713-499d-ba5e-288689b0ae26",
+    "coverage_map_id": "c1005b3f-8cfe-42a0-9150-097b72fbb8a1",
+    "archive_sources_id": "f89781cb-813b-4a6e-8d2b-93b80ad80f67",
+    "pressreader_weblink_id": "3153e7dc-eff9-4f93-abaf-d3ec765fc418"
+  },
+  "playlists": [
+    {
+      "week": 1,
+      "date": "2026-08-29",
+      "url": "https://open.spotify.com/playlist/5vFxF0jkcVv1hJTd4WsIu0",
+      "count": 20
+    },
+    {
+      "week": 2,
+      "date": "2026-08-31",
+      "url": "https://open.spotify.com/playlist/2ttQxt1MEfs8DpgMmxCFlu",
+      "count": 38,
+      "lanes": {
+        "core-prog": 12,
+        "jazz-fusion": 9,
+        "fringe": 9,
+        "wildcard": 2,
+        "scene": 4,
+        "archive": 2
+      },
+      "scene": "Zeuhl / Canterbury descendants",
+      "scene_mode": "lineage",
+      "scene_reason": "Descent story: 1975 roots (National Health, Hatfield) through D\u00fcn-era international spread to current carriers (Koenjihyakkei, Athak)."
+    },
+    {
+      "week": 3,
+      "date": "2026-09-08",
+      "url": "https://open.spotify.com/playlist/0kQZECSBUO2v6K2nYcsm2S",
+      "count": 34,
+      "lanes": {
+        "core-prog": 11,
+        "jazz-fusion": 7,
+        "fringe": 7,
+        "wildcard": 3,
+        "scene": 4,
+        "archive": 2
+      },
+      "scene": "Scandinavia",
+      "scene_mode": "living",
+      "scene_reason": "The records formed a story about small-label collaboration: Hubro is the anchor, while players, sounds and release networks pull the listener from Oslo through Bergen and Helsinki into a wider Nordic conversation."
+    },
+    {
+      "week": 4,
+      "date": "2026-09-15",
+      "url": "https://open.spotify.com/playlist/6SNvYDgLzNTPdWmHihwXGz",
+      "count": 34,
+      "lanes": {
+        "core-prog": 11,
+        "fringe": 10,
+        "jazz-fusion": 6,
+        "wildcard": 2,
+        "archive": 1,
+        "scene": 4
+      },
+      "scene": "Latin America",
+      "scene_mode": "living",
+      "scene_reason": "A live Latin American prog network is visibly producing right now: Viajero Inmovil in Buenos Aires carries both a 1976-founded band (Trigemino) and a 15-24-year-old tango-fusion ensemble (Odisea Tango XXII), while Santiago, Valdivia, Mexico City and Joao Pessoa all shipped 2026 releases."
+    },
+    {
+      "week": 5,
+      "date": "2026-09-16",
+      "url": "https://open.spotify.com/playlist/4vWn5oKHIe2x3ZDpVv9DRn",
+      "count": 36,
+      "lanes": {
+        "core-prog": 12,
+        "fringe": 9,
+        "jazz-fusion": 8,
+        "scene": 4,
+        "wildcard": 2,
+        "archive": 1
+      },
+      "scene": "Latin America",
+      "scene_mode": "living",
+      "scene_reason": "A live Latin American prog network is visibly producing right now: Viajero Inmovil in Buenos Aires carries both a 1976-founded band (Trigemino) and a 15-24-year-old tango-fusion ensemble (Odisea Tango XXII), while Santiago, Valdivia, Mexico City and Joao Pessoa all shipped 2026 releases."
+    },
+    {
+      "week": 6,
+      "date": "2026-09-17",
+      "url": "https://open.spotify.com/playlist/1dJL6HghK6Tq8fGZa5ZOno",
+      "count": 34,
+      "lanes": {
+        "core-prog": 6,
+        "jazz-fusion": 11,
+        "wildcard": 2,
+        "archive": 2,
+        "scene": 4,
+        "fringe": 9
+      },
+      "scene": "Middle East",
+      "scene_mode": "living",
+      "scene_reason": "Living scene: the active Israeli prog/jazz axis now \u2014 Uriel Herman, Sefi Zisling, Rejoicer, Or Kantor, Itamar Borochov, Omri Mor, Eli Levin (2023-2026 releases) \u2014 with Middle-East jazz context (Yazz Ahmed, Ibrahim Maalouf, Mulatu's Ethio-jazz root). One root (Herman 'Fantasy', 2023) anchors the living line."
+    },
+    {
+      "week": 7,
+      "date": "2026-09-21",
+      "url": "https://open.spotify.com/playlist/3mhGCWPIofkm2hrZ16lgeG",
+      "count": 36,
+      "lanes": {
+        "scene": 11,
+        "fringe": 11,
+        "jazz-fusion": 5,
+        "core-prog": 5,
+        "wildcard": 2,
+        "archive": 2
+      },
+      "scene": "Aus / NZ",
+      "scene_mode": "living",
+      "scene_reason": "Living scene: Melbourne/Auckland psych-festival culture and jazz-fusion collectives are visibly producing right now \u2014 2025-26 releases from Nice Biscuit, Orb, Black Sea of Trees, Growth and the Subway-reviewed lovemenot and Celestial Shadows, alongside an active modern-jazz axis (The Vampires, Andrea Keller, Jonathan Crayford, Barney McAll, Myele Manzanza) and NZ art-pop/post-rock carriers (Avantdale Bowling Club, Orchestra of Spheres, Jakob, Mermaidens, Tiny Ruins). Two 1975-76 roots (Sebastian Hardie, Cybotron) anchor the line."
+    },
+    {
+      "week": 8,
+      "date": "2026-09-28",
+      "url": "https://open.spotify.com/playlist/11ICYhpvFMVU47TjHNSeHY",
+      "count": 39,
+      "lanes": {
+        "scene": 17,
+        "wildcard": 2,
+        "core-prog": 5,
+        "jazz-fusion": 6,
+        "archive": 2,
+        "fringe": 7
+      },
+      "scene": "East Asian Jazz",
+      "scene_mode": "living",
+      "scene_reason": "Living scene: Seoul/Tokyo/Taipei/Beijing jazz-fusion as it stands now \u2014 current-epoch Japanese small-combo jazz (jizue, mouse on the keys, TRI4TH, Ovall, JABBERLOOP, bohemianvoodoo), the active Korean axis (Hareem, Jambinai, Kim Oki, Sungjae Son), Chinese psych/post-rock carriers (Chui Wan, Wang Wen) and Taiwanese electro (Mong Tong), plus Japanese-archive roots (Yosuke Yamashita, Ryo Fukui) anchoring the line. Web press was largely bot-walled this week (AAJ, Jazzwise, ArcticDrones, Progspace, Bandcamp Daily, Tokyo Weekender 403/Cloudflare); candidates are catalog-verified editorial picks with honest 'editorial' sourcing, plus two TheJazzWord reviews. Famous-band padding (Snarky Puppy, Vulfpeck, BadBadNotGood, Nils Frahm, Steven Wilson, Big Big Train, Soil & 'Pimp' Sessions) dropped; jazz-fusion lane under the 9-quota editorial target and Dos Monos omitted for a mislabeled remix \u2014 documented deviations."
+    },
+    {
+      "week": 9,
+      "date": "2026-10-05",
+      "url": "https://open.spotify.com/playlist/1G2rbBVhpMg1Vev6GIjMyI",
+      "count": 37,
+      "lanes": {
+        "scene": 7,
+        "core-prog": 11,
+        "fringe": 15,
+        "wildcard": 2,
+        "jazz-fusion": 2
+      },
+      "scene": "RIO",
+      "scene_mode": "lineage",
+      "scene_reason": "Lineage mode: the edition traces RIO from the 1978 New London Theatre festival (Henry Cow, Univers Zero, Stormy Six, Etron Fou Leloublan; collective reconstituted at Sunrise Studio, Kirchberg) through Chris Cutler's Recommended Records \u2014 still issuing new avant releases in 2026 (nogroup, ReR Megacorp) \u2014 to carriers still working the idiom (Guapo, Zao and Present at the Carmaux reunions; Compassionizer's chamber avant-rock). Sourced from the Wikipedia RIO page and the ReR Megacorp catalog page fetched this run; Zao enters via PRJ's October avant-garde playlist."
+    },
+    {
+      "week": 10,
+      "date": "2026-10-12",
+      "url": "https://open.spotify.com/playlist/4ick4P78Lw6m9fCxORbm7S",
+      "count": 38,
+      "lanes": {
+        "scene": 5,
+        "core-prog": 9,
+        "fringe": 11,
+        "archive": 5,
+        "jazz-fusion": 1,
+        "wildcard": 7
+      },
+      "scene": "Canterbury '70\u2013'75",
+      "scene_mode": "moment",
+      "scene_reason": "Wheel entry for week 10: one scene, five years \u2014 the Soft Machine splits and the peak run."
+    },
+    {
+      "week": 11,
+      "date": "2026-10-19",
+      "url": "https://open.spotify.com/playlist/2yy0IDkaXGxRwYTA9VipYM",
+      "count": 40,
+      "lanes": {
+        "archive": 14,
+        "scene": 7,
+        "core-prog": 8,
+        "fringe": 7,
+        "wildcard": 1,
+        "jazz-fusion": 3
+      },
+      "scene": "Paris 1970",
+      "scene_mode": "moment",
+      "scene_reason": "Wheel entry for week 10: one scene, five years \u2014 the Soft Machine splits and the peak run."
+    }
+  ],
+  "notes": "week_counter increments each successful Monday run. played_artists = artists already featured (cooldown 8 weeks). played_tracks never repeat. v2: lanes + scene wheel + attribution.jsonl.",
+  "scene_rotation": {
+    "scenes": [
+      {
+        "name": "Japanese prog",
+        "short": "Japan",
+        "mode": "lineage",
+        "angle": "Kenso and Ain Soph's 70s studio sessions through Koenjihyakkei's zeuhl export and Tokyo's current underground \u2014 one unbroken line."
+      },
+      {
+        "name": "Zeuhl / Canterbury descendants",
+        "short": "Zeuhl & Canterbury",
+        "mode": "lineage",
+        "angle": "Magma 1969 and the Canterbury caf\u00e9s through to today's carriers in France, Japan and beyond."
+      },
+      {
+        "name": "Scandinavian",
+        "short": "Scandinavia",
+        "mode": "living",
+        "angle": "What Norway/Sweden/Finland are pressing right now: post-rock melancholy, jazz-trained players, small-label cooperatives."
+      },
+      {
+        "name": "Latin American",
+        "short": "Latin America",
+        "mode": "living",
+        "angle": "Current Argentinian/Chilean/Mexican prog and fusion output; one root (e.g. MIA-era Buenos Aires) allowed if it explains the sound."
+      },
+      {
+        "name": "Eastern European",
+        "short": "Eastern Europe",
+        "mode": "living",
+        "angle": "Today's Polish/Czech/Hungarian scenes \u2014 festivals, listener clubs, and new bands carrying the 70s heritage forward."
+      },
+      {
+        "name": "Israel / Middle East",
+        "short": "Middle East",
+        "mode": "living",
+        "angle": "The active Tel Aviv prog/jazz axis and its diaspora \u2014 current releases, one root permitted."
+      },
+      {
+        "name": "Australian / NZ",
+        "short": "Aus / NZ",
+        "mode": "living",
+        "angle": "What Melbourne/Sydney/Auckland are releasing now: psych-festival culture and jazz-fusion collectives."
+      },
+      {
+        "name": "East Asian jazz",
+        "short": "East Asian Jazz",
+        "mode": "living",
+        "angle": "Seoul/Tokyo/Shanghai jazz-fusion as it stands this year \u2014 technically luminous, culturally restless."
+      },
+      {
+        "name": "Rock In Opposition",
+        "short": "RIO",
+        "mode": "lineage",
+        "angle": "The 1978 movement (Henry Cow, Univers Zero, Present) to today's ReR/Cuneiform torch-carriers."
+      },
+      {
+        "name": "Canterbury scene 1970\u20131975",
+        "short": "Canterbury '70\u2013'75",
+        "mode": "moment",
+        "angle": "One scene, five years \u2014 the Whitstable pubs, Soft Machine splits, and the scene's peak run."
+      },
+      {
+        "name": "Paris 1970: the year zeuhl arrived",
+        "short": "Paris 1970",
+        "mode": "moment",
+        "angle": "City-and-year \u2014 Paris 1970, Koba\u00efa lands, French rock reorganizes around Magma."
+      },
+      {
+        "name": "Lead bass: Chapman Stick & fretless traditions",
+        "short": "Lead Bass",
+        "mode": "microgenre",
+        "angle": "Instrument tradition \u2014 Stick/fretless/8-string players carrying the melody, Levin to today's Bandcamp soloists."
+      },
+      {
+        "name": "Jazztronica",
+        "short": "Jazztronica",
+        "mode": "microgenre",
+        "angle": "Synth beds under jazz improvisation \u2014 the continuum from the 90s Nordic wave to today's practitioners."
+      },
+      {
+        "name": "Dark Jazz",
+        "short": "Dark Jazz",
+        "mode": "microgenre",
+        "angle": "Bohren-grade noir \u2014 slow horns, film-noir air, and who keeps it alive now."
+      },
+      {
+        "name": "Math-rock",
+        "short": "Math-Rock",
+        "mode": "microgenre",
+        "angle": "Louisville origins via toe/TTNG to current Bandcamp tremolo-pickers."
+      },
+      {
+        "name": "Kraut Revival",
+        "short": "Kraut Revival",
+        "mode": "microgenre",
+        "angle": "Motorik 2026 \u2014 who is actually channeling Neu!/Can rather than name-checking them."
+      }
+    ],
+    "note": "index = week_counter mod len. Each entry carries mode (lineage|living|moment|microgenre) + angle. The agent may argue a different mode for the week if the harvest supports it; record scene_mode + scene_reason in state.playlists[] and edition.json. All 16 entries approved by Gene 2026-09-29 \u2014 no pending proposals."
+  }
+}

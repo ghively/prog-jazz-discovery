@@ -1,0 +1,481 @@
+{
+ "name": "Prog & Jazz Discovery \u2014 2026-09-15 \u00b7 Latin America",
+ "description": "Week 4 \u00b7 featured scene: Latin America. Editorial discovery \u2014 core prog / jazz-fusion / fringe lanes.",
+ "images": [
+  {
+   "height": 640,
+   "url": "https://mosaic.scdn.co/640/ab67616d00001e0265f73d7f8cf3c937632c4b40ab67616d00001e027401adfa0828435b65518e86ab67616d00001e028d8eaa93cfe123eb44708581ab67616d00001e02d46c627a37f3cac35dfe1fb3",
+   "width": 640
+  },
+  {
+   "height": 300,
+   "url": "https://mosaic.scdn.co/300/ab67616d00001e0265f73d7f8cf3c937632c4b40ab67616d00001e027401adfa0828435b65518e86ab67616d00001e028d8eaa93cfe123eb44708581ab67616d00001e02d46c627a37f3cac35dfe1fb3",
+   "width": 300
+  },
+  {
+   "height": 60,
+   "url": "https://mosaic.scdn.co/60/ab67616d00001e0265f73d7f8cf3c937632c4b40ab67616d00001e027401adfa0828435b65518e86ab67616d00001e028d8eaa93cfe123eb44708581ab67616d00001e02d46c627a37f3cac35dfe1fb3",
+   "width": 60
+  }
+ ],
+ "followers": null,
+ "total": 34,
+ "tracks": [
+  {
+   "uri": "spotify:track:4DveGzSdH8PjQlO4jaHh1B",
+   "name": "Molden",
+   "artists": [
+    "\u00d8lyp"
+   ],
+   "album": "Molden",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2738d8eaa93cfe123eb44708581",
+   "release_date": "2026-09-08",
+   "duration_ms": 359253,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4DveGzSdH8PjQlO4jaHh1B"
+  },
+  {
+   "uri": "spotify:track:5UZc8Hmpi6xPNWmvxJLNG7",
+   "name": "The Turk / Follow the Wind",
+   "artists": [
+    "Quivira"
+   ],
+   "album": "Quivira",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27365f73d7f8cf3c937632c4b40",
+   "release_date": "2026-09-04",
+   "duration_ms": 356468,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5UZc8Hmpi6xPNWmvxJLNG7"
+  },
+  {
+   "uri": "spotify:track:1q6aGcnb5kmWVYcgtGeXi3",
+   "name": "Temporary Happiness Revival",
+   "artists": [
+    "The Samuel Jackson Five"
+   ],
+   "album": "Temporary Happiness Revival",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2737401adfa0828435b65518e86",
+   "release_date": "2026-09-04",
+   "duration_ms": 432800,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1q6aGcnb5kmWVYcgtGeXi3"
+  },
+  {
+   "uri": "spotify:track:3LqMNCq6dHAgj1KqHiaqbj",
+   "name": "Meat Honey",
+   "artists": [
+    "Ditch the Demon"
+   ],
+   "album": "Meat Honey",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273d46c627a37f3cac35dfe1fb3",
+   "release_date": "2026-09-10",
+   "duration_ms": 182195,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3LqMNCq6dHAgj1KqHiaqbj"
+  },
+  {
+   "uri": "spotify:track:6lgbD5vT02P2eGzufC4X6c",
+   "name": "HEAVENLY",
+   "artists": [
+    "Hopsydian"
+   ],
+   "album": "A Graceful Sin",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2731565113f3ba6f414c9b3fcb6",
+   "release_date": "2026-07-24",
+   "duration_ms": 224892,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6lgbD5vT02P2eGzufC4X6c"
+  },
+  {
+   "uri": "spotify:track:2jWyozgYnDbQdiYl2Topma",
+   "name": "The 1234",
+   "artists": [
+    "The Fierce & the Dead"
+   ],
+   "album": "Regional Theatre",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2735bc2719652a990942600adb4",
+   "release_date": "2026-09-11",
+   "duration_ms": 195462,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2jWyozgYnDbQdiYl2Topma"
+  },
+  {
+   "uri": "spotify:track:1wvqTKEiY37viebTez17Wa",
+   "name": "The Empire State",
+   "artists": [
+    "Built for the Future"
+   ],
+   "album": "2084 Empire",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273843e3e61323243afdc3dadc0",
+   "release_date": "2026-06-05",
+   "duration_ms": 293373,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1wvqTKEiY37viebTez17Wa"
+  },
+  {
+   "uri": "spotify:track:5AvQPcH51VkPMYShOgnWEN",
+   "name": "The Vermin and The Virtue",
+   "artists": [
+    "Artificial Astronaut"
+   ],
+   "album": "When The Familiar Ends",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2732604f5ad4a5db93f412a221c",
+   "release_date": "2026-06-12",
+   "duration_ms": 329777,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5AvQPcH51VkPMYShOgnWEN"
+  },
+  {
+   "uri": "spotify:track:1YsIOaE65UOT2vUYeW0svi",
+   "name": "ILL",
+   "artists": [
+    "Marceline"
+   ],
+   "album": "In Spite of Time",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27337696c081bf2edcd52e99f3b",
+   "release_date": "2026-08-13",
+   "duration_ms": 338349,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1YsIOaE65UOT2vUYeW0svi"
+  },
+  {
+   "uri": "spotify:track:5MxCaceNSrQiTCKEz3dhQT",
+   "name": "MC Uirapuru",
+   "artists": [
+    "DJ URUTAU"
+   ],
+   "album": "Ornitofagia",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27339bd63767a88e358019290a1",
+   "release_date": "2026-08-31",
+   "duration_ms": 121846,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5MxCaceNSrQiTCKEz3dhQT"
+  },
+  {
+   "uri": "spotify:track:7LAr61uicUhPTs8JRcgbsJ",
+   "name": "Death",
+   "artists": [
+    "hubris."
+   ],
+   "album": "White Shores",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273111344fc1eded3edb4e32391",
+   "release_date": "2026-09-10",
+   "duration_ms": 508452,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7LAr61uicUhPTs8JRcgbsJ"
+  },
+  {
+   "uri": "spotify:track:2jKsP66gOCm0FJKEhuZ6yd",
+   "name": "Shoal",
+   "artists": [
+    "St. Barbe"
+   ],
+   "album": "Shoal",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273341373f32c808a435de4381b",
+   "release_date": "2026-02-18",
+   "duration_ms": 263213,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2jKsP66gOCm0FJKEhuZ6yd"
+  },
+  {
+   "uri": "spotify:track:0CUQSWHVD1Pja0uEWmEXJj",
+   "name": "May the games begin",
+   "artists": [
+    "Irene Aranda",
+    "Don Malfon",
+    "Ami Yamasaki"
+   ],
+   "album": "MAY",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273002e61ad2cd83172c6ccf3e1",
+   "release_date": "2026-08-21",
+   "duration_ms": 299500,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0CUQSWHVD1Pja0uEWmEXJj"
+  },
+  {
+   "uri": "spotify:track:4sjT8tgB4qaYdablbmn0im",
+   "name": "Nature's God",
+   "artists": [
+    "Believe"
+   ],
+   "album": "Nature's God",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2737bdf107be12fd8eefb2133eb",
+   "release_date": "2026-08-21",
+   "duration_ms": 798466,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4sjT8tgB4qaYdablbmn0im"
+  },
+  {
+   "uri": "spotify:track:5QReIH9VMDvs0UMDDCUeqf",
+   "name": "Entheotheosis",
+   "artists": [
+    "Kolm"
+   ],
+   "album": "Umbra",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27347919b9adf3bcbdaa7f2531e",
+   "release_date": "2018-08-24",
+   "duration_ms": 450000,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5QReIH9VMDvs0UMDDCUeqf"
+  },
+  {
+   "uri": "spotify:track:1qswZl8uMCrxRhGIFKreRx",
+   "name": "Ricemeat",
+   "artists": [
+    "Crying Laughing"
+   ],
+   "album": "Ricemeat",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273bbe9927cb720926114a3e0fa",
+   "release_date": "2026-08-12",
+   "duration_ms": 116065,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1qswZl8uMCrxRhGIFKreRx"
+  },
+  {
+   "uri": "spotify:track:06fNdTImfNYELjxlrnr8Mr",
+   "name": "The Cheerleading Elite",
+   "artists": [
+    "AV Sunset"
+   ],
+   "album": "The Cheerleading Elite",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273ea4eaab10d94a464cf9383bc",
+   "release_date": "2026-07-06",
+   "duration_ms": 386929,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/06fNdTImfNYELjxlrnr8Mr"
+  },
+  {
+   "uri": "spotify:track:0oiDCPDeFiY4QnihnrbplF",
+   "name": "Sapphire",
+   "artists": [
+    "Walakos"
+   ],
+   "album": "Baseline Distortion",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273ab8d760a4dc45985f4f419dd",
+   "release_date": "2026-08-07",
+   "duration_ms": 271000,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0oiDCPDeFiY4QnihnrbplF"
+  },
+  {
+   "uri": "spotify:track:1Vseh9OV3UGBlIzP1KpazM",
+   "name": "BACCANALE",
+   "artists": [
+    "TO DIE ON ICE"
+   ],
+   "album": "PANORAMICA DEGLI ABISSI",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273c16acd68845780956e636b75",
+   "release_date": "2026-02-06",
+   "duration_ms": 276680,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1Vseh9OV3UGBlIzP1KpazM"
+  },
+  {
+   "uri": "spotify:track:6FBSd6grNLJftTGU4dRdTQ",
+   "name": "Tiemblatierra",
+   "artists": [
+    "Lobo del Hombre"
+   ],
+   "album": "KYHYJE",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27365cae7e8bcdede1c0c1173fa",
+   "release_date": "2026-01-03",
+   "duration_ms": 300199,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6FBSd6grNLJftTGU4dRdTQ"
+  },
+  {
+   "uri": "spotify:track:7uPkN9U3D1tvC7ymPvvxGG",
+   "name": "Tloque Nahuaque",
+   "artists": [
+    "Teonanacatl"
+   ],
+   "album": "Tloque Nahuaque",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2739f6299fd9febd5b1a14c230e",
+   "release_date": "2026-08-14",
+   "duration_ms": 378000,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7uPkN9U3D1tvC7ymPvvxGG"
+  },
+  {
+   "uri": "spotify:track:7n0y9YG8XWZ1I9pgZkfRku",
+   "name": "Colosso",
+   "artists": [
+    "Papangu"
+   ],
+   "album": "Celestial",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2739ed37ffc52e1b75eff8716e2",
+   "release_date": "2026-08-07",
+   "duration_ms": 395213,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7n0y9YG8XWZ1I9pgZkfRku"
+  },
+  {
+   "uri": "spotify:track:2MaB84nqWxwEtPPX2dOUkS",
+   "name": "Ventus",
+   "artists": [
+    "Sistemas Inestables"
+   ],
+   "album": "Vestigium",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273a1b4942412f43cd8cac783aa",
+   "release_date": "2026-08-14",
+   "duration_ms": 454000,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2MaB84nqWxwEtPPX2dOUkS"
+  },
+  {
+   "uri": "spotify:track:47lig5qO2BdC9h4kvhiRe4",
+   "name": "Corre hacia tu vida",
+   "artists": [
+    "Trig\u00e9mino",
+    "Jorge Minissale",
+    "Juan \"Pollo\" Raffo",
+    "Fernando Samalea",
+    "Lalo Calello",
+    "H\u00e9ctor \"Cote\" Conrado"
+   ],
+   "album": "Corre hacia tu vida",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273699b93eef813a815e35d10e6",
+   "release_date": "2025-12-19",
+   "duration_ms": 260421,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/47lig5qO2BdC9h4kvhiRe4"
+  },
+  {
+   "uri": "spotify:track:5RYTux9Ksp15E832Hr7WXY",
+   "name": "Las Palabras",
+   "artists": [
+    "Florazar"
+   ],
+   "album": "La Tension Entre",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273b7798f3a964fd9224db9f3f3",
+   "release_date": "2025-11-11",
+   "duration_ms": 259500,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5RYTux9Ksp15E832Hr7WXY"
+  },
+  {
+   "uri": "spotify:track:2CGbNHD25QrxqSKg87Kdgg",
+   "name": "Pareidolia",
+   "artists": [
+    "Cherc\u00e1n"
+   ],
+   "album": "Pareidolia",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273a8922bc9c3c7609abfc10dc5",
+   "release_date": "2026-09-04",
+   "duration_ms": 376314,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2CGbNHD25QrxqSKg87Kdgg"
+  },
+  {
+   "uri": "spotify:track:2aiFSnI2HvT7tpVWaCCAcU",
+   "name": "Oda a Violencia Rivas",
+   "artists": [
+    "Odisea Tango XXII"
+   ],
+   "album": "Y Nosotros lo Hemos Matado",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273004296fcd2c152b2fe3651dd",
+   "release_date": "2026-04-14",
+   "duration_ms": 171096,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2aiFSnI2HvT7tpVWaCCAcU"
+  },
+  {
+   "uri": "spotify:track:7J9z7ujGFICKZQbDYZPu1i",
+   "name": "Driving Through Flood Water",
+   "artists": [
+    "Camila Nebbia",
+    "Marilyn Crispell",
+    "Lesley Mok"
+   ],
+   "album": "a reflection distorts over water",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27375485016ec52c048a077f29b",
+   "release_date": "2025-11-21",
+   "duration_ms": 629359,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7J9z7ujGFICKZQbDYZPu1i"
+  },
+  {
+   "uri": "spotify:track:0P4ntUPzcNX5YxDvZ2sZWw",
+   "name": "No me",
+   "artists": [
+    "Diles que no me maten"
+   ],
+   "album": "Escrito en agua",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2733596a668f5b36ea71248a226",
+   "release_date": "2026-06-12",
+   "duration_ms": 293000,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0P4ntUPzcNX5YxDvZ2sZWw"
+  },
+  {
+   "uri": "spotify:track:2rIMoZmeocD9kwTLGdvaxi",
+   "name": "Digital Elephants",
+   "artists": [
+    "Shwesmo",
+    "Yogev Gabay",
+    "Rohith Jayaraman",
+    "Yshai Afterman"
+   ],
+   "album": "Binary Farm",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27346b5f40ef549e45e9d4c2e0e",
+   "release_date": "2019-09-27",
+   "duration_ms": 319561,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2rIMoZmeocD9kwTLGdvaxi"
+  },
+  {
+   "uri": "spotify:track:1ymbpzCx4oQeV4kiiA0HQ3",
+   "name": "Ambrosia and Lamb\u2019s Blood",
+   "artists": [
+    "Shabti"
+   ],
+   "album": "Haze, Cacophony, and White Light",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273bb0090f4278a2e6df57a29ff",
+   "release_date": "2026-08-21",
+   "duration_ms": 314505,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1ymbpzCx4oQeV4kiiA0HQ3"
+  },
+  {
+   "uri": "spotify:track:6UOyEYQqZDNUWeqThGbKEe",
+   "name": "The Experience of Nonexistence",
+   "artists": [
+    "Glorious 70mm"
+   ],
+   "album": "Death Is for Mortals No Longer an Evil, But a Blessing",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2730dc8e2ba47b529c569fa2c6d",
+   "release_date": "2026-09-04",
+   "duration_ms": 457500,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6UOyEYQqZDNUWeqThGbKEe"
+  },
+  {
+   "uri": "spotify:track:2BaYxqJq7LHi5VY39MqL9R",
+   "name": "Ghost Bridge",
+   "artists": [
+    "Hour"
+   ],
+   "album": "Ghost Bridge",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273f65bc828123b1282f19bf93b",
+   "release_date": "2026-08-12",
+   "duration_ms": 564554,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2BaYxqJq7LHi5VY39MqL9R"
+  },
+  {
+   "uri": "spotify:track:0Snkdq3Q14e0p3HPGRh2rL",
+   "name": "Routine I",
+   "artists": [
+    "Blue Lake",
+    "Johan Car\u00f8e",
+    "Jason Dungan"
+   ],
+   "album": "Routine I",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273dfbc1d9ca6c919b45c856570",
+   "release_date": "2026-06-23",
+   "duration_ms": 252000,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0Snkdq3Q14e0p3HPGRh2rL"
+  }
+ ]
+}

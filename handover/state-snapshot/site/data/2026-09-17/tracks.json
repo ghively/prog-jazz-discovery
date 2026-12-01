@@ -1,0 +1,486 @@
+{
+ "name": "Prog & Jazz Discovery — 2026-09-17 · Middle East",
+ "description": "Week 6 · featured scene: Middle East. Editorial discovery — core prog &#x2F; jazz-fusion &#x2F; fringe lanes.",
+ "images": [
+  {
+   "height": 640,
+   "url": "https://mosaic.scdn.co/640/ab67616d00001e02282f2234a03c874256ec2ea0ab67616d00001e022af365875d0abc615694cd8eab67616d00001e02390abe1d4cf1f401c5404b65ab67616d00001e026fad552a25e8231c55e137ec",
+   "width": 640
+  },
+  {
+   "height": 300,
+   "url": "https://mosaic.scdn.co/300/ab67616d00001e02282f2234a03c874256ec2ea0ab67616d00001e022af365875d0abc615694cd8eab67616d00001e02390abe1d4cf1f401c5404b65ab67616d00001e026fad552a25e8231c55e137ec",
+   "width": 300
+  },
+  {
+   "height": 60,
+   "url": "https://mosaic.scdn.co/60/ab67616d00001e02282f2234a03c874256ec2ea0ab67616d00001e022af365875d0abc615694cd8eab67616d00001e02390abe1d4cf1f401c5404b65ab67616d00001e026fad552a25e8231c55e137ec",
+   "width": 60
+  }
+ ],
+ "followers": null,
+ "total": 34,
+ "tracks": [
+  {
+   "uri": "spotify:track:0a7Oeh4He5d4KN6LAeK98U",
+   "name": "Electrical Savior",
+   "artists": [
+    "Crystal Throne"
+   ],
+   "album": "Electrical Savior",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2732af365875d0abc615694cd8e",
+   "release_date": "2026-09-16",
+   "duration_ms": 437700,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0a7Oeh4He5d4KN6LAeK98U"
+  },
+  {
+   "uri": "spotify:track:1nGrG9RRzLNgOD3iaCgVIU",
+   "name": "BACCANALE",
+   "artists": [
+    "TO DIE ON ICE"
+   ],
+   "album": "BACCANALE",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273282f2234a03c874256ec2ea0",
+   "release_date": "2025-12-19",
+   "duration_ms": 276680,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1nGrG9RRzLNgOD3iaCgVIU"
+  },
+  {
+   "uri": "spotify:track:7ufC5gSxPz7oSm6QsAoDvI",
+   "name": "Sound of Soul - Single Edit",
+   "artists": [
+    "End Of Abyss"
+   ],
+   "album": "Sound of Soul",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2736fad552a25e8231c55e137ec",
+   "release_date": "2026-09-16",
+   "duration_ms": 260403,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7ufC5gSxPz7oSm6QsAoDvI"
+  },
+  {
+   "uri": "spotify:track:75IuJ5mhcPjKzMcrwCwuVY",
+   "name": "Harvest Angel",
+   "artists": [
+    "Temple Fang"
+   ],
+   "album": "Lifted from the Wind",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273390abe1d4cf1f401c5404b65",
+   "release_date": "2025-04-20",
+   "duration_ms": 753514,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/75IuJ5mhcPjKzMcrwCwuVY"
+  },
+  {
+   "uri": "spotify:track:71PYAprySf99uUnYmUfr3T",
+   "name": "Shadows of a Man",
+   "artists": [
+    "Luiz Toffoli",
+    "Alirio Netto",
+    "Felipe Andreoli",
+    "Pedro Tinello"
+   ],
+   "album": "The Raven",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2737a4cd2b81d30981303e143ab",
+   "release_date": "2026-09-04",
+   "duration_ms": 354195,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/71PYAprySf99uUnYmUfr3T"
+  },
+  {
+   "uri": "spotify:track:0tEy3eFIbZoixosoNyFeXV",
+   "name": "Deluded",
+   "artists": [
+    "Seed"
+   ],
+   "album": "Illuso",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2734c7f11ff092641367985e242",
+   "release_date": "2026-09-16",
+   "duration_ms": 219173,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0tEy3eFIbZoixosoNyFeXV"
+  },
+  {
+   "uri": "spotify:track:1GtLXnvdBqvhCIZMTjg1mz",
+   "name": "On the Way Down - Alt.",
+   "artists": [
+    "Team Dokus"
+   ],
+   "album": "Team Dokus",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273ba4d9f5ea650538c2f9dc94a",
+   "release_date": "2026-05-08",
+   "duration_ms": 360104,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1GtLXnvdBqvhCIZMTjg1mz"
+  },
+  {
+   "uri": "spotify:track:7vwYb1PAQWgMjj0nuHdTJf",
+   "name": "Velvet",
+   "artists": [
+    "Dunes"
+   ],
+   "album": "Velvet",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2736d01de1b75ba5fd2788dc07e",
+   "release_date": "2026-09-09",
+   "duration_ms": 328227,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7vwYb1PAQWgMjj0nuHdTJf"
+  },
+  {
+   "uri": "spotify:track:5elfbMw1duZUaXwrTwGJO8",
+   "name": "Fantasy",
+   "artists": [
+    "Uriel Herman",
+    "maayan doari",
+    "Haim Peskoff",
+    "Avri Borochov",
+    "Uriel Weinberger"
+   ],
+   "album": "Different Eyes",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273f054d852985f8f08c1e56304",
+   "release_date": "2023-06-30",
+   "duration_ms": 370243,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5elfbMw1duZUaXwrTwGJO8"
+  },
+  {
+   "uri": "spotify:track:2RYWPwWOUQ1MpfSmnFeVwY",
+   "name": "Nigun",
+   "artists": [
+    "Itamar Borochov"
+   ],
+   "album": "Nigun",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273fbcd33f79ab9011ada0a85e2",
+   "release_date": "2026-08-21",
+   "duration_ms": 409086,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2RYWPwWOUQ1MpfSmnFeVwY"
+  },
+  {
+   "uri": "spotify:track:4fPUc97yDXTYcA9qnJuDh7",
+   "name": "Israeli Jazz",
+   "artists": [
+    "Marbin"
+   ],
+   "album": "Israeli Jazz",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2736e7e29a8f369c59f0d76de80",
+   "release_date": "2018-03-15",
+   "duration_ms": 460506,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4fPUc97yDXTYcA9qnJuDh7"
+  },
+  {
+   "uri": "spotify:track:080D9CKASKmJx8dvgrkXYW",
+   "name": "Brothers - Beno Remix",
+   "artists": [
+    "Sefi Zisling",
+    "Ben Hendler"
+   ],
+   "album": "Brothers (Beno Edit / Remix)",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27383c4546b990576edb9dcadc7",
+   "release_date": "2026-04-02",
+   "duration_ms": 276011,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/080D9CKASKmJx8dvgrkXYW"
+  },
+  {
+   "uri": "spotify:track:12diTcbnK9qfb6UYwYsFww",
+   "name": "Zajal",
+   "artists": [
+    "Ibrahim Maalouf"
+   ],
+   "album": "Trumpets of Michel-Ange",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2736b974bc3b2fc40c6c8506aff",
+   "release_date": "2024-09-20",
+   "duration_ms": 289000,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/12diTcbnK9qfb6UYwYsFww"
+  },
+  {
+   "uri": "spotify:track:4VphI9dm5VEwzBpl7gC5m5",
+   "name": "Forest Bathing 森林浴",
+   "artists": [
+    "Yazz Ahmed"
+   ],
+   "album": "Shinrin Yoku",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2739e16cf8b183d33c2cc972ea7",
+   "release_date": "2026-05-29",
+   "duration_ms": 282614,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4VphI9dm5VEwzBpl7gC5m5"
+  },
+  {
+   "uri": "spotify:track:0y8q4NNuPRmvK5TgnCoSom",
+   "name": "Once Upon a Melody",
+   "artists": [
+    "Shalosh"
+   ],
+   "album": "What We Are Made Of",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2732698e7563520e1215271df6a",
+   "release_date": "2026-03-27",
+   "duration_ms": 231600,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0y8q4NNuPRmvK5TgnCoSom"
+  },
+  {
+   "uri": "spotify:track:6wl7VgpiktlBajMANgBMos",
+   "name": "Idob",
+   "artists": [
+    "Sasi Shalom"
+   ],
+   "album": "Idob",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2734dbc7e5c24c04beacf53f679",
+   "release_date": "2022-10-09",
+   "duration_ms": 268496,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6wl7VgpiktlBajMANgBMos"
+  },
+  {
+   "uri": "spotify:track:08ZJjhxv5q4WV1BKJ5sevc",
+   "name": "Movement Twelve - Lament",
+   "artists": [
+    "Omri Mor",
+    "Yosef Gutman"
+   ],
+   "album": "Melodies Of Light",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273767100bc39427b0c4954104e",
+   "release_date": "2023-10-13",
+   "duration_ms": 147373,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/08ZJjhxv5q4WV1BKJ5sevc"
+  },
+  {
+   "uri": "spotify:track:5s1HCAMaeSPoIthDe5ss8y",
+   "name": "Sleigh Ride",
+   "artists": [
+    "Dan Pugach Nonet"
+   ],
+   "album": "Sleigh Ride",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273e99e916f7fbf68bc059b9354",
+   "release_date": "2017-12-01",
+   "duration_ms": 195877,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5s1HCAMaeSPoIthDe5ss8y"
+  },
+  {
+   "uri": "spotify:track:3dFdLh2t0AxP9dIevv4om4",
+   "name": "One Cymbole",
+   "artists": [
+    "Assif Tsahar",
+    "Ori Kaplan",
+    "Daniel Sarid"
+   ],
+   "album": "Cries of Disillusion",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27325a0be1ba6c2259459a896d6",
+   "release_date": "2001-01-01",
+   "duration_ms": 431720,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3dFdLh2t0AxP9dIevv4om4"
+  },
+  {
+   "uri": "spotify:track:2SPwgQ7lyEuNs6OWioSjM2",
+   "name": "Euphorie",
+   "artists": [
+    "GROS COEUR"
+   ],
+   "album": "Vague Scélérate",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273bce6a9f7c92684f19059cdee",
+   "release_date": "2025-11-21",
+   "duration_ms": 438440,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2SPwgQ7lyEuNs6OWioSjM2"
+  },
+  {
+   "uri": "spotify:track:6n1Vuf1eaqjXKR50Ss9ElD",
+   "name": "World in a Glass Jar",
+   "artists": [
+    "Moon Mother"
+   ],
+   "album": "Meadowlands",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273b832f6412c9c82d77ec3eebe",
+   "release_date": "2026-02-06",
+   "duration_ms": 308320,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6n1Vuf1eaqjXKR50Ss9ElD"
+  },
+  {
+   "uri": "spotify:track:4JC6fQW44qSu2vMsoUhCDg",
+   "name": "Maldição - 2016-2026",
+   "artists": [
+    "Oruã"
+   ],
+   "album": "Maldição (2016-2026)",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2731db04d435a6959274e6026c8",
+   "release_date": "2026-09-15",
+   "duration_ms": 522275,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4JC6fQW44qSu2vMsoUhCDg"
+  },
+  {
+   "uri": "spotify:track:3ua4LXWDCwUDuj5kMVWOEL",
+   "name": "De-empty",
+   "artists": [
+    "Macro/micro",
+    "Veronika Coassolo"
+   ],
+   "album": "A.fter I.ntelligence",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273c28c16521d5258c18eace590",
+   "release_date": "2026-06-23",
+   "duration_ms": 508753,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3ua4LXWDCwUDuj5kMVWOEL"
+  },
+  {
+   "uri": "spotify:track:4tt42ehqWDISMVJ50OJ2Ow",
+   "name": "Hayom",
+   "artists": [
+    "Eli Levin",
+    "Irving Kairey"
+   ],
+   "album": "Hayom",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27388e33f1cc431653e31a4bbb9",
+   "release_date": "2026-08-28",
+   "duration_ms": 269090,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4tt42ehqWDISMVJ50OJ2Ow"
+  },
+  {
+   "uri": "spotify:track:3cntzPV6ymDoEOC3qQA3Se",
+   "name": "A Traveling Light",
+   "artists": [
+    "Rejoicer"
+   ],
+   "album": "California Space Craft",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273661d6c4ff17a88baf3d36ffb",
+   "release_date": "2026-03-20",
+   "duration_ms": 212914,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3cntzPV6ymDoEOC3qQA3Se"
+  },
+  {
+   "uri": "spotify:track:2SCcdtlvpJunqnLnsspCeu",
+   "name": "Escape from Snake Island",
+   "artists": [
+    "Or Kantor"
+   ],
+   "album": "Snake Island",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2730c4a60150471e30bb1ed96fd",
+   "release_date": "2025-11-21",
+   "duration_ms": 198068,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2SCcdtlvpJunqnLnsspCeu"
+  },
+  {
+   "uri": "spotify:track:5T9FuQnjR2VMqE7g2frh8z",
+   "name": "Sama Dom",
+   "artists": [
+    "Ben Aylon",
+    "Baye Dame Bou Yaye",
+    "Beuz MC"
+   ],
+   "album": "AIR SENEGAL",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2735596bc138f852f7d2dba523c",
+   "release_date": "2026-02-27",
+   "duration_ms": 342320,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5T9FuQnjR2VMqE7g2frh8z"
+  },
+  {
+   "uri": "spotify:track:7yeptms13BcYZULsy0bbl2",
+   "name": "Dream",
+   "artists": [
+    "Asaf Sirkis"
+   ],
+   "album": "The Monk",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27339355c4b2d3c99ae1ff5f5b6",
+   "release_date": "2014-07-31",
+   "duration_ms": 412626,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7yeptms13BcYZULsy0bbl2"
+  },
+  {
+   "uri": "spotify:track:7h38c40tFe2HvwTw8yzA54",
+   "name": "Estela",
+   "artists": [
+    "Gerardo Nuñez"
+   ],
+   "album": "Estela",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273b06a08e42e0df63ce7ddac60",
+   "release_date": "2026-02-03",
+   "duration_ms": 106853,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7h38c40tFe2HvwTw8yzA54"
+  },
+  {
+   "uri": "spotify:track:74sGr91cCTExwCoOMGCIX4",
+   "name": "The Last Resort",
+   "artists": [
+    "Signal Meridian"
+   ],
+   "album": "The Last Resort",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2739797722b17e102d0e75c5177",
+   "release_date": "2026-09-16",
+   "duration_ms": 258213,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/74sGr91cCTExwCoOMGCIX4"
+  },
+  {
+   "uri": "spotify:track:35HOFnE9926iC18GqMiDlr",
+   "name": "Lumae",
+   "artists": [
+    "Spacetactular"
+   ],
+   "album": "Lumae",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273e909ae118cdb1784bafe2b5c",
+   "release_date": "2026-06-19",
+   "duration_ms": 136935,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/35HOFnE9926iC18GqMiDlr"
+  },
+  {
+   "uri": "spotify:track:3kHdwhEfht1uRmcYbgTzfb",
+   "name": "Living in Liminal Spaces",
+   "artists": [
+    "SOFT VEIN"
+   ],
+   "album": "All We've Known of Heaven",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273e7607490648a2209b3729afc",
+   "release_date": "2026-09-04",
+   "duration_ms": 192034,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3kHdwhEfht1uRmcYbgTzfb"
+  },
+  {
+   "uri": "spotify:track:41ZCsPg4tsD8cvOOYJPiON",
+   "name": "Your Majesty",
+   "artists": [
+    "Buddha Boy aka Bodhi",
+    "Maze 022",
+    "Mahesh Vinayakram"
+   ],
+   "album": "33 GLIMPSES OF THE ETERNAL",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273d38b5f1ff2ef7fbd0f9fdc9d",
+   "release_date": "2026-08-07",
+   "duration_ms": 220160,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/41ZCsPg4tsD8cvOOYJPiON"
+  },
+  {
+   "uri": "spotify:track:6nAFuB7oETh8jeyxCyZU8z",
+   "name": "Routine I",
+   "artists": [
+    "Jason Dungan",
+    "Johan Carøe",
+    "Blue Lake"
+   ],
+   "album": "Mornings with Rita",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2730c6235ad33ee65ede4919810",
+   "release_date": "2026-07-30",
+   "duration_ms": 252000,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6nAFuB7oETh8jeyxCyZU8z"
+  }
+ ]
+}

@@ -1,0 +1,2021 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The living line: Tel Aviv to Beirut to Addis · 2026-09-17 · Middle East — Now Spinning</title>
+<meta name="description" content="Liner notes for the 2026-09-17 edition: 34 tracks, every source linked.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%2315110e'/><circle cx='50' cy='50' r='15' fill='%23ff6b1a'/><circle cx='50' cy='50' r='4' fill='%2315110e'/></svg>">
+<link rel="alternate" type="application/rss+xml" title="Now Spinning" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Permanent+Marker&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --paper:#161210; --paper-2:#1d1814; --paper-3:#28211b;
+  --card:#f1e8d4; --card-2:#e4dac3;
+  --kraft:#c9a062; --kraft-2:#a67d44;
+  --wood:#6a4a2b; --wood-2:#45301b; --wood-3:#2e2014;
+  --vinyl:#0e0b09; --vinyl-2:#1a1512;
+  --ink:#efe6d4; --ink-2:#b9ac98; --ink-3:#8a7d6c; --rule:rgba(239,230,212,.14);
+  --sticker:#ff6b1a; --sticker-2:#ff4fa3; --accent-ink:#1a0f05; --sticker-ink:#1a0f05;
+  --marker:#1d3f7c; --marker-light:#8fb0ec;
+  --spotify:#1db954;
+  --tape:rgba(255,236,170,.38);
+  --shadow:0 1px 2px rgba(0,0,0,.5), 0 18px 34px -12px rgba(0,0,0,.7);
+  --display:'Bricolage Grotesque',system-ui,sans-serif;
+  --body:'Newsreader',Georgia,serif;
+  --hand:'Permanent Marker',cursive;
+  --measure:66ch;
+  color-scheme:dark;
+}
+*{box-sizing:border-box; margin:0}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip}
+body{overflow-x:clip}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{
+  color:var(--ink);
+  background:
+    radial-gradient(ellipse 70% 38% at 50% -4%, color-mix(in srgb, var(--sticker) 16%, transparent), transparent 70%),
+    radial-gradient(ellipse 40% 30% at 100% 60%, color-mix(in srgb, var(--sticker-2) 8%, transparent), transparent 70%),
+    var(--paper);
+  font-family:var(--body); font-size:1.0625rem; line-height:1.55;
+  font-optical-sizing:auto; min-height:100vh; position:relative;
+  transition:background .35s, color .35s;
+}
+body::before{ /* paper grain */
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:0; opacity:.5; mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .28 0 0 0 .18 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity:.22; mix-blend-mode:screen;
+}
+a{color:inherit; text-decoration:underline; text-decoration-color:var(--kraft); text-underline-offset:.14em; text-decoration-thickness:.08em}
+a:hover{text-decoration-color:var(--sticker)}
+img{max-width:100%}
+button{font:inherit; color:inherit}
+:focus-visible{outline:3px solid var(--sticker); outline-offset:3px; border-radius:2px}
+.wrap{position:relative; z-index:1; max-width:76rem; margin:0 auto; padding:0 clamp(1rem,3vw,2.4rem) 5rem}
+.hand{font-family:var(--hand)}
+.prose{max-width:var(--measure)}
+.prose p{margin:0 0 1.05em; font-size:1.125rem; line-height:1.6}
+.prose p.lead{font-size:1.35rem; line-height:1.45; font-style:italic; color:var(--ink-2)}
+.deck,.standfirst{color:var(--ink-2)}
+.prose p.dpara.first::first-letter, .prose p.feature-lead::first-letter{
+  float:left; font-family:var(--display); font-weight:800; font-size:4.6em; line-height:.78;
+  padding:.08em .12em 0 0; color:var(--sticker);
+}
+h1,h2,h3,h4{font-family:var(--display); font-weight:700; line-height:1.02; letter-spacing:-.015em; text-wrap:balance}
+
+/* ---- masthead ---- */
+.masthead{display:grid; grid-template-columns:1fr auto; align-items:end; gap:1rem 2rem; padding:1.6rem 0 1rem}
+@media(max-width:700px){.masthead{grid-template-columns:1fr}}
+.logo{display:inline-flex; align-items:baseline; gap:.5rem; text-decoration:none; color:inherit}
+.logo .word{
+  font-family:var(--display); font-weight:800; font-stretch:80%; font-size:clamp(2.6rem,7.5vw,5.4rem);
+  line-height:.85; letter-spacing:-.04em; text-transform:lowercase;
+}
+.logo .word b{font-weight:800; background:linear-gradient(90deg, var(--sticker), var(--sticker-2) 55%, #ffd23f); -webkit-background-clip:text; background-clip:text; color:transparent}
+.logo .badge{
+  width:1.1em; height:1.1em; border-radius:50%; align-self:center; flex:0 0 auto; font-size:clamp(2rem,5.6vw,4rem);
+  background:radial-gradient(circle, var(--sticker-2) 0 27%, #0a0808 28% 100%); box-shadow:0 0 0 1px rgba(255,255,255,.12), 0 6px 16px rgba(0,0,0,.6);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);
+  position:relative; animation:turn 9s linear infinite;
+}
+.logo .badge::after{content:""; position:absolute; inset:0; border-radius:50%;
+  background:repeating-radial-gradient(circle, transparent 0 2px, rgba(255,255,255,.045) 2px 3px)}
+@media(prefers-reduced-motion:reduce){.logo .badge{animation:none}}
+.masthead .strap{font-family:var(--body); font-style:italic; font-size:1.05rem; color:var(--ink-2); margin-top:.5rem; max-width:34rem}
+.masthead .tools{display:flex; gap:.6rem; align-items:center; justify-self:end}
+.open-sign{font-family:var(--hand); font-size:1.15rem; color:var(--marker-light); transform:rotate(-2deg); display:inline-block; text-shadow:0 0 14px color-mix(in srgb, var(--marker-light) 60%, transparent)}
+.stats-row{
+  display:flex; flex-wrap:wrap; gap:.4rem 2.2rem; align-items:baseline; padding:.8rem 1rem .9rem; margin:.4rem 0 .2rem;
+  background:var(--card); color:#5b5044; font-family:var(--display); font-size:.95rem; box-shadow:var(--shadow);
+  -webkit-mask:linear-gradient(#000,#000) top/100% calc(100% - 7px) no-repeat, radial-gradient(circle at 7px 100%, transparent 0 4px, #000 4.5px) bottom/14px 7px repeat-x;
+  mask:linear-gradient(#000,#000) top/100% calc(100% - 7px) no-repeat, radial-gradient(circle at 7px 100%, transparent 0 4px, #000 4.5px) bottom/14px 7px repeat-x;
+}
+.stats-row .stat .n{color:#1f1a15}
+.stats-row .stat .n{font-weight:800; color:#1f1a15; font-size:1.15rem; margin-right:.3rem; font-variant-numeric:tabular-nums}
+.stats-row .lede{flex:1 1 100%; font-family:var(--body); font-style:italic; margin-bottom:-.2rem}
+@media(min-width:900px){.stats-row .lede{flex:0 1 auto; margin-right:auto}}
+nav.blogstrip{
+  display:flex; gap:1.4rem; align-items:center; flex-wrap:wrap; padding:.7rem 0; margin-bottom:2rem;
+  border-top:1px solid var(--rule); border-bottom:3px double var(--rule);
+  font-family:var(--display); font-weight:600; font-size:1rem;
+}
+nav.blogstrip a{text-decoration:none; padding:.2rem 0; border-bottom:2px solid transparent}
+nav.blogstrip a:hover,nav.blogstrip a.nav-active{border-bottom-color:var(--sticker)}
+nav.blogstrip .right{margin-left:auto; font-family:var(--body); font-style:italic; font-weight:400; color:var(--ink-2)}
+
+/* ---- the record (hero + edition head + modal) ---- */
+.record{position:relative; width:min(100%,520px); aspect-ratio:1.42; margin:0 auto}
+.record .sleeve-big{position:absolute; left:0; top:0; width:70.4%; height:100%; z-index:2; overflow:hidden; border-radius:2px; background:var(--card); box-shadow:var(--shadow)}
+.record .sleeve-big img{width:100%; height:100%; object-fit:cover; display:block}
+.record .sleeve-big .corner{position:absolute; inset:0; border:1px solid rgba(255,245,220,.25); box-shadow:inset 0 0 40px rgba(60,35,8,.28)}
+.record .sleeve-big::after{ /* a strip of tape */
+  content:""; position:absolute; top:-6px; left:38%; width:24%; height:18px; background:var(--tape);
+  transform:rotate(-2deg); box-shadow:0 1px 2px rgba(0,0,0,.15);
+}
+.disc{
+  position:absolute; z-index:1; top:4%; left:3%; width:64.8%; aspect-ratio:1; border-radius:50%;
+  background:
+    radial-gradient(circle at 50% 50%, var(--vinyl) 0 15.5%, transparent 15.8%),
+    repeating-radial-gradient(circle at 50% 50%, #121010 0 1.4px, #1d1a1a 1.4px 3.2px);
+  box-shadow:0 10px 24px rgba(0,0,0,.45);
+  transform:translateX(0);
+  transition:transform .9s cubic-bezier(.2,.8,.2,1);
+}
+.disc::after{
+  content:attr(data-label); position:absolute; inset:32%; border-radius:50%;
+  background:radial-gradient(circle at 38% 32%, #ff9a5c, var(--sticker) 68%);
+  display:grid; place-items:center; text-align:center; padding:.5rem;
+  font-family:var(--display); font-weight:800; font-size:.62rem; line-height:1.2; letter-spacing:.02em; color:var(--sticker-ink);
+  text-transform:uppercase; box-shadow:inset 0 0 0 1px rgba(0,0,0,.2);
+}
+.disc::before{content:""; position:absolute; z-index:2; left:50%; top:50%; width:9px; height:9px; transform:translate(-50%,-50%);
+  border-radius:50%; background:var(--paper); box-shadow:inset 0 1px 2px #000}
+.record.out .disc{transform:translateX(50%)}
+.record.out .disc.spin{animation:spin 6s linear infinite; transform:translateX(50%)}
+@keyframes spin{from{transform:translateX(50%) rotate(0)} to{transform:translateX(50%) rotate(360deg)}}
+@keyframes turn{to{transform:rotate(360deg)}}
+.record .arm{ /* tonearm */
+  position:absolute; z-index:3; right:1%; top:-6%; width:5px; height:60%; transform-origin:top center;
+  background:linear-gradient(180deg,#d9d2c4,#8d867a); border-radius:3px; transform:rotate(-24deg);
+  transition:transform .8s .5s cubic-bezier(.3,.7,.2,1); opacity:0;
+  box-shadow:0 2px 4px rgba(0,0,0,.3);
+}
+.record .arm::before{content:""; position:absolute; top:-10px; left:50%; width:22px; height:22px; transform:translateX(-50%); border-radius:50%; background:#6a6256; box-shadow:inset 0 0 0 4px #b9b1a2}
+.record .arm::after{content:""; position:absolute; bottom:-6px; left:50%; width:14px; height:26px; transform:translateX(-50%) rotate(12deg); background:#2c2622; border-radius:2px}
+.record.out .arm{opacity:1; transform:rotate(-6deg)}
+@media(prefers-reduced-motion:reduce){.disc,.record .arm{transition:none}.record.out .disc.spin{animation:none}}
+
+/* ---- colour band (hero + edition head) ---- */
+[data-band]{position:relative; margin:0 calc(50% - 50vw) 0; padding:clamp(1.6rem,4vw,3.4rem) calc(50vw - 50% + clamp(1rem,3vw,2.4rem)) clamp(1.8rem,4vw,3.6rem);
+  background:
+    radial-gradient(ellipse 55% 70% at 88% 8%, rgba(255,255,255,.22), transparent 60%),
+    radial-gradient(ellipse 60% 50% at 0% 100%, rgba(0,0,0,.22), transparent 60%),
+    linear-gradient(118deg, var(--sticker) 0%, var(--sticker) 38%, var(--sticker-2) 100%);
+  color:var(--accent-ink); overflow:hidden; box-shadow:0 30px 60px -30px rgba(0,0,0,.9);}
+[data-band] .kick{color:var(--accent-ink); opacity:.85}
+[data-band] .kick b{color:var(--accent-ink); text-decoration:underline; text-decoration-thickness:.12em; text-underline-offset:.15em}
+[data-band] .deck,[data-band] .standfirst{color:var(--accent-ink); opacity:.92}
+[data-band] .standfirst{border-left-color:var(--accent-ink)}
+[data-band] h1,[data-band] h2{color:var(--accent-ink)}
+[data-band] h2 a:hover,[data-band] h1:hover{color:var(--accent-ink); opacity:.85}
+[data-band] .btn{background:var(--accent-ink); color:var(--sticker); border-color:var(--accent-ink)}
+[data-band] .btn.ghost{background:transparent; color:var(--accent-ink)}
+[data-band] .btn.ghost:hover{background:rgba(255,255,255,.18)}
+[data-band] .record .sleeve-big{box-shadow:0 2px 3px rgba(0,0,0,.35), 0 30px 50px -18px rgba(0,0,0,.6)}
+[data-band] .disc::after{background:radial-gradient(circle at 38% 32%, #fff4e0, var(--card) 68%); color:#1a0f05}
+.ghost-no{position:absolute; right:-.04em; bottom:-.26em; z-index:0; pointer-events:none; user-select:none;
+  font-family:var(--display); font-weight:800; font-stretch:80%; font-size:clamp(9rem,28vw,26rem); line-height:1; letter-spacing:-.06em;
+  color:var(--accent-ink); opacity:.14; mix-blend-mode:multiply}
+[data-band] > *{position:relative; z-index:1}
+[data-band] > .ghost-no{position:absolute; z-index:0}
+/* conveyor belt of this week's sleeves */
+.belt{margin:0 calc(50% - 50vw); background:var(--vinyl); padding:.9rem 0 1.9rem; overflow:hidden; position:relative;
+  box-shadow:inset 0 12px 20px -12px rgba(0,0,0,.8), inset 0 -12px 20px -12px rgba(0,0,0,.8)}
+.belt::before,.belt::after{content:""; position:absolute; top:0; bottom:0; width:12%; z-index:2; pointer-events:none}
+.belt::before{left:0; background:linear-gradient(90deg,var(--vinyl),transparent)}
+.belt::after{right:0; background:linear-gradient(270deg,var(--vinyl),transparent)}
+.belt-track{display:flex; gap:.7rem; width:max-content; animation:belt 60s linear infinite}
+.belt:hover .belt-track{animation-play-state:paused}
+@keyframes belt{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.belt-track{animation:none}}
+.belt img{width:88px; height:88px; object-fit:cover; border-radius:2px; box-shadow:0 2px 4px rgba(0,0,0,.6); transform:rotate(var(--r,0deg)); flex:0 0 auto; background:var(--card)}
+.belt img:nth-child(3n){--r:1.5deg}.belt img:nth-child(3n+1){--r:-1.2deg}.belt img:nth-child(5n){--r:2.2deg}
+.belt-label{position:absolute; right:calc(50vw - 50% + 1.2rem); bottom:.3rem; z-index:3; font-family:var(--hand); font-size:.95rem; color:var(--card); opacity:.8; pointer-events:none; text-shadow:0 1px 3px rgba(0,0,0,.8)}
+
+/* ---- hero (front) ---- */
+.hero{display:grid; grid-template-columns:minmax(280px,520px) 1fr; gap:clamp(1.5rem,4vw,3.5rem); align-items:center; margin:1rem calc(50% - 50vw) 0}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.hero .record{width:100%}
+.kick{font-family:var(--display); font-weight:600; font-size:.95rem; color:var(--ink-2); margin-bottom:.6rem}
+.kick b{color:var(--sticker-2)}
+.hero h2{font-size:clamp(2.2rem,5.4vw,4.4rem); font-weight:800; margin:0 0 .7rem; font-stretch:92%}
+.hero h2 a{text-decoration:none}
+.hero h2 a:hover{color:var(--sticker)}
+.deck{font-size:1.3rem; line-height:1.4; font-style:italic; color:var(--ink-2); max-width:40rem; margin-bottom:1.3rem}
+.actions{display:flex; gap:.8rem; flex-wrap:wrap; align-items:center}
+.btn{display:inline-flex; align-items:center; gap:.5rem; padding:.7rem 1.15rem; border-radius:999px; text-decoration:none;
+  font-family:var(--display); font-weight:700; font-size:.98rem; border:2px solid var(--ink); background:var(--ink); color:#1a1512;
+  transition:transform .15s, background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn .dot{width:.65em; height:.65em; border-radius:50%; background:var(--spotify)}
+.btn.ghost{background:transparent; color:var(--ink)}
+.btn.ghost:hover{background:rgba(255,255,255,.08)}
+.spotify-btn{display:inline-flex; align-items:center; gap:.5rem; padding:.6rem 1.05rem; border-radius:999px; text-decoration:none;
+  font-family:var(--display); font-weight:700; font-size:.95rem; background:var(--spotify); color:#06220f}
+.spotify-btn:hover{filter:brightness(1.06)}
+.ghost-btn{display:inline-flex; align-items:center; gap:.45rem; padding:.6rem 1rem; border-radius:999px; text-decoration:none;
+  font-family:var(--display); font-weight:700; font-size:.9rem; border:1.5px solid currentColor}
+
+/* ---- feature essay ---- */
+.feature{margin:3rem 0 3.5rem; padding-top:0}
+.feature .aside{font-size:1rem; color:var(--ink-2); margin-bottom:1.2rem; font-style:italic}
+.feature .aside .rubric{font-style:normal; display:inline; margin-right:.5rem}
+.feature h3{font-size:clamp(1.6rem,3.4vw,2.4rem); margin:.2rem 0 1rem}
+.srcs{font-size:.95rem; color:var(--ink-2); border-top:1px solid var(--rule); padding-top:.7rem; margin-top:1.2rem; font-style:italic}
+.srcs a{white-space:nowrap}
+.rubric{font-family:var(--display); font-weight:700; font-size:.9rem; color:var(--sticker-2); margin-bottom:.3rem}
+
+/* ---- edition head ---- */
+.edhead{display:grid; grid-template-columns:minmax(260px,440px) 1fr; gap:clamp(1.4rem,4vw,3rem); align-items:center; margin:0 calc(50% - 50vw)}
+@media(max-width:800px){.edhead{grid-template-columns:1fr}}
+.edhead .record{width:100%}
+.edhead h1{font-size:clamp(2.1rem,5vw,4rem); font-weight:800; margin:0 0 .8rem; font-stretch:92%}
+.edhead .deck{margin-bottom:1rem}
+.standfirst{font-size:1.2rem; line-height:1.5; max-width:42rem; margin:1rem 0 1.2rem; padding-left:1rem; border-left:4px solid var(--sticker)}
+
+/* ---- divider cards + crates ---- */
+.shelf-section,.spotlight{margin:3.2rem 0}
+.divider{
+  position:relative; display:inline-block; max-width:100%; background:var(--card); padding:.9rem 1.4rem .7rem 1.2rem;
+  border-radius:3px 14px 3px 3px; transform:rotate(-1deg); box-shadow:var(--shadow); margin-left:.4rem;
+  font-family:var(--hand); font-size:clamp(1.25rem,2.6vw,1.75rem); line-height:1; letter-spacing:.01em; color:#1d3f7c;
+}
+.divider::before{content:""; position:absolute; top:-8px; left:14%; width:30%; height:14px; background:var(--tape); transform:rotate(-1.5deg)}
+.divider .count{display:block; font-family:var(--display); font-weight:700; font-size:.78rem; letter-spacing:.06em; color:var(--ink-2); margin-top:.4rem}
+.shelf-head{display:flex; align-items:flex-end; gap:1.2rem; flex-wrap:wrap; margin-bottom:-.2rem; position:relative; z-index:2}
+.bin-sub{font-size:.95rem; font-style:italic; color:var(--ink-2); padding-bottom:.6rem}
+.shelf-note{font-family:var(--hand); font-size:1.1rem; color:var(--marker-light); transform:rotate(.6deg); padding-bottom:.7rem; max-width:34rem}
+.crate{
+  position:relative; background:
+    linear-gradient(180deg, rgba(255,255,255,.05), transparent 30%),
+    linear-gradient(180deg,#24180f,#0c0908 70%);
+  border:4px solid var(--wood); border-radius:5px; outline:1px solid rgba(255,220,160,.12); outline-offset:-6px;
+  box-shadow:inset 0 18px 40px rgba(0,0,0,.75), inset 0 0 140px -10px color-mix(in srgb, var(--sticker) 42%, transparent), 0 24px 50px -20px rgba(0,0,0,.9);
+  padding:1.6rem 1rem 1.4rem; color:var(--ink);
+}
+.crate::after{content:""; position:absolute; left:0; right:0; bottom:0; height:1.1rem; background:repeating-linear-gradient(90deg, rgba(0,0,0,.08) 0 3px, transparent 3px 11px), linear-gradient(180deg,var(--wood),var(--wood-2)); border-top:1px solid var(--kraft); border-radius:0 0 2px 2px}
+.crate-bar{position:absolute; top:-.9rem; right:1rem; z-index:3; display:flex; gap:.4rem}
+.crate-bar button{
+  display:inline-grid; place-items:center; width:2.1rem; height:2.1rem; border-radius:50%; cursor:pointer;
+  border:1px solid var(--kraft); background:var(--card); color:#1f1a15; font-family:var(--display); font-weight:700; box-shadow:0 2px 6px rgba(0,0,0,.3);
+}
+.crate-bar button:hover{background:var(--sticker); color:var(--sticker-ink)}
+.crate-bar .view{width:auto; padding:0 .8rem; border-radius:999px; font-size:.85rem}
+.crate[data-view="grid"] .crate-bar .nav{display:none}
+.sleeves{display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:1.3rem 1rem; padding:.4rem .2rem .6rem}
+/* the flip view: records standing in a crate, in perspective */
+.crate[data-view="flip"] .sleeves{
+  display:flex; align-items:flex-end; gap:0; overflow-x:auto; overflow-y:hidden; overscroll-behavior-x:contain; scroll-snap-type:x mandatory;
+  perspective:1100px; perspective-origin:50% 40%; padding:1.6rem calc(50% - 95px) 1.2rem; scrollbar-width:none;
+}
+.crate[data-view="flip"] .sleeves::-webkit-scrollbar{display:none}
+.crate[data-view="flip"] .sleeve{
+  flex:0 0 190px; scroll-snap-align:center; margin-right:-96px; transform-style:preserve-3d;
+  transform:rotateY(calc(var(--d,0) * 58deg)) translateZ(calc(var(--a,0) * -200px)) translateY(calc(var(--a,0) * 18px));
+  z-index:calc(100 - var(--zi,0)); opacity:calc(1 - var(--a,0) * .45);
+  transition:transform .25s, opacity .25s;
+}
+.crate[data-view="flip"] .sleeve:last-child{margin-right:0}
+.crate[data-view="flip"] .sleeve:hover,.crate[data-view="flip"] .sleeve:focus-visible{transform:rotateY(calc(var(--d,0) * 58deg)) translateZ(calc(var(--a,0) * -200px)) translateY(-10px); z-index:200}
+.crate[data-view="flip"] .sleeve .hand-note{display:none}
+.crate.few[data-view="flip"] .sleeves{justify-content:center; padding-inline:1rem}
+.crate.few[data-view="flip"] .sleeve{scroll-snap-align:none}
+
+.crate[data-view="grid"] .sleeve{transform:rotate(var(--tilt,0deg)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)); transform-style:preserve-3d}
+.crate[data-view="grid"] .sleeves{perspective:900px}
+
+/* ---- sleeve ---- */
+.sleeve{
+  position:relative; background:var(--card); border-radius:2px; cursor:pointer; outline:none; color:#1f1a15;
+  box-shadow:0 1px 2px rgba(0,0,0,.5), 0 12px 20px -8px rgba(0,0,0,.6);
+  transition:transform .2s cubic-bezier(.2,.9,.3,1.3), box-shadow .2s; transform:rotate(var(--tilt,0deg));
+}
+.crate[data-view="grid"] .sleeve:nth-child(3n+1){--tilt:-1deg}
+.crate[data-view="grid"] .sleeve:nth-child(3n+2){--tilt:.8deg}
+.crate[data-view="grid"] .sleeve:hover,.crate[data-view="grid"] .sleeve:focus-visible{transform:rotate(0) translateY(-8px) scale(1.04); z-index:3; box-shadow:0 4px 6px rgba(0,0,0,.4), 0 26px 40px -10px rgba(0,0,0,.7)}
+.sleeve img{display:block; width:100%; aspect-ratio:1; object-fit:cover; background:var(--card-2)}
+.sleeve.vintage img{filter:sepia(.45) saturate(.75) contrast(.95)}
+.sleeve .spine{padding:.5rem .55rem .55rem; border-top:1px solid rgba(0,0,0,.08)}
+.sleeve .artist{font-family:var(--display); font-weight:700; font-size:.86rem; line-height:1.1; letter-spacing:-.01em}
+.sleeve .title{font-size:.86rem; font-style:italic; color:#5b5044; line-height:1.2; margin-top:.1rem}
+.sleeve .tag{
+  position:absolute; top:-8px; right:-7px; z-index:2; transform:rotate(5deg); max-width:86%; overflow-wrap:anywhere;
+  font-family:var(--display); font-weight:800; font-size:.66rem; letter-spacing:.02em; line-height:1.05; text-transform:lowercase;
+  padding:.32rem .5rem; border-radius:2px; box-shadow:0 2px 5px rgba(0,0,0,.4); transition:transform .2s;
+}
+.sleeve:hover .tag{transform:rotate(1deg) scale(1.06)}
+.sleeve .hype{position:absolute; left:-6px; bottom:2.5rem; transform:rotate(-6deg); z-index:2;
+  background:var(--sticker); color:var(--sticker-ink); font-family:var(--display); font-weight:800; font-size:.72rem; padding:.16rem .45rem; border-radius:2px; box-shadow:0 2px 4px rgba(0,0,0,.35); font-variant-numeric:tabular-nums}
+.sleeve.vintage .hype{background:var(--kraft); color:#1a0f05}
+.sleeve.vintage::after{content:"from the vault"; position:absolute; left:.45rem; top:.45rem; z-index:2; font-family:var(--hand); font-size:.78rem; color:#fff6dc; text-shadow:0 1px 2px rgba(0,0,0,.6); transform:rotate(-4deg)}
+.sleeve .hand-note{position:absolute; left:50%; bottom:2.6rem; transform:translateX(-50%) rotate(-2deg); z-index:2; pointer-events:none; white-space:nowrap; max-width:92%; overflow:hidden; text-overflow:ellipsis;
+  font-family:var(--hand); font-size:.9rem; color:#fff6dc; text-shadow:0 1px 3px rgba(0,0,0,.8)}
+.starburst{
+  position:absolute; top:-14px; left:-12px; z-index:2; width:66px; height:66px; display:grid; place-items:center; transform:rotate(-12deg);
+  color:#fff; font-family:var(--display); font-weight:800; font-size:.6rem; line-height:1.05; text-align:center; letter-spacing:.02em;
+  background:var(--sticker); text-shadow:0 1px 2px rgba(0,0,0,.4);
+  clip-path:polygon(50% 0,61% 12%,76% 6%,79% 22%,95% 24%,88% 38%,100% 50%,88% 62%,95% 76%,79% 78%,76% 94%,61% 88%,50% 100%,39% 88%,24% 94%,21% 78%,5% 76%,12% 62%,0 50%,12% 38%,5% 24%,21% 22%,24% 6%,39% 12%);
+}
+
+/* ---- spotlight ---- */
+.spotlight .divider{color:#1f1a15; background:linear-gradient(120deg, var(--sticker), var(--sticker-2)); color:var(--accent-ink); font-family:var(--display); font-weight:800; font-size:1rem; letter-spacing:.04em; transform:rotate(-.6deg)}
+.spotlight .scene-name{font-size:clamp(1.9rem,4.6vw,3.2rem); font-weight:800; margin:1.1rem 0 .4rem; font-stretch:90%}
+.spotlight .angle{font-size:1.2rem; font-style:italic; color:var(--ink-2); max-width:44rem; margin-bottom:1.2rem}
+
+/* ---- deep dive ---- */
+.deepdive{margin:3rem 0 0; padding-top:2rem; border-top:3px double var(--rule)}
+.deepdive.prose{max-width:none}
+.deepdive h2,.deepdive p,.deepdive .scene-essay{max-width:var(--measure)}
+.deepdive h2{font-size:clamp(1.7rem,3.6vw,2.6rem); margin:.2rem 0 1.2rem}
+.deepdive .mode{font-family:var(--display); font-weight:700; font-size:.95rem; color:var(--sticker-2); margin-bottom:.4rem}
+.deepdive .outro{border-top:1px solid var(--rule); padding-top:1.1rem; margin-top:1.4rem}
+.blocks{margin:1.8rem 0}
+.card,.tree{background:var(--card); color:#1f1a15; padding:1.2rem 1.3rem 1.1rem; border-radius:3px; box-shadow:var(--shadow); position:relative}
+.card::before,.tree::before{content:""; position:absolute; top:-7px; right:12%; width:22%; height:14px; background:var(--tape); transform:rotate(2deg)}
+.card h3,.tree h3{font-size:1.05rem; margin-bottom:.6rem; color:#1d3f7c; font-family:var(--hand); font-weight:400; letter-spacing:.01em}
+.card ul,.card ol,.tree ul{margin:0; padding:0; list-style:none}
+.card li,.tree li{font-size:.98rem; line-height:1.45; padding:.4rem 0; border-top:1px dotted rgba(0,0,0,.18)}
+.card li:first-child,.tree li:first-child{border-top:none}
+.card li b,.tree li b{font-family:var(--display); font-weight:700}
+.scene-notes{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.4rem; align-items:start}
+.trees{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1.6rem}
+.tree .tree-title{font-family:var(--display); font-weight:800; font-size:1.2rem; margin-bottom:.5rem}
+.tree-root-row{display:flex; gap:.7rem; align-items:center; padding-bottom:.6rem; border-bottom:2px solid rgba(0,0,0,.18); margin-bottom:.4rem}
+.tree-root{font-size:.95rem; color:#5b5044; line-height:1.4}
+.tree-items li{display:flex; gap:.7rem; align-items:flex-start; padding-left:1rem; position:relative}
+.tree-items li::before{content:"↳"; position:absolute; left:0; top:.45rem; color:var(--kraft-2)}
+.tree-items img,.tree-root-row img{width:46px; height:46px; object-fit:cover; border-radius:2px; flex:0 0 auto; box-shadow:0 2px 4px rgba(0,0,0,.35); transform:rotate(-2deg)}
+.node-blank{width:46px; height:46px; flex:0 0 auto; border-radius:2px; border:1px dashed rgba(0,0,0,.25)}
+.here-mark{display:inline-block; margin-left:.4rem; padding:.05rem .4rem; border-radius:2px; background:var(--sticker); color:var(--sticker-ink); font-family:var(--display); font-weight:800; font-size:.62rem; vertical-align:.1em}
+.tree-cap{font-family:var(--hand); color:#1d3f7c; font-size:1.05rem; margin-top:.8rem; transform:rotate(-.5deg)}
+.moment-timeline{list-style:none; margin:0; padding:0; border-left:3px solid var(--kraft); max-width:var(--measure)}
+.moment-timeline li{position:relative; padding:.3rem 0 1rem 1.6rem; font-size:1.05rem; line-height:1.5}
+.moment-timeline li::before{content:""; position:absolute; left:-9px; top:.75rem; width:15px; height:15px; border-radius:50%; background:var(--sticker); box-shadow:0 0 0 3px var(--paper)}
+.moment-stamp{display:block; font-family:var(--display); font-weight:800; font-size:.95rem; color:var(--marker-light); margin-bottom:.1rem}
+.microgenre-essay{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.4rem}
+
+/* ---- sign-off ---- */
+.signoff{margin:3rem 0 0; max-width:var(--measure); font-size:1.15rem; line-height:1.55}
+.signoff .sig{font-family:var(--hand); color:var(--marker-light); font-size:1.4rem; display:block; margin-top:.4rem; transform:rotate(-1.5deg)}
+
+/* ---- pull-out modal ---- */
+.modal-back{position:fixed; inset:0; z-index:50; display:none; align-items:center; justify-content:center; padding:1rem;
+  background:rgba(20,14,8,.78); backdrop-filter:blur(4px)}
+.modal-back.open{display:flex}
+.modal{position:relative; display:grid; grid-template-columns:minmax(220px,330px) minmax(280px,520px); max-width:60rem; width:100%; max-height:92vh; overflow:auto;
+  background:var(--paper); color:var(--ink); border-radius:4px; box-shadow:0 40px 90px rgba(0,0,0,.6)}
+@media(max-width:760px){.modal{grid-template-columns:1fr}}
+.record-side{padding:2.2rem 1.6rem 2rem; display:grid; place-items:center; background:linear-gradient(180deg,var(--wood-3),var(--vinyl)); overflow:hidden}
+.record-side .record{width:100%}
+.record-side .disc{box-shadow:0 10px 24px rgba(0,0,0,.7)}
+.liner{padding:2rem 1.9rem 1.6rem; min-width:0}
+.liner .kick{margin-bottom:.4rem}
+.liner h3{font-size:1.65rem; font-weight:800; margin-bottom:.2rem}
+.liner h3 .t{display:block; font-family:var(--body); font-style:italic; font-weight:400; font-size:1.25rem; color:var(--ink-2); letter-spacing:0; margin-top:.15rem}
+.facts{font-family:var(--display); font-size:.9rem; color:var(--ink-2); margin:.6rem 0 1rem; line-height:1.7}
+.facts b{color:var(--ink); font-weight:700}
+.liner p.body{font-size:1.1rem; line-height:1.6; margin-bottom:1rem}
+blockquote.press{background:var(--card); color:#1f1a15; padding:.9rem 1.1rem .8rem; margin:0 0 1.1rem; font-style:italic; font-size:1.02rem; line-height:1.5;
+  transform:rotate(-.6deg); box-shadow:var(--shadow); clip-path:polygon(0 3%,4% 0,98% 1%,100% 96%,95% 100%,2% 99%)}
+.clipping{display:inline-block; background:var(--kraft); color:#1a0f05; padding:.6rem .9rem .55rem; margin-bottom:1.1rem; transform:rotate(.6deg);
+  box-shadow:var(--shadow); clip-path:polygon(1% 0,99% 2%,100% 97%,2% 100%)}
+.clipping .from{font-family:var(--display); font-weight:700; font-size:.78rem; color:#4a3010; margin-bottom:.2rem}
+.clipping a{color:#1a0f05; font-weight:700; text-decoration-color:#1a0f05}
+.clipping .outlet{display:block; font-size:.85rem; color:#4a3010; margin-top:.1rem; font-style:italic}
+.playrow{display:flex; gap:.7rem; align-items:center; flex-wrap:wrap}
+.playrow .ghost-btn{color:var(--ink)}
+.modal-nav{display:flex; justify-content:space-between; gap:.6rem; margin-top:1.4rem; padding-top:.8rem; border-top:1px solid var(--rule); font-family:var(--display); font-size:.92rem}
+.modal-nav button{background:none; border:0; cursor:pointer; padding:.2rem 0; color:var(--ink-2); font-weight:600}
+.modal-nav button:hover{color:var(--sticker)}
+.closer{position:absolute; top:.6rem; right:.8rem; z-index:2; width:2.2rem; height:2.2rem; border-radius:50%; border:0; cursor:pointer;
+  background:var(--card); color:#1f1a15; font-size:1.2rem; line-height:1; box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.closer:hover{background:var(--sticker)}
+
+/* ---- back issues ---- */
+.archive{margin:3.5rem 0 1.5rem}
+.archive-head{display:flex; justify-content:space-between; align-items:baseline; gap:1rem; flex-wrap:wrap; margin-bottom:1.4rem}
+.archive h3{font-size:clamp(1.6rem,3vw,2.2rem)}
+.archive .hint{font-style:italic; color:var(--ink-2)}
+.ledge{position:relative; padding:1.4rem 1rem 0; margin-top:.4rem}
+.ledge::after{content:""; position:absolute; left:-.4rem; right:-.4rem; bottom:-.9rem; height:1.3rem; z-index:0;
+  background:repeating-linear-gradient(90deg, rgba(0,0,0,.08) 0 3px, transparent 3px 11px), linear-gradient(180deg,var(--kraft),var(--wood) 55%, var(--wood-2));
+  border-radius:2px; box-shadow:0 18px 30px -12px rgba(0,0,0,.9), inset 0 1px 0 rgba(255,235,190,.35)}
+.issues{position:relative; z-index:1; display:flex; gap:1.4rem; align-items:flex-end; overflow-x:auto; overscroll-behavior-x:contain; scroll-snap-type:x proximity; padding:1.6rem .4rem 0; scrollbar-width:thin}
+.issue{position:relative; flex:0 0 212px; scroll-snap-align:start; display:block; text-decoration:none; color:inherit; transform:rotate(var(--lean,0deg)); transform-origin:bottom center; transition:transform .3s cubic-bezier(.2,.9,.3,1.25)}
+.issue:nth-child(3n+2){--lean:1.6deg}.issue:nth-child(3n){--lean:-1.2deg}
+.issue:hover,.issue:focus-visible{transform:translateY(-14px) rotate(0); z-index:3}
+.issue .cover{position:relative; background:var(--card); padding:6px 6px 0; border-radius:2px 2px 0 0; box-shadow:0 3px 4px rgba(0,0,0,.55), 0 26px 40px -16px rgba(0,0,0,.9)}
+.issue .cover img{display:block; width:100%; aspect-ratio:1; object-fit:cover; border-radius:1px; transform:none; box-shadow:none}
+.issue .ed{position:absolute; top:-12px; left:-10px; z-index:2; padding:.3rem .55rem; border-radius:2px; transform:rotate(-7deg);
+  background:var(--sticker); color:var(--accent-ink); font-family:var(--display); font-weight:800; font-size:.78rem; letter-spacing:.03em; box-shadow:0 2px 6px rgba(0,0,0,.5)}
+.issue .label{background:var(--card); color:#1f1a15; padding:.6rem .7rem .7rem; border-radius:0 0 2px 2px; border-top:1px dashed rgba(0,0,0,.18); min-height:7.4rem; box-shadow:0 3px 4px rgba(0,0,0,.55)}
+.issue .when{font-family:var(--hand); font-size:.95rem; color:var(--marker); margin:0 0 .25rem}
+.issue h4{font-size:1.05rem; font-weight:800; line-height:1.08; color:#1f1a15}
+.issue .desc{font-size:.86rem; line-height:1.35; color:#5b5044; margin-top:.35rem; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden}
+.issue:hover h4{color:#1f1a15}
+.empty{font-style:italic; color:var(--ink-2)}
+
+/* ---- explore ---- */
+.explore-head h2{font-size:clamp(2rem,5vw,3.6rem); font-weight:800; margin-bottom:.4rem}
+.explore-head p{max-width:46rem; font-size:1.15rem; color:var(--ink-2)}
+.finder{display:flex; gap:.8rem; align-items:center; flex-wrap:wrap; margin:1.6rem 0 1rem}
+.finder input{flex:1 1 18rem; font:inherit; font-size:1.05rem; padding:.7rem 1rem; border-radius:999px; border:1.5px solid var(--kraft); background:var(--card); color:#1f1a15}
+.finder input::placeholder{color:#8a7d6c; font-style:italic}
+.finder .hits{font-family:var(--display); color:var(--ink-2); font-size:.95rem}
+.deepdive{border-top-color:color-mix(in srgb, var(--sticker) 55%, var(--rule))}
+.feature{border-top:3px double color-mix(in srgb, var(--sticker-2) 55%, var(--rule)); padding-top:2rem}
+footer.site{border-top-color:color-mix(in srgb, var(--sticker) 40%, var(--rule))}
+.viewtoggle{display:flex; gap:.2rem; margin:0 0 1.6rem; border-bottom:2px solid var(--rule)}
+.vtab{font-family:var(--hand); font-size:1.15rem; padding:.55rem 1.1rem .45rem; cursor:pointer; border:1px solid var(--rule); border-bottom:0; background:var(--paper-2); color:var(--ink-2); border-radius:8px 8px 0 0; transform:translateY(2px)}
+.vtab.on{background:var(--card); color:#1d3f7c; transform:translateY(0); box-shadow:0 -3px 8px -4px rgba(0,0,0,.25)}
+.viewpane{display:block}
+/* sticker wall: every tag as a filter */
+.sticker-wall{display:flex; flex-wrap:wrap; gap:.5rem .45rem; margin:0 0 2.2rem; padding:1rem 1rem 1.1rem; background:var(--vinyl-2); border-radius:6px; border:1px solid var(--rule)}
+.sticker-wall button{font-family:var(--display); font-weight:800; font-size:.78rem; padding:.3rem .6rem; border-radius:2px; border:0; cursor:pointer; box-shadow:0 2px 4px rgba(0,0,0,.45); transform:rotate(var(--r,0deg)); transition:transform .15s, opacity .15s}
+.sticker-wall button:nth-child(3n){--r:-1.5deg}.sticker-wall button:nth-child(4n){--r:1.6deg}.sticker-wall button:nth-child(7n){--r:-.8deg}
+.sticker-wall button:hover{transform:rotate(0) scale(1.08)}
+.sticker-wall button.off{opacity:.28}
+.sticker-wall .all{background:var(--card); color:#1f1a15; font-family:var(--hand); font-weight:400; font-size:.95rem}
+.gsec{margin:0 0 3rem}
+.gsec-head{display:flex; align-items:baseline; gap:1rem; flex-wrap:wrap; margin-bottom:.9rem; padding-bottom:.4rem; border-bottom:2px solid color-mix(in srgb, var(--sticker) 45%, var(--rule))}
+.gsec-head h3{font-size:clamp(1.5rem,3vw,2.1rem)}
+.gcount{font-style:italic; color:var(--ink-2)}
+.wall{display:grid; grid-template-columns:repeat(auto-fill,minmax(132px,1fr)); gap:1.1rem .9rem}
+.mini{position:relative; display:block; text-decoration:none; color:#1f1a15; background:var(--card); border-radius:2px; padding:5px 5px 0;
+  box-shadow:0 1px 2px rgba(0,0,0,.5), 0 12px 20px -10px rgba(0,0,0,.8); transform:rotate(var(--tilt,0deg)); transition:transform .2s cubic-bezier(.2,.9,.3,1.3)}
+.mini:nth-child(4n+1){--tilt:-1.1deg}.mini:nth-child(4n+3){--tilt:.9deg}
+.mini:hover,.mini:focus-visible{transform:rotate(0) translateY(-6px) scale(1.04); z-index:3}
+.mini img{display:block; width:100%; aspect-ratio:1; object-fit:cover; border-radius:1px; background:var(--card-2)}
+.mini .tag{position:absolute; top:-7px; right:-6px; z-index:2; transform:rotate(5deg); font-family:var(--display); font-weight:800; font-size:.62rem; padding:.26rem .45rem; border-radius:2px; box-shadow:0 2px 4px rgba(0,0,0,.4); max-width:88%; overflow-wrap:anywhere; line-height:1.05}
+.mini .who{padding:.45rem .3rem .5rem; line-height:1.1}
+.mini .who b{font-family:var(--display); font-weight:700; font-size:.8rem; display:block}
+.mini .who i{font-size:.8rem; color:#5b5044; display:block; margin-top:.1rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.mini .ed{position:absolute; left:-6px; top:-7px; z-index:2; transform:rotate(-6deg); background:var(--sticker); color:var(--accent-ink); font-family:var(--display); font-weight:800; font-size:.66rem; padding:.14rem .4rem; border-radius:2px; box-shadow:0 2px 4px rgba(0,0,0,.4)}
+/* artists */
+.alpha{font-family:var(--hand); font-size:1.5rem; color:var(--marker-light); margin:2.4rem 0 .8rem; padding-bottom:.2rem; border-bottom:2px solid var(--kraft); display:flex; align-items:baseline; gap:.6rem}
+.alpha:first-child{margin-top:0}
+.artists{display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:1rem}
+.arow{display:grid; grid-template-columns:72px 1fr; gap:.8rem; align-items:start; padding:.8rem; background:var(--vinyl-2); border:1px solid var(--rule); border-radius:4px; transition:border-color .15s, transform .15s}
+.arow:hover{border-color:color-mix(in srgb, var(--sticker) 60%, var(--rule)); transform:translateY(-2px)}
+.arow img{width:72px; height:72px; object-fit:cover; border-radius:2px; box-shadow:0 3px 6px rgba(0,0,0,.5); transform:rotate(-2deg); grid-row:span 2}
+.arow .top{display:flex; flex-direction:column; gap:.3rem; min-width:0}
+.arow h4{font-size:1.1rem; font-weight:800; line-height:1.05}
+.alinks{display:flex; gap:.35rem; flex-wrap:wrap}
+.alinks a{font-family:var(--display); font-weight:700; font-size:.74rem; padding:.2rem .55rem; border-radius:999px; border:1.5px solid var(--rule); text-decoration:none; color:var(--ink-2)}
+.alinks a:hover{border-color:var(--sticker-2); color:var(--ink)}
+.arow .meta{grid-column:2; font-size:.9rem; color:var(--ink-2); line-height:1.5}
+.mini-chips{display:flex; gap:.3rem; flex-wrap:wrap; margin-top:.35rem}
+.chip{display:inline-block; font-family:var(--display); font-weight:700; font-size:.72rem; padding:.14rem .5rem; border-radius:999px; border:1px solid var(--rule); text-decoration:none; color:var(--ink-2)}
+.chip:hover{border-color:var(--sticker); color:var(--ink)}
+.hidden{display:none !important}
+/* feed page */
+.feedbox{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:2rem; align-items:start; margin:1.5rem 0 3rem}
+@media(max-width:800px){.feedbox{grid-template-columns:1fr}}
+.feedbox .card{padding:1.4rem 1.5rem 1.3rem}
+.feedbox .card h3{font-family:var(--display); color:#1f1a15; font-size:1.2rem; font-weight:800}
+.feedbox .card p{font-size:1rem; line-height:1.5; margin:.4rem 0 .8rem}
+.copyrow{display:flex; gap:.5rem; align-items:stretch}
+.copyrow input{flex:1; font:inherit; font-size:.95rem; padding:.55rem .8rem; border-radius:999px; border:1.5px solid var(--kraft); background:#fff8ea; color:#1f1a15; min-width:0}
+.copyrow button{font-family:var(--display); font-weight:800; font-size:.9rem; padding:.55rem 1rem; border-radius:999px; border:0; cursor:pointer; background:var(--sticker); color:var(--accent-ink)}
+.feedlist{list-style:none; margin:0; padding:0}
+.feedlist li{display:grid; grid-template-columns:auto 1fr; gap:.8rem; align-items:baseline; padding:.7rem 0; border-top:1px solid var(--rule)}
+.feedlist .when{font-family:var(--display); font-weight:700; color:var(--ink-2); font-size:.9rem; white-space:nowrap}
+.feedlist a{font-family:var(--display); font-weight:800; font-size:1.1rem; text-decoration:none}
+.feedlist a:hover{color:var(--sticker-2)}
+.feedlist i{display:block; font-size:.95rem; color:var(--ink-2); margin-top:.15rem}
+
+/* ---- about / colophon ---- */
+footer.site{margin-top:4rem; border-top:3px double var(--rule); padding-top:2rem; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:2rem}
+@media(max-width:760px){footer.site{grid-template-columns:1fr}}
+.about h4{font-size:1.2rem; margin-bottom:.5rem}
+.about p{font-size:1rem; line-height:1.55; color:var(--ink-2); max-width:38rem}
+.colophon{font-family:var(--display); font-size:.92rem; color:var(--ink-2); align-self:end; justify-self:end; text-align:right}
+@media(max-width:760px){.colophon{justify-self:start; text-align:left}}
+.colophon a{text-decoration:none; border-bottom:1px solid var(--rule)}
+
+</style>
+</head>
+<body style="--sticker:#f28c28; --sticker-2:#ff4fa3; --accent-ink:#1a0f05">
+<div class="wrap">
+<header class="masthead">
+  <div>
+    <a class="logo" href="/" aria-label="Now Spinning, home"><span class="badge" aria-hidden="true"></span><span class="word">now<b>spinning</b></span></a>
+    <p class="strap">A weekly crate of new prog, fusion and the fringes, dug out of the week’s music writing.</p>
+  </div>
+  <div class="tools"><span class="open-sign">open late · every Monday</span></div>
+</header>
+
+<nav class="blogstrip" aria-label="site">
+  <a href="/" class="nav-active">Latest</a>
+  <a href="/#back-issues">Back issues</a>
+  <a href="/explore/">Explore</a>
+  <a href="/feed/">Feed</a>
+  <span class="right">every sleeve sourced</span>
+</nav>
+<header class="edhead" data-band>
+  <div class="ghost-no" aria-hidden="true">06</div>
+  <div class="record " data-autoplay>
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://mosaic.scdn.co/640/ab67616d00001e02282f2234a03c874256ec2ea0ab67616d00001e022af365875d0abc615694cd8eab67616d00001e02390abe1d4cf1f401c5404b65ab67616d00001e026fad552a25e8231c55e137ec" alt="playlist cover"><div class="corner"></div></div>
+  <div class="arm"></div>
+</div>
+  <div>
+    <div class="kick"><b>Edition 6</b> · Thursday 17 September 2026 · 34 tracks</div>
+    <h1>The living line: Tel Aviv to Beirut to Addis</h1>
+    
+    <p class="standfirst">Sixth edition: fresh harvest from Prog Rock Journal, The Progressive Subway, Arctic Drones, A Closer Listen, EARMILK, Jazzwise, All About Jazz and more, spotlighting the living Israeli/Middle-East prog-jazz axis. The 2026-09-16 Latin America draft was discarded after a Week-4 overlap contamination; this edition is a clean rebuild. — ed.</p>
+    <div class="actions">
+      <a class="btn" href="https://open.spotify.com/playlist/1dJL6HghK6Tq8fGZa5ZOno" target="_blank" rel="noopener"><span class="dot" aria-hidden="true"></span>Listen to the whole edition on Spotify</a>
+    </div>
+  </div>
+</header>
+<section class="spotlight" id="spotlight">
+  <div class="divider">★ SPOTLIGHT</div>
+  <h2 class="scene-name">Middle East</h2>
+  <p class="angle">What the Israeli/Middle-East axis is pressing now: modal jazz, quarter-tone trumpet, spiritual roots — plus this week&#x27;s core prog, jazz-fusion and fringe harvest.</p>
+  <div class="crate few " data-view="flip" tabindex="0" role="group" aria-label="crate of 4 records; use the arrow keys to flip through">
+  <div class="crate-bar">
+    <button type="button" class="nav" data-crate-prev aria-label="previous records">‹</button>
+    <button type="button" class="nav" data-crate-next aria-label="next records">›</button>
+    <button type="button" class="view" data-crate-toggle>grid</button>
+  </div>
+  <div class="sleeves"><div class="sleeve" data-tid="5elfbMw1duZUaXwrTwGJO8" tabindex="0" role="button"
+     aria-label="Uriel Herman Fantasy">
+  <div class="tag" style="background:#f4eddc; color:#1a0f05">israeli-jazz</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273f054d852985f8f08c1e56304" alt="Uriel Herman — Fantasy album art">
+  <div class="hype">6:10</div>
+  
+  <div class="spine">
+    <div class="artist">Uriel Herman</div>
+    <div class="title">Fantasy</div>
+  </div>
+</div><div class="sleeve" data-tid="080D9CKASKmJx8dvgrkXYW" tabindex="0" role="button"
+     aria-label="Sefi Zisling Brothers - Beno Remix">
+  <div class="tag" style="background:#f4eddc; color:#1a0f05">israeli-jazz</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b27383c4546b990576edb9dcadc7" alt="Sefi Zisling — Brothers - Beno Remix album art">
+  <div class="hype">4:36</div>
+  
+  <div class="spine">
+    <div class="artist">Sefi Zisling</div>
+    <div class="title">Brothers - Beno Remix</div>
+  </div>
+</div><div class="sleeve" data-tid="3cntzPV6ymDoEOC3qQA3Se" tabindex="0" role="button"
+     aria-label="Rejoicer A Traveling Light">
+  <div class="tag" style="background:#f4eddc; color:#1a0f05">israeli-jazz</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273661d6c4ff17a88baf3d36ffb" alt="Rejoicer — A Traveling Light album art">
+  <div class="hype">3:32</div>
+  
+  <div class="spine">
+    <div class="artist">Rejoicer</div>
+    <div class="title">A Traveling Light</div>
+  </div>
+</div><div class="sleeve" data-tid="2SCcdtlvpJunqnLnsspCeu" tabindex="0" role="button"
+     aria-label="Or Kantor Escape from Snake Island">
+  <div class="tag" style="background:#f4eddc; color:#1a0f05">israeli-jazz</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2730c4a60150471e30bb1ed96fd" alt="Or Kantor — Escape from Snake Island album art">
+  <div class="hype">3:18</div>
+  
+  <div class="spine">
+    <div class="artist">Or Kantor</div>
+    <div class="title">Escape from Snake Island</div>
+  </div>
+</div></div>
+</div>
+</section>
+<section class="deepdive prose" data-scene-mode="living">
+  <h2>Who is making this now</h2>
+  <p class="lead">This is not a survey of &#x27;Middle Eastern music&#x27;. It is a snapshot of a living network: Israeli and diaspora players, plus the Lebanese, Palestinian-diaspora and Ethiopian voices their scene keeps in conversation, all pressing records right now.</p>
+  <div class="scene-essay"><p class="dpara first">The edition opens on a 2023 root — Uriel Herman&#x27;s &#x27;Fantasy&#x27; — then steps entirely into the present. Sefi Zisling&#x27;s horn fuzz returns remixed; Rejoicer floats keyboards over Raw Tapes; Or Kantor writes cinematic, questing small-group music; Itamar Borochov turns Hasidic nigunim into spiritual-jazz brass; Omri Mor brings Andalusian-Moroccan color to the piano; Eli Levin&#x27;s &#x27;Hayom&#x27; is weeks old.</p><p class="dpara">The line runs outward too. Yazz Ahmed&#x27;s psychedelic Arabic jazz and Ibrahim Maalouf&#x27;s quarter-tone trumpet carry the modal vocabulary into London and Paris, while Mulatu&#x27;s &#x27;Tezeta&#x27; stays in the archive lane as the root everyone in this network still cites. Around the scene block, this week&#x27;s core-prog, jazz-fusion and fringe harvest keeps the shelves honest.</p></div>
+  <div class="blocks"><div class="scene-notes"><section class="scene-note card"><h3>BANDS IN THIS EDITION</h3><ul><li><b>Uriel Herman Quartet</b></li><li><b>Sefi Zisling</b></li><li><b>Rejoicer</b></li><li><b>Or Kantor</b></li><li><b>Itamar Borochov</b></li><li><b>Omri Mor</b></li><li><b>Eli Levin</b></li><li><b>Yazz Ahmed</b></li><li><b>Ibrahim Maalouf</b></li><li><b>Mulatu Astatke</b></li></ul></section><section class="scene-note card"><h3>LABELS / COLLECTIVES</h3><ul><li><b>Raw Tapes (Tel Aviv)</b></li><li><b>Zone D Echoes (Paris)</b></li><li><b>Whirlwind Recordings (London)</b></li><li><b>Salaam Tapes</b></li></ul></section><section class="scene-note card"><h3>CITIES / PLACES</h3><ul><li><b>Tel Aviv</b></li><li><b>Jerusalem</b></li><li><b>London</b></li><li><b>Paris</b></li><li><b>Addis Ababa</b></li></ul></section></div></div>
+  <p class="outro">Sixth edition. The 2026-09-16 Latin America draft was discarded after a Week-4 overlap contamination; this edition is the verified clean rebuild.</p>
+</section>
+<section class="shelf-section" id="shelf-prog-metal">
+  <div class="shelf-head">
+    <div class="divider">Prog Metal<span class="count">2 TRACKS</span></div>
+    <div><div class="bin-sub">prog-metal</div></div>
+  </div>
+  <div class="crate few " data-view="grid" tabindex="0" role="group" aria-label="crate of 2 records; use the arrow keys to flip through">
+  <div class="crate-bar">
+    <button type="button" class="nav" data-crate-prev aria-label="previous records">‹</button>
+    <button type="button" class="nav" data-crate-next aria-label="next records">›</button>
+    <button type="button" class="view" data-crate-toggle>grid</button>
+  </div>
+  <div class="sleeves"><div class="sleeve" data-tid="0a7Oeh4He5d4KN6LAeK98U" tabindex="0" role="button"
+     aria-label="Crystal Throne Electrical Savior">
+  <div class="tag" style="background:#ffd23f; color:#1a0f05">prog-metal</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2732af365875d0abc615694cd8e" alt="Crystal Throne — Electrical Savior album art">
+  <div class="hype">7:17</div>
+  
+  <div class="spine">
+    <div class="artist">Crystal Throne</div>
+    <div class="title">Electrical Savior</div>
+  </div>
+</div><div class="sleeve" data-tid="7ufC5gSxPz7oSm6QsAoDvI" tabindex="0" role="button"
+     aria-label="End Of Abyss Sound of Soul - Single Edit">
+  <div class="tag" style="background:#ffd23f; color:#1a0f05">prog-metal</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2736fad552a25e8231c55e137ec" alt="End Of Abyss — Sound of Soul - Single Edit album art">
+  <div class="hype">4:20</div>
+  
+  <div class="spine">
+    <div class="artist">End Of Abyss</div>
+    <div class="title">Sound of Soul - Single Edit</div>
+  </div>
+</div></div>
+</div>
+</section>
+<section class="shelf-section" id="shelf-prog-rock">
+  <div class="shelf-head">
+    <div class="divider">Prog Rock<span class="count">1 TRACKS</span></div>
+    <div><div class="bin-sub">avant-prog</div></div>
+  </div>
+  <div class="crate few " data-view="grid" tabindex="0" role="group" aria-label="crate of 1 records; use the arrow keys to flip through">
+  <div class="crate-bar">
+    <button type="button" class="nav" data-crate-prev aria-label="previous records">‹</button>
+    <button type="button" class="nav" data-crate-next aria-label="next records">›</button>
+    <button type="button" class="view" data-crate-toggle>grid</button>
+  </div>
+  <div class="sleeves"><div class="sleeve" data-tid="1nGrG9RRzLNgOD3iaCgVIU" tabindex="0" role="button"
+     aria-label="TO DIE ON ICE BACCANALE">
+  <div class="tag" style="background:#ffd23f; color:#1a0f05">avant-prog</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273282f2234a03c874256ec2ea0" alt="TO DIE ON ICE — BACCANALE album art">
+  <div class="hype">4:36</div>
+  
+  <div class="spine">
+    <div class="artist">TO DIE ON ICE</div>
+    <div class="title">BACCANALE</div>
+  </div>
+</div></div>
+</div>
+</section>
+<section class="shelf-section" id="shelf-post-psych">
+  <div class="shelf-head">
+    <div class="divider">Post-Rock &amp; Psych<span class="count">2 TRACKS</span></div>
+    <div><div class="bin-sub">post-rock · stoner-rock</div></div>
+  </div>
+  <div class="crate few " data-view="grid" tabindex="0" role="group" aria-label="crate of 2 records; use the arrow keys to flip through">
+  <div class="crate-bar">
+    <button type="button" class="nav" data-crate-prev aria-label="previous records">‹</button>
+    <button type="button" class="nav" data-crate-next aria-label="next records">›</button>
+    <button type="button" class="view" data-crate-toggle>grid</button>
+  </div>
+  <div class="sleeves"><div class="sleeve" data-tid="75IuJ5mhcPjKzMcrwCwuVY" tabindex="0" role="button"
+     aria-label="Temple Fang Harvest Angel">
+  <div class="tag" style="background:#ff4fa3; color:#1a0f05">stoner-rock</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273390abe1d4cf1f401c5404b65" alt="Temple Fang — Harvest Angel album art">
+  <div class="hype">12:33</div>
+  
+  <div class="spine">
+    <div class="artist">Temple Fang</div>
+    <div class="title">Harvest Angel</div>
+  </div>
+</div><div class="sleeve" data-tid="6n1Vuf1eaqjXKR50Ss9ElD" tabindex="0" role="button"
+     aria-label="Moon Mother World in a Glass Jar">
+  <div class="tag" style="background:#1d3f7c; color:#fff6dc">post-rock</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273b832f6412c9c82d77ec3eebe" alt="Moon Mother — World in a Glass Jar album art">
+  <div class="hype">5:08</div>
+  
+  <div class="spine">
+    <div class="artist">Moon Mother</div>
+    <div class="title">World in a Glass Jar</div>
+  </div>
+</div></div>
+</div>
+</section>
+<section class="shelf-section" id="shelf-jazz-fusion">
+  <div class="shelf-head">
+    <div class="divider">Jazz Fusion<span class="count">1 TRACKS</span></div>
+    <div><div class="bin-sub">prog-jazz</div></div>
+  </div>
+  <div class="crate few " data-view="grid" tabindex="0" role="group" aria-label="crate of 1 records; use the arrow keys to flip through">
+  <div class="crate-bar">
+    <button type="button" class="nav" data-crate-prev aria-label="previous records">‹</button>
+    <button type="button" class="nav" data-crate-next aria-label="next records">›</button>
+    <button type="button" class="view" data-crate-toggle>grid</button>
+  </div>
+  <div class="sleeves"><div class="sleeve" data-tid="4fPUc97yDXTYcA9qnJuDh7" tabindex="0" role="button"
+     aria-label="Marbin Israeli Jazz">
+  <div class="starburst">EDITOR’S<br>PICK</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2736e7e29a8f369c59f0d76de80" alt="Marbin — Israeli Jazz album art">
+  <div class="hype">7:40</div>
+  
+  <div class="spine">
+    <div class="artist">Marbin</div>
+    <div class="title">Israeli Jazz</div>
+  </div>
+</div></div>
+</div>
+</section>
+<section class="shelf-section" id="shelf-jazz">
+  <div class="shelf-head">
+    <div class="divider">Jazz<span class="count">1 TRACKS</span></div>
+    <div><div class="bin-sub">spiritual-jazz</div></div>
+  </div>
+  <div class="crate few " data-view="grid" tabindex="0" role="group" aria-label="crate of 1 records; use the arrow keys to flip through">
+  <div class="crate-bar">
+    <button type="button" class="nav" data-crate-prev aria-label="previous records">‹</button>
+    <button type="button" class="nav" data-crate-next aria-label="next records">›</button>
+    <button type="button" class="view" data-crate-toggle>grid</button>
+  </div>
+  <div class="sleeves"><div class="sleeve" data-tid="2RYWPwWOUQ1MpfSmnFeVwY" tabindex="0" role="button"
+     aria-label="Itamar Borochov Nigun">
+  <div class="tag" style="background:#5ec8f2; color:#1a0f05">spiritual-jazz</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273fbcd33f79ab9011ada0a85e2" alt="Itamar Borochov — Nigun album art">
+  <div class="hype">6:49</div>
+  
+  <div class="spine">
+    <div class="artist">Itamar Borochov</div>
+    <div class="title">Nigun</div>
+  </div>
+</div></div>
+</div>
+</section>
+<section class="shelf-section" id="shelf-fringe">
+  <div class="shelf-head">
+    <div class="divider">The Fringes<span class="count">23 TRACKS</span></div>
+    <div><div class="bin-sub">ambient-pop · arabic-jazz · archival-prog · classic-prog · electronic · flamenco-fusion · horror-prog · idm-postrock · israeli-freejazz · jazz-drums · kraut-psych · large-ensemble · modal-jazz · modern-composition · modern-jazz · piano-trio · post-punk · shoegaze · stoner-prog · world-fusion</div></div>
+  </div>
+  <div class="crate " data-view="flip" tabindex="0" role="group" aria-label="crate of 23 records; use the arrow keys to flip through">
+  <div class="crate-bar">
+    <button type="button" class="nav" data-crate-prev aria-label="previous records">‹</button>
+    <button type="button" class="nav" data-crate-next aria-label="next records">›</button>
+    <button type="button" class="view" data-crate-toggle>grid</button>
+  </div>
+  <div class="sleeves"><div class="sleeve" data-tid="71PYAprySf99uUnYmUfr3T" tabindex="0" role="button"
+     aria-label="Luiz Toffoli Shadows of a Man">
+  <div class="starburst">EDITOR’S<br>PICK</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2737a4cd2b81d30981303e143ab" alt="Luiz Toffoli — Shadows of a Man album art">
+  <div class="hype">5:54</div>
+  
+  <div class="spine">
+    <div class="artist">Luiz Toffoli</div>
+    <div class="title">Shadows of a Man</div>
+  </div>
+</div><div class="sleeve" data-tid="0tEy3eFIbZoixosoNyFeXV" tabindex="0" role="button"
+     aria-label="Seed Deluded">
+  <div class="tag" style="background:#f4eddc; color:#1a0f05">classic-prog</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2734c7f11ff092641367985e242" alt="Seed — Deluded album art">
+  <div class="hype">3:39</div>
+  
+  <div class="spine">
+    <div class="artist">Seed</div>
+    <div class="title">Deluded</div>
+  </div>
+</div><div class="sleeve" data-tid="1GtLXnvdBqvhCIZMTjg1mz" tabindex="0" role="button"
+     aria-label="Team Dokus On the Way Down - Alt.">
+  <div class="tag" style="background:#5ec8f2; color:#1a0f05">archival-prog</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273ba4d9f5ea650538c2f9dc94a" alt="Team Dokus — On the Way Down - Alt. album art">
+  <div class="hype">6:00</div>
+  
+  <div class="spine">
+    <div class="artist">Team Dokus</div>
+    <div class="title">On the Way Down - Alt.</div>
+  </div>
+</div><div class="sleeve" data-tid="7vwYb1PAQWgMjj0nuHdTJf" tabindex="0" role="button"
+     aria-label="Dunes Velvet">
+  <div class="tag" style="background:#5ec8f2; color:#1a0f05">stoner-prog</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2736d01de1b75ba5fd2788dc07e" alt="Dunes — Velvet album art">
+  <div class="hype">5:28</div>
+  
+  <div class="spine">
+    <div class="artist">Dunes</div>
+    <div class="title">Velvet</div>
+  </div>
+</div><div class="sleeve" data-tid="12diTcbnK9qfb6UYwYsFww" tabindex="0" role="button"
+     aria-label="Ibrahim Maalouf Zajal">
+  <div class="tag" style="background:#8be04e; color:#1a0f05">arabic-jazz</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2736b974bc3b2fc40c6c8506aff" alt="Ibrahim Maalouf — Zajal album art">
+  <div class="hype">4:49</div>
+  
+  <div class="spine">
+    <div class="artist">Ibrahim Maalouf</div>
+    <div class="title">Zajal</div>
+  </div>
+</div><div class="sleeve" data-tid="4VphI9dm5VEwzBpl7gC5m5" tabindex="0" role="button"
+     aria-label="Yazz Ahmed Forest Bathing 森林浴">
+  <div class="tag" style="background:#8be04e; color:#1a0f05">arabic-jazz</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2739e16cf8b183d33c2cc972ea7" alt="Yazz Ahmed — Forest Bathing 森林浴 album art">
+  <div class="hype">4:42</div>
+  
+  <div class="spine">
+    <div class="artist">Yazz Ahmed</div>
+    <div class="title">Forest Bathing 森林浴</div>
+  </div>
+</div><div class="sleeve" data-tid="0y8q4NNuPRmvK5TgnCoSom" tabindex="0" role="button"
+     aria-label="Shalosh Once Upon a Melody">
+  <div class="tag" style="background:#5ec8f2; color:#1a0f05">piano-trio</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2732698e7563520e1215271df6a" alt="Shalosh — Once Upon a Melody album art">
+  <div class="hype">3:51</div>
+  
+  <div class="spine">
+    <div class="artist">Shalosh</div>
+    <div class="title">Once Upon a Melody</div>
+  </div>
+</div><div class="sleeve" data-tid="6wl7VgpiktlBajMANgBMos" tabindex="0" role="button"
+     aria-label="Sasi Shalom Idob">
+  <div class="tag" style="background:#8be04e; color:#1a0f05">modern-jazz</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2734dbc7e5c24c04beacf53f679" alt="Sasi Shalom — Idob album art">
+  <div class="hype">4:28</div>
+  
+  <div class="spine">
+    <div class="artist">Sasi Shalom</div>
+    <div class="title">Idob</div>
+  </div>
+</div><div class="sleeve" data-tid="08ZJjhxv5q4WV1BKJ5sevc" tabindex="0" role="button"
+     aria-label="Omri Mor Movement Twelve - Lament">
+  <div class="tag" style="background:#ff4fa3; color:#1a0f05">modal-jazz</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273767100bc39427b0c4954104e" alt="Omri Mor — Movement Twelve - Lament album art">
+  <div class="hype">2:27</div>
+  
+  <div class="spine">
+    <div class="artist">Omri Mor</div>
+    <div class="title">Movement Twelve - Lament</div>
+  </div>
+</div><div class="sleeve" data-tid="5s1HCAMaeSPoIthDe5ss8y" tabindex="0" role="button"
+     aria-label="Dan Pugach Nonet Sleigh Ride">
+  <div class="tag" style="background:#5ec8f2; color:#1a0f05">large-ensemble</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273e99e916f7fbf68bc059b9354" alt="Dan Pugach Nonet — Sleigh Ride album art">
+  <div class="hype">3:15</div>
+  
+  <div class="spine">
+    <div class="artist">Dan Pugach Nonet</div>
+    <div class="title">Sleigh Ride</div>
+  </div>
+</div><div class="sleeve vintage" data-tid="3dFdLh2t0AxP9dIevv4om4" tabindex="0" role="button"
+     aria-label="Assif Tsahar One Cymbole">
+  <div class="tag" style="background:#8be04e; color:#1a0f05">israeli-freejazz</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b27325a0be1ba6c2259459a896d6" alt="Assif Tsahar — One Cymbole album art">
+  <div class="hype">7:11</div>
+  
+  <div class="spine">
+    <div class="artist">Assif Tsahar</div>
+    <div class="title">One Cymbole</div>
+  </div>
+</div><div class="sleeve" data-tid="2SPwgQ7lyEuNs6OWioSjM2" tabindex="0" role="button"
+     aria-label="GROS COEUR Euphorie">
+  <div class="tag" style="background:#ff6b1a; color:#1a0f05">post-punk</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273bce6a9f7c92684f19059cdee" alt="GROS COEUR — Euphorie album art">
+  <div class="hype">7:18</div>
+  
+  <div class="spine">
+    <div class="artist">GROS COEUR</div>
+    <div class="title">Euphorie</div>
+  </div>
+</div><div class="sleeve" data-tid="4JC6fQW44qSu2vMsoUhCDg" tabindex="0" role="button"
+     aria-label="Oruã Maldição - 2016-2026">
+  <div class="tag" style="background:#1d3f7c; color:#fff6dc">kraut-psych</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2731db04d435a6959274e6026c8" alt="Oruã — Maldição - 2016-2026 album art">
+  <div class="hype">8:42</div>
+  
+  <div class="spine">
+    <div class="artist">Oruã</div>
+    <div class="title">Maldição - 2016-2026</div>
+  </div>
+</div><div class="sleeve" data-tid="3ua4LXWDCwUDuj5kMVWOEL" tabindex="0" role="button"
+     aria-label="Macro/micro De-empty">
+  <div class="tag" style="background:#f4eddc; color:#1a0f05">idm-postrock</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273c28c16521d5258c18eace590" alt="Macro/micro — De-empty album art">
+  <div class="hype">8:28</div>
+  
+  <div class="spine">
+    <div class="artist">Macro/micro</div>
+    <div class="title">De-empty</div>
+  </div>
+</div><div class="sleeve" data-tid="4tt42ehqWDISMVJ50OJ2Ow" tabindex="0" role="button"
+     aria-label="Eli Levin Hayom">
+  <div class="tag" style="background:#8be04e; color:#1a0f05">modern-jazz</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b27388e33f1cc431653e31a4bbb9" alt="Eli Levin — Hayom album art">
+  <div class="hype">4:29</div>
+  
+  <div class="spine">
+    <div class="artist">Eli Levin</div>
+    <div class="title">Hayom</div>
+  </div>
+</div><div class="sleeve" data-tid="5T9FuQnjR2VMqE7g2frh8z" tabindex="0" role="button"
+     aria-label="Ben Aylon Sama Dom">
+  <div class="tag" style="background:#5ec8f2; color:#1a0f05">world-fusion</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2735596bc138f852f7d2dba523c" alt="Ben Aylon — Sama Dom album art">
+  <div class="hype">5:42</div>
+  
+  <div class="spine">
+    <div class="artist">Ben Aylon</div>
+    <div class="title">Sama Dom</div>
+  </div>
+</div><div class="sleeve vintage" data-tid="7yeptms13BcYZULsy0bbl2" tabindex="0" role="button"
+     aria-label="Asaf Sirkis Dream">
+  <div class="tag" style="background:#5ec8f2; color:#1a0f05">jazz-drums</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b27339355c4b2d3c99ae1ff5f5b6" alt="Asaf Sirkis — Dream album art">
+  <div class="hype">6:52</div>
+  
+  <div class="spine">
+    <div class="artist">Asaf Sirkis</div>
+    <div class="title">Dream</div>
+  </div>
+</div><div class="sleeve" data-tid="7h38c40tFe2HvwTw8yzA54" tabindex="0" role="button"
+     aria-label="Gerardo Nuñez Estela">
+  <div class="tag" style="background:#ff4fa3; color:#1a0f05">flamenco-fusion</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273b06a08e42e0df63ce7ddac60" alt="Gerardo Nuñez — Estela album art">
+  <div class="hype">1:46</div>
+  
+  <div class="spine">
+    <div class="artist">Gerardo Nuñez</div>
+    <div class="title">Estela</div>
+  </div>
+</div><div class="sleeve" data-tid="74sGr91cCTExwCoOMGCIX4" tabindex="0" role="button"
+     aria-label="Signal Meridian The Last Resort">
+  <div class="tag" style="background:#f4eddc; color:#1a0f05">classic-prog</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2739797722b17e102d0e75c5177" alt="Signal Meridian — The Last Resort album art">
+  <div class="hype">4:18</div>
+  
+  <div class="spine">
+    <div class="artist">Signal Meridian</div>
+    <div class="title">The Last Resort</div>
+  </div>
+</div><div class="sleeve" data-tid="35HOFnE9926iC18GqMiDlr" tabindex="0" role="button"
+     aria-label="Spacetactular Lumae">
+  <div class="tag" style="background:#ff6b1a; color:#1a0f05">electronic</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273e909ae118cdb1784bafe2b5c" alt="Spacetactular — Lumae album art">
+  <div class="hype">2:16</div>
+  
+  <div class="spine">
+    <div class="artist">Spacetactular</div>
+    <div class="title">Lumae</div>
+  </div>
+</div><div class="sleeve" data-tid="3kHdwhEfht1uRmcYbgTzfb" tabindex="0" role="button"
+     aria-label="SOFT VEIN Living in Liminal Spaces">
+  <div class="tag" style="background:#ff6b1a; color:#1a0f05">shoegaze</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273e7607490648a2209b3729afc" alt="SOFT VEIN — Living in Liminal Spaces album art">
+  <div class="hype">3:12</div>
+  
+  <div class="spine">
+    <div class="artist">SOFT VEIN</div>
+    <div class="title">Living in Liminal Spaces</div>
+  </div>
+</div><div class="sleeve" data-tid="41ZCsPg4tsD8cvOOYJPiON" tabindex="0" role="button"
+     aria-label="Buddha Boy aka Bodhi Your Majesty">
+  <div class="tag" style="background:#8be04e; color:#1a0f05">ambient-pop</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273d38b5f1ff2ef7fbd0f9fdc9d" alt="Buddha Boy aka Bodhi — Your Majesty album art">
+  <div class="hype">3:40</div>
+  
+  <div class="spine">
+    <div class="artist">Buddha Boy aka Bodhi</div>
+    <div class="title">Your Majesty</div>
+  </div>
+</div><div class="sleeve" data-tid="6nAFuB7oETh8jeyxCyZU8z" tabindex="0" role="button"
+     aria-label="Jason Dungan Routine I">
+  <div class="tag" style="background:#5ec8f2; color:#1a0f05">modern-composition</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2730c6235ad33ee65ede4919810" alt="Jason Dungan — Routine I album art">
+  <div class="hype">4:12</div>
+  
+  <div class="spine">
+    <div class="artist">Jason Dungan</div>
+    <div class="title">Routine I</div>
+  </div>
+</div></div>
+</div>
+</section>
+<div class="modal-back" id="modal-5elfbMw1duZUaXwrTwGJO8">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Uriel Herman Fantasy">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273f054d852985f8f08c1e56304" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 01 · 2026-09-17</div>
+      <h3>Uriel Herman<span class="t">Fantasy</span></h3>
+      <div class="facts"><b>Different Eyes</b> · 2023 &nbsp;·&nbsp; 6:10 &nbsp;·&nbsp; israeli-jazz</div>
+      <p class="body">Scene root: Herman&#x27;s &#x27;Fantasy&#x27; (Different Eyes, 2023) — the Israeli pianist whose Jazzwise &#x27;Video of the Day&#x27; moment anchored this edition&#x27;s living scene.</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://www.jazzwise.com/" target="_blank" rel="noopener">Jazzwise — news &amp; video of the day</a>
+  <span class="outlet">jazzwise.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/5elfbMw1duZUaXwrTwGJO8" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-080D9CKASKmJx8dvgrkXYW">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Sefi Zisling Brothers - Beno Remix">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b27383c4546b990576edb9dcadc7" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 02 · 2026-09-17</div>
+      <h3>Sefi Zisling<span class="t">Brothers - Beno Remix</span></h3>
+      <div class="facts"><b>Brothers (Beno Edit / Remix)</b> · 2026 &nbsp;·&nbsp; 4:36 &nbsp;·&nbsp; israeli-jazz</div>
+      <p class="body">Zisling&#x27;s &#x27;Brothers&#x27; remixed by Beno — Tel Aviv&#x27;s psych-jazz trumpeter still pressing forward in 2026.</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://jazztimes.com/" target="_blank" rel="noopener">JazzTimes — news</a>
+  <span class="outlet">jazztimes.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/080D9CKASKmJx8dvgrkXYW" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-3cntzPV6ymDoEOC3qQA3Se">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Rejoicer A Traveling Light">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273661d6c4ff17a88baf3d36ffb" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 03 · 2026-09-17</div>
+      <h3>Rejoicer<span class="t">A Traveling Light</span></h3>
+      <div class="facts"><b>California Space Craft</b> · 2026 &nbsp;·&nbsp; 3:32 &nbsp;·&nbsp; israeli-jazz</div>
+      <p class="body">&#x27;A Traveling Light&#x27; from California Space Craft (2026) — the Raw Tapes don&#x27;s floating keyboard jazz.</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://bandcamp.com/" target="_blank" rel="noopener">Bandcamp — artist pages</a>
+  <span class="outlet">bandcamp.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/3cntzPV6ymDoEOC3qQA3Se" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-2SCcdtlvpJunqnLnsspCeu">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Or Kantor Escape from Snake Island">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2730c4a60150471e30bb1ed96fd" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 04 · 2026-09-17</div>
+      <h3>Or Kantor<span class="t">Escape from Snake Island</span></h3>
+      <div class="facts"><b>Snake Island</b> · 2025 &nbsp;·&nbsp; 3:18 &nbsp;·&nbsp; israeli-jazz</div>
+      <p class="body">Kantor&#x27;s &#x27;Escape from Snake Island&#x27; (Snake Island, 2025) — cinematic, questing modern Israeli jazz.</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://bandcamp.com/" target="_blank" rel="noopener">Bandcamp — artist pages</a>
+  <span class="outlet">bandcamp.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/2SCcdtlvpJunqnLnsspCeu" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-0a7Oeh4He5d4KN6LAeK98U">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Crystal Throne Electrical Savior">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2732af365875d0abc615694cd8e" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 05 · 2026-09-17</div>
+      <h3>Crystal Throne<span class="t">Electrical Savior</span></h3>
+      <div class="facts"><b>Electrical Savior</b> · 2026 &nbsp;·&nbsp; 7:17 &nbsp;·&nbsp; prog-metal</div>
+      <p class="body">Crystal Throne — Electrical Savior, harvested from ProgRockJournal (prog-metal, core-prog lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://progrockjournal.com/" target="_blank" rel="noopener">Prog Rock Journal — new music</a>
+  <span class="outlet">progrockjournal.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/0a7Oeh4He5d4KN6LAeK98U" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-7ufC5gSxPz7oSm6QsAoDvI">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="End Of Abyss Sound of Soul - Single Edit">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2736fad552a25e8231c55e137ec" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 06 · 2026-09-17</div>
+      <h3>End Of Abyss<span class="t">Sound of Soul - Single Edit</span></h3>
+      <div class="facts"><b>Sound of Soul</b> · 2026 &nbsp;·&nbsp; 4:20 &nbsp;·&nbsp; prog-metal</div>
+      <p class="body">End Of Abyss — Sound of Soul - Single Edit, harvested from ProgRockJournal (prog-metal, core-prog lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://progrockjournal.com/" target="_blank" rel="noopener">Prog Rock Journal — new music</a>
+  <span class="outlet">progrockjournal.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/7ufC5gSxPz7oSm6QsAoDvI" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-1nGrG9RRzLNgOD3iaCgVIU">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="TO DIE ON ICE BACCANALE">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273282f2234a03c874256ec2ea0" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 07 · 2026-09-17</div>
+      <h3>TO DIE ON ICE<span class="t">BACCANALE</span></h3>
+      <div class="facts"><b>BACCANALE</b> · 2025 &nbsp;·&nbsp; 4:36 &nbsp;·&nbsp; avant-prog</div>
+      <p class="body">TO DIE ON ICE — BACCANALE, harvested from ArcticDrones (avant-prog, jazz-fusion lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://arcticdrones.com/" target="_blank" rel="noopener">Arctic Drones — reviews</a>
+  <span class="outlet">arcticdrones.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/1nGrG9RRzLNgOD3iaCgVIU" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-75IuJ5mhcPjKzMcrwCwuVY">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Temple Fang Harvest Angel">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273390abe1d4cf1f401c5404b65" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 08 · 2026-09-17</div>
+      <h3>Temple Fang<span class="t">Harvest Angel</span></h3>
+      <div class="facts"><b>Lifted from the Wind</b> · 2025 &nbsp;·&nbsp; 12:33 &nbsp;·&nbsp; stoner-rock</div>
+      <p class="body">Temple Fang — Harvest Angel, harvested from Progspace (stoner-rock, core-prog lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://theprogspace.com/album_releases/" target="_blank" rel="noopener">The Progspace — album releases</a>
+  <span class="outlet">theprogspace.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/75IuJ5mhcPjKzMcrwCwuVY" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-6n1Vuf1eaqjXKR50Ss9ElD">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Moon Mother World in a Glass Jar">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273b832f6412c9c82d77ec3eebe" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 09 · 2026-09-17</div>
+      <h3>Moon Mother<span class="t">World in a Glass Jar</span></h3>
+      <div class="facts"><b>Meadowlands</b> · 2026 &nbsp;·&nbsp; 5:08 &nbsp;·&nbsp; post-rock</div>
+      <p class="body">Moon Mother — World in a Glass Jar, harvested from ArcticDrones (post-rock, fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://arcticdrones.com/" target="_blank" rel="noopener">Arctic Drones — reviews</a>
+  <span class="outlet">arcticdrones.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/6n1Vuf1eaqjXKR50Ss9ElD" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-4fPUc97yDXTYcA9qnJuDh7">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Marbin Israeli Jazz">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2736e7e29a8f369c59f0d76de80" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 10 · 2026-09-17</div>
+      <h3>Marbin<span class="t">Israeli Jazz</span></h3>
+      <div class="facts"><b>EDITOR’S PICK</b> &nbsp;·&nbsp; <b>Israeli Jazz</b> · 2018 &nbsp;·&nbsp; 7:40 &nbsp;·&nbsp; prog-jazz</div>
+      <p class="body">Marbin — Israeli Jazz, harvested from TheProgReport (prog-jazz, wildcard lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://progreport.com/" target="_blank" rel="noopener">The Prog Report</a>
+  <span class="outlet">progreport.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/4fPUc97yDXTYcA9qnJuDh7" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-2RYWPwWOUQ1MpfSmnFeVwY">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Itamar Borochov Nigun">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273fbcd33f79ab9011ada0a85e2" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 11 · 2026-09-17</div>
+      <h3>Itamar Borochov<span class="t">Nigun</span></h3>
+      <div class="facts"><b>Nigun</b> · 2026 &nbsp;·&nbsp; 6:49 &nbsp;·&nbsp; spiritual-jazz</div>
+      <p class="body">&#x27;Nigun&#x27; (2026) — Brooklyn-based Israeli trumpeter turning Hasidic melody into spiritual jazz.</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://www.jazzwise.com/" target="_blank" rel="noopener">Jazzwise — news &amp; video of the day</a>
+  <span class="outlet">jazzwise.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/2RYWPwWOUQ1MpfSmnFeVwY" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-71PYAprySf99uUnYmUfr3T">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Luiz Toffoli Shadows of a Man">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2737a4cd2b81d30981303e143ab" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 12 · 2026-09-17</div>
+      <h3>Luiz Toffoli<span class="t">Shadows of a Man</span></h3>
+      <div class="facts"><b>EDITOR’S PICK</b> &nbsp;·&nbsp; <b>The Raven</b> · 2026 &nbsp;·&nbsp; 5:54 &nbsp;·&nbsp; horror-prog</div>
+      <p class="body">Luiz Toffoli — Shadows of a Man, harvested from ProgRockJournal (horror-prog, wildcard lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://progrockjournal.com/" target="_blank" rel="noopener">Prog Rock Journal — new music</a>
+  <span class="outlet">progrockjournal.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/71PYAprySf99uUnYmUfr3T" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-0tEy3eFIbZoixosoNyFeXV">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Seed Deluded">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2734c7f11ff092641367985e242" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 13 · 2026-09-17</div>
+      <h3>Seed<span class="t">Deluded</span></h3>
+      <div class="facts"><b>Illuso</b> · 2026 &nbsp;·&nbsp; 3:39 &nbsp;·&nbsp; classic-prog</div>
+      <p class="body">Seed — Deluded, harvested from ProgRockJournal (classic-prog, core-prog lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://progrockjournal.com/" target="_blank" rel="noopener">Prog Rock Journal — new music</a>
+  <span class="outlet">progrockjournal.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/0tEy3eFIbZoixosoNyFeXV" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-1GtLXnvdBqvhCIZMTjg1mz">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Team Dokus On the Way Down - Alt.">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273ba4d9f5ea650538c2f9dc94a" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 14 · 2026-09-17</div>
+      <h3>Team Dokus<span class="t">On the Way Down - Alt.</span></h3>
+      <div class="facts"><b>Team Dokus</b> · 2026 &nbsp;·&nbsp; 6:00 &nbsp;·&nbsp; archival-prog</div>
+      <p class="body">Team Dokus — On the Way Down - Alt., harvested from ProgRockJournal (archival-prog, archive lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://progrockjournal.com/" target="_blank" rel="noopener">Prog Rock Journal — new music</a>
+  <span class="outlet">progrockjournal.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/1GtLXnvdBqvhCIZMTjg1mz" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-7vwYb1PAQWgMjj0nuHdTJf">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Dunes Velvet">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2736d01de1b75ba5fd2788dc07e" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 15 · 2026-09-17</div>
+      <h3>Dunes<span class="t">Velvet</span></h3>
+      <div class="facts"><b>Velvet</b> · 2026 &nbsp;·&nbsp; 5:28 &nbsp;·&nbsp; stoner-prog</div>
+      <p class="body">Dunes — Velvet, harvested from ProgRockJournal (stoner-prog, core-prog lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://progrockjournal.com/" target="_blank" rel="noopener">Prog Rock Journal — new music</a>
+  <span class="outlet">progrockjournal.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/7vwYb1PAQWgMjj0nuHdTJf" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-12diTcbnK9qfb6UYwYsFww">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Ibrahim Maalouf Zajal">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2736b974bc3b2fc40c6c8506aff" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 16 · 2026-09-17</div>
+      <h3>Ibrahim Maalouf<span class="t">Zajal</span></h3>
+      <div class="facts"><b>Trumpets of Michel-Ange</b> · 2024 &nbsp;·&nbsp; 4:49 &nbsp;·&nbsp; arabic-jazz</div>
+      <p class="body">&#x27;Zajal&#x27; (2024) — quarter-tone trumpet bridging Beirut and Paris.</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://www.jazzwise.com/" target="_blank" rel="noopener">Jazzwise — news &amp; video of the day</a>
+  <span class="outlet">jazzwise.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/12diTcbnK9qfb6UYwYsFww" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-4VphI9dm5VEwzBpl7gC5m5">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Yazz Ahmed Forest Bathing 森林浴">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2739e16cf8b183d33c2cc972ea7" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 17 · 2026-09-17</div>
+      <h3>Yazz Ahmed<span class="t">Forest Bathing 森林浴</span></h3>
+      <div class="facts"><b>Shinrin Yoku</b> · 2026 &nbsp;·&nbsp; 4:42 &nbsp;·&nbsp; arabic-jazz</div>
+      <p class="body">&#x27;Forest Bathing&#x27; from Shinrin Yoku (2026) — the &#x27;high priestess of psychedelic Arabic jazz&#x27;.</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://www.jazzwise.com/" target="_blank" rel="noopener">Jazzwise — news &amp; video of the day</a>
+  <span class="outlet">jazzwise.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/4VphI9dm5VEwzBpl7gC5m5" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-0y8q4NNuPRmvK5TgnCoSom">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Shalosh Once Upon a Melody">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2732698e7563520e1215271df6a" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 18 · 2026-09-17</div>
+      <h3>Shalosh<span class="t">Once Upon a Melody</span></h3>
+      <div class="facts"><b>What We Are Made Of</b> · 2026 &nbsp;·&nbsp; 3:51 &nbsp;·&nbsp; piano-trio</div>
+      <p class="body">Shalosh — Once Upon a Melody, harvested from AllAboutJazz (piano-trio, jazz-fusion lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://www.allaboutjazz.com/" target="_blank" rel="noopener">All About Jazz — news</a>
+  <span class="outlet">allaboutjazz.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/0y8q4NNuPRmvK5TgnCoSom" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-6wl7VgpiktlBajMANgBMos">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Sasi Shalom Idob">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2734dbc7e5c24c04beacf53f679" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 19 · 2026-09-17</div>
+      <h3>Sasi Shalom<span class="t">Idob</span></h3>
+      <div class="facts"><b>Idob</b> · 2022 &nbsp;·&nbsp; 4:28 &nbsp;·&nbsp; modern-jazz</div>
+      <p class="body">Sasi Shalom — Idob, harvested from AllAboutJazz (modern-jazz, jazz-fusion lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://www.allaboutjazz.com/" target="_blank" rel="noopener">All About Jazz — news</a>
+  <span class="outlet">allaboutjazz.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/6wl7VgpiktlBajMANgBMos" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-08ZJjhxv5q4WV1BKJ5sevc">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Omri Mor Movement Twelve - Lament">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273767100bc39427b0c4954104e" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 20 · 2026-09-17</div>
+      <h3>Omri Mor<span class="t">Movement Twelve - Lament</span></h3>
+      <div class="facts"><b>Melodies Of Light</b> · 2023 &nbsp;·&nbsp; 2:27 &nbsp;·&nbsp; modal-jazz</div>
+      <p class="body">&#x27;Movement Twelve — Lament&#x27; from Melodies of Light — Andalusian-Moroccan color through an Israeli pianist&#x27;s hands.</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://www.jazzwise.com/" target="_blank" rel="noopener">Jazzwise — news &amp; video of the day</a>
+  <span class="outlet">jazzwise.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/08ZJjhxv5q4WV1BKJ5sevc" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-5s1HCAMaeSPoIthDe5ss8y">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Dan Pugach Nonet Sleigh Ride">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273e99e916f7fbf68bc059b9354" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 21 · 2026-09-17</div>
+      <h3>Dan Pugach Nonet<span class="t">Sleigh Ride</span></h3>
+      <div class="facts"><b>Sleigh Ride</b> · 2017 &nbsp;·&nbsp; 3:15 &nbsp;·&nbsp; large-ensemble</div>
+      <p class="body">Dan Pugach Nonet — Sleigh Ride, harvested from AllAboutJazz (large-ensemble, jazz-fusion lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://www.allaboutjazz.com/" target="_blank" rel="noopener">All About Jazz — news</a>
+  <span class="outlet">allaboutjazz.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/5s1HCAMaeSPoIthDe5ss8y" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-3dFdLh2t0AxP9dIevv4om4">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Assif Tsahar One Cymbole">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b27325a0be1ba6c2259459a896d6" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 22 · 2026-09-17</div>
+      <h3>Assif Tsahar<span class="t">One Cymbole</span></h3>
+      <div class="facts"><b>Cries of Disillusion</b> · 2001 &nbsp;·&nbsp; 7:11 &nbsp;·&nbsp; israeli-freejazz</div>
+      <p class="body">Assif Tsahar — One Cymbole, harvested from AllAboutJazz (israeli-freejazz, archive lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://www.allaboutjazz.com/" target="_blank" rel="noopener">All About Jazz — news</a>
+  <span class="outlet">allaboutjazz.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/3dFdLh2t0AxP9dIevv4om4" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-2SPwgQ7lyEuNs6OWioSjM2">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="GROS COEUR Euphorie">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273bce6a9f7c92684f19059cdee" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 23 · 2026-09-17</div>
+      <h3>GROS COEUR<span class="t">Euphorie</span></h3>
+      <div class="facts"><b>Vague Scélérate</b> · 2025 &nbsp;·&nbsp; 7:18 &nbsp;·&nbsp; post-punk</div>
+      <p class="body">GROS COEUR — Euphorie, harvested from Progspace (post-punk, fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://theprogspace.com/album_releases/" target="_blank" rel="noopener">The Progspace — album releases</a>
+  <span class="outlet">theprogspace.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/2SPwgQ7lyEuNs6OWioSjM2" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-4JC6fQW44qSu2vMsoUhCDg">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Oruã Maldição - 2016-2026">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2731db04d435a6959274e6026c8" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 24 · 2026-09-17</div>
+      <h3>Oruã<span class="t">Maldição - 2016-2026</span></h3>
+      <div class="facts"><b>Maldição (2016-2026)</b> · 2026 &nbsp;·&nbsp; 8:42 &nbsp;·&nbsp; kraut-psych</div>
+      <p class="body">Oruã — Maldição - 2016-2026, harvested from EARMILK (kraut-psych, fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://www.earmilk.com/" target="_blank" rel="noopener">EARMILK — music news</a>
+  <span class="outlet">earmilk.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/4JC6fQW44qSu2vMsoUhCDg" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-3ua4LXWDCwUDuj5kMVWOEL">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Macro/micro De-empty">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273c28c16521d5258c18eace590" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 25 · 2026-09-17</div>
+      <h3>Macro/micro<span class="t">De-empty</span></h3>
+      <div class="facts"><b>A.fter I.ntelligence</b> · 2026 &nbsp;·&nbsp; 8:28 &nbsp;·&nbsp; idm-postrock</div>
+      <p class="body">Macro/micro — De-empty, harvested from ArcticDrones (idm-postrock, fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://arcticdrones.com/" target="_blank" rel="noopener">Arctic Drones — reviews</a>
+  <span class="outlet">arcticdrones.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/3ua4LXWDCwUDuj5kMVWOEL" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-4tt42ehqWDISMVJ50OJ2Ow">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Eli Levin Hayom">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b27388e33f1cc431653e31a4bbb9" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 26 · 2026-09-17</div>
+      <h3>Eli Levin<span class="t">Hayom</span></h3>
+      <div class="facts"><b>Hayom</b> · 2026 &nbsp;·&nbsp; 4:29 &nbsp;·&nbsp; modern-jazz</div>
+      <p class="body">&#x27;Hayom&#x27; (Aug 2026) — fresh from the Jerusalem jazz ecosystem.</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://www.jazzwise.com/" target="_blank" rel="noopener">Jazzwise — news &amp; video of the day</a>
+  <span class="outlet">jazzwise.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/4tt42ehqWDISMVJ50OJ2Ow" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-5T9FuQnjR2VMqE7g2frh8z">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Ben Aylon Sama Dom">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2735596bc138f852f7d2dba523c" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 27 · 2026-09-17</div>
+      <h3>Ben Aylon<span class="t">Sama Dom</span></h3>
+      <div class="facts"><b>AIR SENEGAL</b> · 2026 &nbsp;·&nbsp; 5:42 &nbsp;·&nbsp; world-fusion</div>
+      <p class="body">Ben Aylon — Sama Dom, harvested from Bandcamp (world-fusion, fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://bandcamp.com/" target="_blank" rel="noopener">Bandcamp — artist pages</a>
+  <span class="outlet">bandcamp.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/5T9FuQnjR2VMqE7g2frh8z" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-7yeptms13BcYZULsy0bbl2">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Asaf Sirkis Dream">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b27339355c4b2d3c99ae1ff5f5b6" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 28 · 2026-09-17</div>
+      <h3>Asaf Sirkis<span class="t">Dream</span></h3>
+      <div class="facts"><b>The Monk</b> · 2014 &nbsp;·&nbsp; 6:52 &nbsp;·&nbsp; jazz-drums</div>
+      <p class="body">Asaf Sirkis — Dream, harvested from Jazzwise (jazz-drums, jazz-fusion lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://www.jazzwise.com/" target="_blank" rel="noopener">Jazzwise — news &amp; video of the day</a>
+  <span class="outlet">jazzwise.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/7yeptms13BcYZULsy0bbl2" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-7h38c40tFe2HvwTw8yzA54">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Gerardo Nuñez Estela">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273b06a08e42e0df63ce7ddac60" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 29 · 2026-09-17</div>
+      <h3>Gerardo Nuñez<span class="t">Estela</span></h3>
+      <div class="facts"><b>Estela</b> · 2026 &nbsp;·&nbsp; 1:46 &nbsp;·&nbsp; flamenco-fusion</div>
+      <p class="body">Gerardo Nuñez — Estela, harvested from Jazzwise (flamenco-fusion, jazz-fusion lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://www.jazzwise.com/" target="_blank" rel="noopener">Jazzwise — news &amp; video of the day</a>
+  <span class="outlet">jazzwise.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/7h38c40tFe2HvwTw8yzA54" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-74sGr91cCTExwCoOMGCIX4">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Signal Meridian The Last Resort">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2739797722b17e102d0e75c5177" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 30 · 2026-09-17</div>
+      <h3>Signal Meridian<span class="t">The Last Resort</span></h3>
+      <div class="facts"><b>The Last Resort</b> · 2026 &nbsp;·&nbsp; 4:18 &nbsp;·&nbsp; classic-prog</div>
+      <p class="body">Signal Meridian — The Last Resort, harvested from ProgRockJournal (classic-prog, core-prog lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://progrockjournal.com/" target="_blank" rel="noopener">Prog Rock Journal — new music</a>
+  <span class="outlet">progrockjournal.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/74sGr91cCTExwCoOMGCIX4" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-35HOFnE9926iC18GqMiDlr">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Spacetactular Lumae">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273e909ae118cdb1784bafe2b5c" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 31 · 2026-09-17</div>
+      <h3>Spacetactular<span class="t">Lumae</span></h3>
+      <div class="facts"><b>Lumae</b> · 2026 &nbsp;·&nbsp; 2:16 &nbsp;·&nbsp; electronic</div>
+      <p class="body">Spacetactular — Lumae, harvested from Bandcamp (electronic, fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://bandcamp.com/" target="_blank" rel="noopener">Bandcamp — artist pages</a>
+  <span class="outlet">bandcamp.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/35HOFnE9926iC18GqMiDlr" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-3kHdwhEfht1uRmcYbgTzfb">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="SOFT VEIN Living in Liminal Spaces">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273e7607490648a2209b3729afc" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 32 · 2026-09-17</div>
+      <h3>SOFT VEIN<span class="t">Living in Liminal Spaces</span></h3>
+      <div class="facts"><b>All We&#x27;ve Known of Heaven</b> · 2026 &nbsp;·&nbsp; 3:12 &nbsp;·&nbsp; shoegaze</div>
+      <p class="body">SOFT VEIN — Living in Liminal Spaces, harvested from EARMILK (shoegaze, fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://www.earmilk.com/" target="_blank" rel="noopener">EARMILK — music news</a>
+  <span class="outlet">earmilk.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/3kHdwhEfht1uRmcYbgTzfb" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-41ZCsPg4tsD8cvOOYJPiON">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Buddha Boy aka Bodhi Your Majesty">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273d38b5f1ff2ef7fbd0f9fdc9d" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 33 · 2026-09-17</div>
+      <h3>Buddha Boy aka Bodhi<span class="t">Your Majesty</span></h3>
+      <div class="facts"><b>33 GLIMPSES OF THE ETERNAL</b> · 2026 &nbsp;·&nbsp; 3:40 &nbsp;·&nbsp; ambient-pop</div>
+      <p class="body">Buddha Boy aka Bodhi — Your Majesty, harvested from EARMILK (ambient-pop, fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://www.earmilk.com/" target="_blank" rel="noopener">EARMILK — music news</a>
+  <span class="outlet">earmilk.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/41ZCsPg4tsD8cvOOYJPiON" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-6nAFuB7oETh8jeyxCyZU8z">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="Jason Dungan Routine I">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="record-side"><div class="record ">
+  <div class="disc" data-label="Now Spinning · 2026-09-17"></div>
+  <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2730c6235ad33ee65ede4919810" alt=""><div class="corner"></div></div>
+  <div class="arm"></div>
+</div></div>
+    <div class="liner">
+      <div class="kick">№ 34 · 2026-09-17</div>
+      <h3>Jason Dungan<span class="t">Routine I</span></h3>
+      <div class="facts"><b>Mornings with Rita</b> · 2026 &nbsp;·&nbsp; 4:12 &nbsp;·&nbsp; modern-composition</div>
+      <p class="body">Blue Lake — Routine I, harvested from postrock (modern-composition, fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://www.reddit.com/r/postrock/" target="_blank" rel="noopener">r/postrock weekly thread</a>
+  <span class="outlet">reddit.com/r/postrock</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/6nAFuB7oETh8jeyxCyZU8z" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
+    </div>
+  </div>
+</div>
+<footer class="site">
+  <div class="about">
+    <h4>About this log</h4>
+    <p>Every Monday: one playlist of new and lesser-known prog, fusion and fringe music,
+    pulled from the week’s writing about it. Nothing over 500k monthly listeners; no artist
+    twice in eight weeks; no track ever repeats. Every record credits the article that
+    found it, and <a href="/explore/">Explore</a> indexes the whole growing collection
+    by genre and by artist.</p>
+  </div>
+  <div class="colophon">Now Spinning · compiled weekly · every sleeve sourced<br>
+  <a href="/status/">status</a> · <a href="/corrections/">corrections</a> · <a href="/feed.xml">rss</a></div>
+</footer>
+</div>
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var mem = function(k, v){ try{ if(v===undefined) return localStorage.getItem('ns:'+k); localStorage.setItem('ns:'+k, v);}catch(e){ return null; } };
+
+  /* the hero record slides out once the page is ready */
+  var hero = document.querySelector('.record[data-autoplay]');
+  if(hero){ setTimeout(function(){ hero.classList.add('out'); var d=hero.querySelector('.disc'); if(d && !reduce) d.classList.add('spin'); }, 350); }
+
+  /* pull-out records */
+  var order = Array.prototype.map.call(document.querySelectorAll('.sleeve[data-tid]'), function(s){ return s.getAttribute('data-tid'); });
+  var opener = null;
+  function openRecord(id, push){
+    var m = document.getElementById('modal-'+id); if(!m) return;
+    var cur = document.querySelector('.modal-back.open'); if(cur && cur!==m) closeRecord(cur, false);
+    m.classList.add('open'); document.body.style.overflow='hidden';
+    var r = m.querySelector('.record'); if(r){ requestAnimationFrame(function(){ r.classList.add('out'); var d=r.querySelector('.disc'); if(d && !reduce) d.classList.add('spin'); }); }
+    var f = m.querySelector('.liner'); if(f){ f.setAttribute('tabindex','-1'); f.focus({preventScroll:true}); }
+    if(push!==false && history.replaceState){ history.replaceState(null, '', '#modal-'+id); }
+  }
+  function closeRecord(m, restore){
+    m.classList.remove('open'); document.body.style.overflow='';
+    var r = m.querySelector('.record'); if(r){ r.classList.remove('out'); var d=r.querySelector('.disc'); if(d) d.classList.remove('spin'); }
+    if(history.replaceState){ history.replaceState(null, '', location.pathname + location.search); }
+    if(restore!==false && opener){ opener.focus({preventScroll:true}); }
+  }
+  function step(m, dir){
+    var id = (m.id||'').replace('modal-',''); var i = order.indexOf(id); if(i<0) return;
+    var n = order[(i + dir + order.length) % order.length]; openRecord(n);
+  }
+  document.addEventListener('click', function(e){
+    var sl = e.target.closest('.sleeve[data-tid]');
+    if(sl){ opener = sl; openRecord(sl.getAttribute('data-tid')); return; }
+    var nav = e.target.closest('[data-step]');
+    if(nav){ step(e.target.closest('.modal-back'), parseInt(nav.getAttribute('data-step'),10)); return; }
+    if(e.target.closest('[data-close]')){ closeRecord(e.target.closest('.modal-back')); return; }
+    if(e.target.classList.contains('modal-back')){ closeRecord(e.target); }
+  });
+  document.addEventListener('keydown', function(e){
+    var m = document.querySelector('.modal-back.open');
+    if(m){
+      if(e.key==='Escape') closeRecord(m);
+      if(e.key==='ArrowRight') step(m, 1);
+      if(e.key==='ArrowLeft') step(m, -1);
+      return;
+    }
+    var sl = e.target.closest && e.target.closest('.sleeve[data-tid]');
+    if(sl && (e.key==='Enter' || e.key===' ')){ e.preventDefault(); opener = sl; openRecord(sl.getAttribute('data-tid')); }
+  });
+  if(location.hash && location.hash.indexOf('#modal-')===0){ openRecord(location.hash.slice(7), false); }
+
+  /* crates: flip view with perspective; grid view one click away */
+  var crates = document.querySelectorAll('.crate[data-view]');
+  var pref = mem('crate');
+  function lean(crate){
+    if(crate.getAttribute('data-view')!=='flip') return;
+    var strip = crate.querySelector('.sleeves'); if(!strip) return;
+    var rect = strip.getBoundingClientRect(); var mid = rect.left + rect.width/2; var half = Math.max(rect.width/2, 1);
+    var sleeves = strip.querySelectorAll('.sleeve');
+    for(var i=0;i<sleeves.length;i++){
+      var s = sleeves[i]; var r = s.getBoundingClientRect();
+      var d = ((r.left + r.width/2) - mid) / half; if(d>1.6) d=1.6; if(d<-1.6) d=-1.6;
+      var a = Math.min(Math.abs(d), 1);
+      s.style.setProperty('--d', d.toFixed(3)); s.style.setProperty('--a', a.toFixed(3)); s.style.setProperty('--zi', Math.round(a*90));
+    }
+  }
+  Array.prototype.forEach.call(crates, function(crate){
+    if(pref==='grid' || pref==='flip') crate.setAttribute('data-view', pref);
+    var strip = crate.querySelector('.sleeves');
+    var ticking = false;
+    var onscroll = function(){ if(ticking) return; ticking = true; requestAnimationFrame(function(){ lean(crate); ticking=false; }); };
+    if(strip){ strip.addEventListener('scroll', onscroll, {passive:true}); }
+    window.addEventListener('resize', onscroll);
+    var toggle = crate.querySelector('[data-crate-toggle]');
+    var paintToggle = function(){ if(toggle){ toggle.textContent = crate.getAttribute('data-view')==='flip' ? 'grid' : 'flip'; toggle.setAttribute('aria-label', 'switch to '+toggle.textContent+' view'); } };
+    if(toggle){ toggle.addEventListener('click', function(){
+      var v = crate.getAttribute('data-view')==='flip' ? 'grid' : 'flip'; mem('crate', v);
+      Array.prototype.forEach.call(crates, function(c){ c.setAttribute('data-view', v); lean(c); });
+      Array.prototype.forEach.call(document.querySelectorAll('[data-crate-toggle]'), function(t){ t.textContent = v==='flip' ? 'grid' : 'flip'; });
+    }); }
+    paintToggle();
+    var go = function(dir){ if(!strip) return; var w = 94; strip.scrollBy({left: dir*w, behavior: reduce ? 'auto' : 'smooth'}); };
+    var prev = crate.querySelector('[data-crate-prev]'), next = crate.querySelector('[data-crate-next]');
+    if(prev) prev.addEventListener('click', function(){ go(-1); });
+    if(next) next.addEventListener('click', function(){ go(1); });
+    crate.addEventListener('keydown', function(e){
+      if(crate.getAttribute('data-view')!=='flip') return;
+      if(e.key==='ArrowRight'){ e.preventDefault(); go(1); } if(e.key==='ArrowLeft'){ e.preventDefault(); go(-1); }
+    });
+    /* open on the middle of the crate, so there are records to flip both ways */
+    if(strip && crate.getAttribute('data-view')==='flip' && !crate.classList.contains('few')){
+      var count = strip.querySelectorAll('.sleeve').length; strip.scrollLeft = Math.floor(count/2) * 94;
+    }
+    lean(crate);
+  });
+  window.addEventListener('load', function(){ Array.prototype.forEach.call(crates, lean); });
+
+  /* grid sleeves tilt toward the pointer */
+  document.addEventListener('pointermove', function(e){
+    var sl = e.target.closest && e.target.closest('.crate[data-view="grid"] .sleeve'); if(!sl || reduce) return;
+    var r = sl.getBoundingClientRect(); var x = (e.clientX - r.left)/r.width - .5, y = (e.clientY - r.top)/r.height - .5;
+    sl.style.setProperty('--ry', (x*16).toFixed(2)+'deg'); sl.style.setProperty('--rx', (-y*16).toFixed(2)+'deg');
+  });
+  document.addEventListener('pointerout', function(e){
+    var sl = e.target.closest && e.target.closest('.sleeve'); if(sl){ sl.style.removeProperty('--ry'); sl.style.removeProperty('--rx'); }
+  });
+
+  /* explore: tabs + finder */
+  document.querySelectorAll('.vtab').forEach(function(tab){
+    tab.addEventListener('click', function(){
+      document.querySelectorAll('.vtab').forEach(function(t){ t.classList.remove('on'); t.setAttribute('aria-selected','false'); });
+      document.querySelectorAll('.viewpane').forEach(function(p){ p.style.display='none'; });
+      tab.classList.add('on'); tab.setAttribute('aria-selected','true');
+      var pane = document.getElementById(tab.getAttribute('data-pane')); if(pane){ pane.style.display='block'; }
+    });
+  });
+  /* sticker wall: click a tag to filter the wall; click again to clear */
+  var wall = document.querySelector('.sticker-wall');
+  if(wall){
+    var active = null;
+    var applyWall = function(){
+      wall.querySelectorAll('button[data-tag]').forEach(function(b){ b.classList.toggle('off', !!active && b.getAttribute('data-tag')!==active); });
+      document.querySelectorAll('.mini[data-tag]').forEach(function(m){ m.classList.toggle('hidden', !!active && m.getAttribute('data-tag')!==active); });
+      document.querySelectorAll('.gsec').forEach(function(g){ g.classList.toggle('hidden', !!active && !g.querySelector('.mini[data-tag="'+active+'"]')); });
+    };
+    wall.addEventListener('click', function(e){
+      var b = e.target.closest('button'); if(!b) return;
+      var tag = b.getAttribute('data-tag'); active = (tag && tag!==active) ? tag : null; applyWall();
+      var first = active && document.querySelector('.mini[data-tag="'+active+'"]'); if(first){ first.closest('.gsec').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block:'start'}); }
+    });
+  }
+  var copy = document.querySelector('[data-copy]');
+  if(copy){ copy.addEventListener('click', function(){ var inp = document.getElementById(copy.getAttribute('data-copy')); if(!inp) return; inp.select();
+    (navigator.clipboard ? navigator.clipboard.writeText(inp.value) : Promise.reject()).then(function(){ copy.textContent='copied'; }, function(){ document.execCommand && document.execCommand('copy'); copy.textContent='copied'; });
+    setTimeout(function(){ copy.textContent='copy'; }, 1800); }); }
+
+  var finder = document.querySelector('.finder input');
+  if(finder){
+    var hits = document.querySelector('.finder .hits');
+    var rows = document.querySelectorAll('[data-find]');
+    var run = function(){
+      var q = finder.value.trim().toLowerCase(); var n = 0;
+      rows.forEach(function(r){ var ok = !q || r.getAttribute('data-find').indexOf(q)>=0; r.classList.toggle('hidden', !ok); if(ok) n++; });
+      document.querySelectorAll('.gsec, .alpha-group').forEach(function(h){
+        var any = Array.prototype.some.call(h.querySelectorAll('[data-find]'), function(r){ return !r.classList.contains('hidden'); });
+        h.classList.toggle('hidden', !any && !!q);
+      });
+      if(hits) hits.textContent = q ? (n + (n===1 ? ' match' : ' matches')) : '';
+    };
+    finder.addEventListener('input', run);
+  }
+})();
+</script>
+</body>
+</html>

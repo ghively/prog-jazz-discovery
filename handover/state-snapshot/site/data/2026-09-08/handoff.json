@@ -1,0 +1,68 @@
+{
+ "schema": "prog-discovery/handoff/v1",
+ "date": "2026-09-08",
+ "week": 3,
+ "playlist_id": "0kQZECSBUO2v6K2nYcsm2S",
+ "playlist_url": "https://open.spotify.com/playlist/0kQZECSBUO2v6K2nYcsm2S",
+ "track_count": 34,
+ "scene": "Scandinavia",
+ "scene_mode": "living",
+ "lane_counts": {
+  "core-prog": 11,
+  "jazz-fusion": 7,
+  "fringe": 7,
+  "wildcard": 3,
+  "scene": 4,
+  "archive": 2
+ },
+ "source_counts": {
+  "TOTW": 8,
+  "Subway": 3,
+  "FJC": 3,
+  "TPM": 3,
+  "postrock": 4,
+  "Bandcamp": 4,
+  "reserve": 4,
+  "ACL": 4,
+  "Progspace": 1
+ },
+ "tag_counts": {
+  "prog-metal": 4,
+  "fusion": 2,
+  "free-jazz": 1,
+  "art-pop": 1,
+  "jazztronica": 1,
+  "post-rock": 2,
+  "math-rock": 1,
+  "melodic-prog": 2,
+  "alt-prog": 2,
+  "modern-jazz": 2,
+  "post-metal": 1,
+  "norwegian-prog": 1,
+  "norwegian-guitar": 2,
+  "norwegian-jazz": 3,
+  "jazz-rock": 1,
+  "orchestral-jazz": 1,
+  "avant-metal": 1,
+  "chamber-prog": 1,
+  "cello-prog": 1,
+  "modern-composition": 1,
+  "ambient": 3
+ },
+ "effective_preferences": {
+  "source": "user-entered preferences.json \u2014 never Spotify listening history",
+  "include": [],
+  "exclude": [],
+  "boost": [],
+  "counts": {
+   "include": 0,
+   "exclude": 0,
+   "boost": 0
+  }
+ },
+ "site_url": "https://music.hively.dev/2026-09-08/",
+ "qa": {
+  "exit": 0,
+  "ran_at": "2026-09-08T12:29:36+00:00"
+ }
+}

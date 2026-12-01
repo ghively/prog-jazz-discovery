@@ -1,0 +1,78 @@
+{
+ "schema": "prog-discovery/handoff/v1",
+ "date": "2026-09-15",
+ "week": 4,
+ "playlist_id": "6SNvYDgLzNTPdWmHihwXGz",
+ "playlist_url": "https://open.spotify.com/playlist/6SNvYDgLzNTPdWmHihwXGz",
+ "track_count": 34,
+ "scene": "Latin America",
+ "scene_mode": "living",
+ "lane_counts": {
+  "core-prog": 11,
+  "fringe": 10,
+  "jazz-fusion": 6,
+  "wildcard": 2,
+  "archive": 1,
+  "scene": 4
+ },
+ "source_counts": {
+  "TOTW": 4,
+  "Progspace": 1,
+  "TPM": 3,
+  "Subway": 3,
+  "ACL": 4,
+  "TPA": 1,
+  "FJC": 2,
+  "reserve": 2,
+  "ArcticDrones": 1,
+  "ProgRockJournal": 7,
+  "Bandcamp": 1,
+  "AllAboutJazz": 1,
+  "EARMILK": 1,
+  "postrock": 3
+ },
+ "tag_counts": {
+  "prog-metal": 2,
+  "classic-prog": 1,
+  "post-rock": 3,
+  "psych-prog": 3,
+  "melodic-prog": 1,
+  "post-prog": 2,
+  "pop-prog": 1,
+  "crossover-prog": 1,
+  "avant-prog": 2,
+  "math-jazz": 1,
+  "prepared-piano": 1,
+  "free-jazz": 1,
+  "jazz-funk": 1,
+  "electronic": 1,
+  "nu-jazz": 1,
+  "heavy-psych": 1,
+  "avant-fusion": 2,
+  "prog-rock": 1,
+  "symphonic-prog": 1,
+  "atmospheric-prog": 1,
+  "tango-fusion": 1,
+  "free-improv": 1,
+  "avant-rock": 1,
+  "jazztronica": 1,
+  "chamber-rock": 1,
+  "modern-composition": 1
+ },
+ "effective_preferences": {
+  "source": "user-entered preferences.json \u2014 never Spotify listening history",
+  "include": [],
+  "exclude": [],
+  "boost": [],
+  "counts": {
+   "include": 0,
+   "exclude": 0,
+   "boost": 0
+  }
+ },
+ "site_url": "https://music.hively.dev/2026-09-15/",
+ "qa": {
+  "exit": 0,
+  "ran_at": "2026-09-15T16:46:01+00:00"
+ }
+}

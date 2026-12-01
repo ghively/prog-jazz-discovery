@@ -1,0 +1,82 @@
+{
+  "date": "2026-09-15",
+  "scene": "Latin American",
+  "scene_mode": "living",
+  "scene_reason": "A live Latin American prog network is visibly producing right now: Viajero Inmovil in Buenos Aires carries both a 1976-founded band (Trigemino) and a 15-24-year-old tango-fusion ensemble (Odisea Tango XXII), while Santiago, Valdivia, Mexico City and Joao Pessoa all shipped 2026 releases.",
+  "evidence": [
+    {
+      "artist": "Trigemino",
+      "fact": "Argentine band originally formed 1976; reunion of Jorge Minissale and Juan 'Pollo' Raffo; 'Corre Hacia Tu Vida' released Dec 20 2025 on Viajero Inmovil Records; blends symphonic prog with Rock Nacional Argentino; Raffo: a generation with 'media vida en el siglo XX y media en el XXI'.",
+      "source": "https://progrockjournal.com/review-trigemino-corre-hacia-tu-vida/"
+    },
+    {
+      "artist": "Odisea Tango XXII",
+      "fact": "Debut 'Y Nosotros Lo Hemos Matado' (Apr 2026, Viajero Inmovil); ensemble from Conurbano Sur of Gran Buenos Aires aged 15-24; bandoneon (Franco Bruschini) plus synthesizer; recorded Estudios Mudras 2024-2026; 'Oda A Violencia Rivas' is a jazz-fusion piece referencing Diego Capusotto's satirical fictional punk singer.",
+      "source": "https://autopoietican.blogspot.com/2026/04/odisea-tango-xxii-y-la-vida-perpetua.html"
+    },
+    {
+      "artist": "Sistemas Inestables",
+      "fact": "Instrumental trio from Santiago, Chile; 'vestigium' released Aug 14 2026 with vinyl/CD pre-sale and a community pre-listening meetup; Latin-titled tracks (ventus, arbor, motus); recorded by Jose Tomas Molina.",
+      "source": "https://sistemasinestables.bandcamp.com/album/vestigium"
+    },
+    {
+      "artist": "Chercan",
+      "fact": "Formed 2019 in Valdivia, Chile; 'Pareidolia' (Sep 4 2026) is the lead single of their second album, first new music since March 2025 debut; avant-prog/fusion with sax and flute; recorded across southern Chile (Futrono, Valdivia, Coyhaique, Santiago).",
+      "source": "https://progrockjournal.com/news-valdivias-chercan-return-with-new-single-pareidolia-offering-a-first-glimpse-into-their-upcoming-album/"
+    },
+    {
+      "artist": "Teonanacatl",
+      "fact": "Founded 2023 in Mexico City; seven-piece with congas, sax, and female lead vocal (Corinne Herrera); 'Tloque Nahuaque' (Jul 9 2026) dedicated 'to the Infinite Source, from which everything arises and to which everything returns'; Nahuatl title = 'the one surrounded by all'.",
+      "source": "https://progrockjournal.com/news-mexican-progressive-rock-band-teonanacatl-unveil-transcendent-new-single-tloque-nahuaque/"
+    },
+    {
+      "artist": "Camila Nebbia",
+      "fact": "Argentine tenor saxophonist based in Berlin; 'A Reflection Distorts Over Water' (Relative Pitch) with Marilyn Crispell and Lesley Mok, recorded Woodstock NY; All About Jazz (John Sharpe, Jun 30 2026) praises her 'light tone... shaded and inflected with expressive flourishes'; opener 'Driving Through Flood Water'.",
+      "source": "https://www.allaboutjazz.com/a-reflection-distorts-over-water-camila-nebbia-relative-pitch-records"
+    },
+    {
+      "artist": "Papangu",
+      "fact": "Joao Pessoa, Brazil (easternmost city in South America); third LP 'Celestial' (Deck, 2026), recorded entirely analog on tape, 'no computers whatsoever'; Pitchfork (Amanda Cavalcanti, Aug 19 2026): 'part of the latest wave of bands incorporating the sound of Brazil into heavy music', lineage to Ave Sangria, Hermeto Pascoal, Lula Cortes; magical-realist lyrics of Northeast Brazil.",
+      "source": "https://pitchfork.com/reviews/albums/papangu-celestial/"
+    },
+    {
+      "artist": "Abrete Gandul",
+      "fact": "Chilean ensemble active since 1999; fifth album 'Suciedad Contemporanea' is their debut on Mexican label Azafran Media; mastered by RIO figure Udi Koomran; 'a classic of the Latin American progressive rock scene' (ProgJazz).",
+      "source": "https://www.progjazz.org/suciedad-contemporanea/"
+    },
+    {
+      "artist": "MIA (root context)",
+      "fact": "Musicians cooperative Buenos Aires 1975-1982 (Lito Vitale), pioneers of Argentine independent rock; the scene angle allows one root explaining the sound.",
+      "source": "https://es.wikipedia.org/wiki/MIA_(M%C3%BAsicos_Independientes_Asociados)"
+    }
+  ],
+  "deep_now": {
+    "bands": [
+      "Trigemino",
+      "Odisea Tango XXII",
+      "Sistemas Inestables",
+      "Chercan",
+      "Teonanacatl",
+      "Camila Nebbia",
+      "Papangu",
+      "Abrete Gandul"
+    ],
+    "labels": [
+      "Viajero Inmovil (Buenos Aires)",
+      "Azafran Media (Mexico)",
+      "Deck (Brazil)",
+      "Relative Pitch (NYC)"
+    ],
+    "cities": [
+      "Buenos Aires",
+      "Santiago",
+      "Valdivia",
+      "Mexico City",
+      "Joao Pessoa"
+    ]
+  },
+  "url_checks_403": [
+    "https://viajeroinmovilrecords.bandcamp.com/",
+    "https://abretegandul.bandcamp.com/"
+  ]
+}

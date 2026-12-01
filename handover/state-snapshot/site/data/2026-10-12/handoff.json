@@ -1,0 +1,80 @@
+{
+ "schema": "prog-discovery/handoff/v1",
+ "date": "2026-10-12",
+ "week": 10,
+ "playlist_id": "4ick4P78Lw6m9fCxORbm7S",
+ "playlist_url": "https://open.spotify.com/playlist/4ick4P78Lw6m9fCxORbm7S",
+ "track_count": 38,
+ "scene": "Canterbury '70\u2013'75",
+ "scene_mode": "moment",
+ "lane_counts": {
+  "scene": 5,
+  "core-prog": 9,
+  "fringe": 11,
+  "archive": 5,
+  "jazz-fusion": 1,
+  "wildcard": 7
+ },
+ "source_counts": {
+  "Wikipedia": 10,
+  "TOTW": 6,
+  "Progspace": 4,
+  "PRJ": 9,
+  "TPM": 2,
+  "JazzWord": 3,
+  "FJC": 1,
+  "ACL": 3
+ },
+ "tag_counts": {
+  "canterbury-revival": 1,
+  "prog-rock": 2,
+  "prog": 1,
+  "heavy-prog": 1,
+  "prog-metal": 2,
+  "melodic-prog": 1,
+  "atmospheric-metal": 1,
+  "british-prog": 1,
+  "post-metal": 1,
+  "canterbury": 2,
+  "canterbury-prog": 1,
+  "psychedelic-pop": 1,
+  "art-rock": 1,
+  "space-psych": 2,
+  "minimalism": 1,
+  "hardbop-archival": 1,
+  "spiritual-free": 1,
+  "free-improv": 1,
+  "sax-drums-duo": 1,
+  "oud": 1,
+  "post-rock": 1,
+  "dark-folk": 1,
+  "electronic": 1,
+  "field-recordings": 1,
+  "krautrock-psych": 1,
+  "prog-metal-cover": 1,
+  "occult-rock": 1,
+  "cover": 1,
+  "experimental": 1,
+  "blackgaze": 1,
+  "alt-prog": 1,
+  "dark-ambient": 1,
+  "jazz-rock": 1,
+  "atmospheric-prog": 1
+ },
+ "effective_preferences": {
+  "source": "user-entered preferences.json \u2014 never Spotify listening history",
+  "include": [],
+  "exclude": [],
+  "boost": [],
+  "counts": {
+   "include": 0,
+   "exclude": 0,
+   "boost": 0
+  }
+ },
+ "site_url": "https://music.hively.dev/2026-10-12/",
+ "qa": {
+  "exit": 0,
+  "ran_at": "2026-10-12T20:00:22+00:00"
+ }
+}

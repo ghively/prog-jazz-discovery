@@ -1,0 +1,524 @@
+{
+ "name": "Prog & Jazz Discovery \u2014 2026-11-02 \u00b7 Jazztronica",
+ "description": "Week 13 \u00b7 featured scene: Jazztronica. Editorial discovery \u2014 core prog &#x2F; jazz-fusion &#x2F; fringe lanes.",
+ "total": 35,
+ "tracks": [
+  {
+   "uri": "spotify:track:1ZYeLDYEiXv23LMGKVNteM",
+   "name": "LET THERE BE LIGHT",
+   "artist": "Polyphia",
+   "artists": [
+    "Polyphia"
+   ],
+   "album": "BE NOT AFRAID",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273960fbc74bdb5923cee56ba83",
+   "release_date": "2026-10-23",
+   "duration_ms": 291565,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1ZYeLDYEiXv23LMGKVNteM"
+  },
+  {
+   "uri": "spotify:track:4QpFW9jjqh9jgvg29NVFKO",
+   "name": "A Basket of Bees",
+   "artist": "Steven Wilson",
+   "artists": [
+    "Steven Wilson"
+   ],
+   "album": "A Basket of Bees",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2735bcfbb6715928a9e7c8fa6be",
+   "release_date": "2026-10-26",
+   "duration_ms": 272727,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4QpFW9jjqh9jgvg29NVFKO"
+  },
+  {
+   "uri": "spotify:track:7thlgwXGSpGI41MoXPNcBp",
+   "name": "Director No. 1",
+   "artist": "Floex, Jan \u0160ikl, Floex Ensemble",
+   "artists": [
+    "Floex",
+    "Jan \u0160ikl",
+    "Floex Ensemble"
+   ],
+   "album": "Directors",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2737501b06ee75bd50d288db7af",
+   "release_date": "2026-10-30",
+   "duration_ms": 593533,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7thlgwXGSpGI41MoXPNcBp"
+  },
+  {
+   "uri": "spotify:track:0wDEq4CFnvifjFMLo8KmYT",
+   "name": "Ozymandias",
+   "artist": "Green Lung",
+   "artists": [
+    "Green Lung"
+   ],
+   "album": "Necropolitan",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2735e2161bf3f93be672b7220d9",
+   "release_date": "2026-09-11",
+   "duration_ms": 335547,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0wDEq4CFnvifjFMLo8KmYT"
+  },
+  {
+   "uri": "spotify:track:6inSzpYrOodabbIFy4u3kI",
+   "name": "Repeating Trope",
+   "artist": "Giant Sky",
+   "artists": [
+    "Giant Sky"
+   ],
+   "album": "GIANTSKY III: The Further We Go the Deeper It Gets",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27398d14deffbc5de56ab391f65",
+   "release_date": "2026-10-16",
+   "duration_ms": 382520,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6inSzpYrOodabbIFy4u3kI"
+  },
+  {
+   "uri": "spotify:track:5HARNZa2Y95D0B80tXrgc6",
+   "name": "La Llorona De Noche",
+   "artist": "Zi\u00far",
+   "artists": [
+    "Zi\u00far"
+   ],
+   "album": "La Llorona De Noche",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273a0fa9b952a30317e1e78c78f",
+   "release_date": "2026-09-07",
+   "duration_ms": 448668,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5HARNZa2Y95D0B80tXrgc6"
+  },
+  {
+   "uri": "spotify:track:6ZNscYeVhHgM3RHU4TjEMZ",
+   "name": "I Am Ice",
+   "artist": "Enslaved, Johan Sara Jr.",
+   "artists": [
+    "Enslaved",
+    "Johan Sara Jr."
+   ],
+   "album": "Mi\u00f0",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2734b434f041d19b8049d4b165a",
+   "release_date": "2026-10-30",
+   "duration_ms": 302306,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6ZNscYeVhHgM3RHU4TjEMZ"
+  },
+  {
+   "uri": "spotify:track:1sZ2J730vGntTvYRkvjmSJ",
+   "name": "Over Tage",
+   "artist": "Svaneborg Kardyb",
+   "artists": [
+    "Svaneborg Kardyb"
+   ],
+   "album": "Over Tage (Deluxe Edition)",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2737156c6446d1f5c66854ddf23",
+   "release_date": "2023-04-21",
+   "duration_ms": 285672,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1sZ2J730vGntTvYRkvjmSJ"
+  },
+  {
+   "uri": "spotify:track:4105JWIyJtfhHwXQmDSPi9",
+   "name": "Adored",
+   "artist": "Winter Gardens",
+   "artists": [
+    "Winter Gardens"
+   ],
+   "album": "Adored",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2739f66e107356ac50be22c11c9",
+   "release_date": "2026-04-10",
+   "duration_ms": 241965,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4105JWIyJtfhHwXQmDSPi9"
+  },
+  {
+   "uri": "spotify:track:5NYH5eJbFkchsNmV2L2YXW",
+   "name": "Over the Violent Sun",
+   "artist": "Tony Iommi, Jorn",
+   "artists": [
+    "Tony Iommi",
+    "Jorn"
+   ],
+   "album": "From the Dark",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273691484c2c688c0bd37ee3f11",
+   "release_date": "2026-10-23",
+   "duration_ms": 328333,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5NYH5eJbFkchsNmV2L2YXW"
+  },
+  {
+   "uri": "spotify:track:0U2BCk1EBBoQnDEnL29yau",
+   "name": "Mythical River",
+   "artist": "Elephant9",
+   "artists": [
+    "Elephant9"
+   ],
+   "album": "Mythical River",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27310cbcc5778efa4c5df621ffa",
+   "release_date": "2024-04-19",
+   "duration_ms": 487270,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0U2BCk1EBBoQnDEnL29yau"
+  },
+  {
+   "uri": "spotify:track:4v3Lr5Kn48TF44TvEGETsc",
+   "name": "David vs Goliath",
+   "artist": "HERBA MATE",
+   "artists": [
+    "HERBA MATE"
+   ],
+   "album": "David vs Goliath",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273a4d006263bbc72a580b4e440",
+   "release_date": "2026-10-30",
+   "duration_ms": 231813,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4v3Lr5Kn48TF44TvEGETsc"
+  },
+  {
+   "uri": "spotify:track:7FDlT8advFLqRTxVDAsopg",
+   "name": "Unchained",
+   "artist": "Klone",
+   "artists": [
+    "Klone"
+   ],
+   "album": "Unchained",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27328ebc3e03981079372a16f59",
+   "release_date": "2026-10-23",
+   "duration_ms": 322226,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7FDlT8advFLqRTxVDAsopg"
+  },
+  {
+   "uri": "spotify:track:35j3kdBwmFMr9xDmPgg3bD",
+   "name": "The General Problem of Boundary Values",
+   "artist": "Rutger Hoedemaekers",
+   "artists": [
+    "Rutger Hoedemaekers"
+   ],
+   "album": "The General Problem of Boundary Values",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273a7f5433ee1619debe2898da7",
+   "release_date": "2026-10-06",
+   "duration_ms": 350018,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/35j3kdBwmFMr9xDmPgg3bD"
+  },
+  {
+   "uri": "spotify:track:2bj5IXzruwsVdExmfAnWHL",
+   "name": "Dark Horse",
+   "artist": "Thomas Miller's Lazarus Effect",
+   "artists": [
+    "Thomas Miller's Lazarus Effect"
+   ],
+   "album": "Thomas Miller's Lazarus Effect",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273ccf5077098be5bfd0b3cc25e",
+   "release_date": "2026-10-30",
+   "duration_ms": 299497,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2bj5IXzruwsVdExmfAnWHL"
+  },
+  {
+   "uri": "spotify:track:7bpRZ0Z96Bj6zAqun8gLf7",
+   "name": "Solace",
+   "artist": "Donny McCaslin",
+   "artists": [
+    "Donny McCaslin"
+   ],
+   "album": "Lullaby for the Lost",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2739c9648d5c4861ad4d2dc5879",
+   "release_date": "2025-09-26",
+   "duration_ms": 434216,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/7bpRZ0Z96Bj6zAqun8gLf7"
+  },
+  {
+   "uri": "spotify:track:1CWRndrr1DM8zHYjjGO7fO",
+   "name": "Prodigy",
+   "artist": "Tanertill",
+   "artists": [
+    "Tanertill"
+   ],
+   "album": "Zagreus",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273c3370a28ee59184c8c82c2ee",
+   "release_date": "2026-10-16",
+   "duration_ms": 276695,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1CWRndrr1DM8zHYjjGO7fO"
+  },
+  {
+   "uri": "spotify:track:2GDUDyKzEcI5B6vfQufI4T",
+   "name": "Medusa",
+   "artist": "Saxon",
+   "artists": [
+    "Saxon"
+   ],
+   "album": "Medusa",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273dbe4bf1fa5bf8a4e16769a9a",
+   "release_date": "2026-10-27",
+   "duration_ms": 264973,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/2GDUDyKzEcI5B6vfQufI4T"
+  },
+  {
+   "uri": "spotify:track:73lWqW8cC2dQaJZdKxVzIK",
+   "name": "See See Bop",
+   "artist": "Hedvig Mollestad Trio",
+   "artists": [
+    "Hedvig Mollestad Trio"
+   ],
+   "album": "Bees In The Bonnet",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273b66302bab4110d63e2eaee91",
+   "release_date": "2025-05-09",
+   "duration_ms": 272640,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/73lWqW8cC2dQaJZdKxVzIK"
+  },
+  {
+   "uri": "spotify:track:086HOblXNwzhoVVwf2ReBN",
+   "name": "\u201cWorld Peace Achieved\" The Radio Says As We Dig In Our Tears For Salt...",
+   "artist": "Machinery! Of Heaven",
+   "artists": [
+    "Machinery! Of Heaven"
+   ],
+   "album": "Machinery! Of Heaven",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273506af0b66177368714ff5f13",
+   "release_date": "2026-10-27",
+   "duration_ms": 1263261,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/086HOblXNwzhoVVwf2ReBN"
+  },
+  {
+   "uri": "spotify:track:4WdDyvO1gc7yG84pxfwr5t",
+   "name": "Chaos Dreaming",
+   "artist": "Enigmatic Sound Machines",
+   "artists": [
+    "Enigmatic Sound Machines"
+   ],
+   "album": "Chaos Dreaming",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27361e455501046fdb714463ee9",
+   "release_date": "2026-06-12",
+   "duration_ms": 572973,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4WdDyvO1gc7yG84pxfwr5t"
+  },
+  {
+   "uri": "spotify:track:20UWjh3m4k7s07HzoVrMXP",
+   "name": "Breeze",
+   "artist": "Boss Keloid",
+   "artists": [
+    "Boss Keloid"
+   ],
+   "album": "Float & Aperture",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27356be68b9276f3f947a2f4bd0",
+   "release_date": "2026-10-23",
+   "duration_ms": 497069,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/20UWjh3m4k7s07HzoVrMXP"
+  },
+  {
+   "uri": "spotify:track:3AKq4Zsj15PD1p1djgNceT",
+   "name": "Entre Nosotros",
+   "artist": "Carmen Villain",
+   "artists": [
+    "Carmen Villain"
+   ],
+   "album": "Memoria",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2736f744a6d325a6d35dfe8fd28",
+   "release_date": "2026-09-04",
+   "duration_ms": 445703,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3AKq4Zsj15PD1p1djgNceT"
+  },
+  {
+   "uri": "spotify:track:5sj3flowpg18A2Mk2IXvQF",
+   "name": "Homegrown",
+   "artist": "Rymden, Bugge Wesseltoft, Magnus \u00d6str\u00f6m, Dan Berglund",
+   "artists": [
+    "Rymden",
+    "Bugge Wesseltoft",
+    "Magnus \u00d6str\u00f6m",
+    "Dan Berglund"
+   ],
+   "album": "Reflections and Odysseys",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27342a1c06bbc59c74facff6006",
+   "release_date": "2019-02-08",
+   "duration_ms": 231932,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5sj3flowpg18A2Mk2IXvQF"
+  },
+  {
+   "uri": "spotify:track:25ammtzNW0wHUTNIGlITs2",
+   "name": "Part III - Self determined",
+   "artist": "Courtney Swain, Haralabos [Harry] Stafylakis, ShoutHouse, Gavin Wallace-Ailsworth",
+   "artists": [
+    "Courtney Swain",
+    "Haralabos [Harry] Stafylakis",
+    "ShoutHouse",
+    "Gavin Wallace-Ailsworth"
+   ],
+   "album": "dontwaitforme",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2730720f0f0c49e37b195dbd10f",
+   "release_date": "2026-10-02",
+   "duration_ms": 161532,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/25ammtzNW0wHUTNIGlITs2"
+  },
+  {
+   "uri": "spotify:track:3eUXNc9UtQeTSMymNcAeWF",
+   "name": "The Pier",
+   "artist": "Hannah Wicklund",
+   "artists": [
+    "Hannah Wicklund"
+   ],
+   "album": "The Pier",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2730d8c150d3fa6c43a9f5741b0",
+   "release_date": "2026-10-26",
+   "duration_ms": 235000,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3eUXNc9UtQeTSMymNcAeWF"
+  },
+  {
+   "uri": "spotify:track:0JwAn6G5cV7HEPa3XVow3b",
+   "name": "The Traveller (Into The Light)",
+   "artist": "Asia",
+   "artists": [
+    "Asia"
+   ],
+   "album": "The Traveller (Into The Light)",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273aaa9f39be3500ba6a1ee3daa",
+   "release_date": "2026-07-06",
+   "duration_ms": 285760,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/0JwAn6G5cV7HEPa3XVow3b"
+  },
+  {
+   "uri": "spotify:track:1oZvvVAYF9RRzlVTD2W8eX",
+   "name": "Overture",
+   "artist": "Hidden Orchestra",
+   "artists": [
+    "Hidden Orchestra"
+   ],
+   "album": "Archipelago",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b273a6ae04a3515d93aa4958d90e",
+   "release_date": "2012-10-01",
+   "duration_ms": 377386,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1oZvvVAYF9RRzlVTD2W8eX"
+  },
+  {
+   "uri": "spotify:track:3yKoydCM24PTBcOh0ACp6z",
+   "name": "Shapeshifter",
+   "artist": "Leng Seong",
+   "artists": [
+    "Leng Seong"
+   ],
+   "album": "Gweilo",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2730a21a7a71332cedf7bf37651",
+   "release_date": "2026-10-30",
+   "duration_ms": 133246,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3yKoydCM24PTBcOh0ACp6z"
+  },
+  {
+   "uri": "spotify:track:1xTDua5m0N1eyOw4i2nbBy",
+   "name": "Soul Gazing",
+   "artist": "Sidus",
+   "artists": [
+    "Sidus"
+   ],
+   "album": "Lotus",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27394b4d1089eee5444c1a0024a",
+   "release_date": "2026-10-16",
+   "duration_ms": 338066,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/1xTDua5m0N1eyOw4i2nbBy"
+  },
+  {
+   "uri": "spotify:track:5VXs7VjhKyExWRE9pAFagq",
+   "name": "Khmer",
+   "artist": "Nils Petter Molv\u00e6r",
+   "artists": [
+    "Nils Petter Molv\u00e6r"
+   ],
+   "album": "Khmer",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2738338c53d383d897a5cd28d7d",
+   "release_date": "1998",
+   "duration_ms": 299426,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/5VXs7VjhKyExWRE9pAFagq"
+  },
+  {
+   "uri": "spotify:track:6FhKzZi6XsxZGmURSI81H4",
+   "name": "The Rougaroux",
+   "artist": "Beaux Gris Gris & The Apocalypse",
+   "artists": [
+    "Beaux Gris Gris & The Apocalypse"
+   ],
+   "album": "The Rougaroux",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2730288f5e68e679170554c84bf",
+   "release_date": "2026-10-30",
+   "duration_ms": 208060,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/6FhKzZi6XsxZGmURSI81H4"
+  },
+  {
+   "uri": "spotify:track:4g2WY4dGVkbr1lsvWaI3bK",
+   "name": "Nadine",
+   "artist": "His Lordship",
+   "artists": [
+    "His Lordship"
+   ],
+   "album": "Nadine",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2730066adc4f1c809bb1db2137f",
+   "release_date": "2026-10-30",
+   "duration_ms": 126933,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4g2WY4dGVkbr1lsvWaI3bK"
+  },
+  {
+   "uri": "spotify:track:3ev1RxPrbRn0lRT8XU4RHl",
+   "name": "Tomorrow Birds Will Sing",
+   "artist": "The Black Noodle Project",
+   "artists": [
+    "The Black Noodle Project"
+   ],
+   "album": "Play Again",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b2738443ef97a96bea295279a2ca",
+   "release_date": "2006-01-01",
+   "duration_ms": 408373,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/3ev1RxPrbRn0lRT8XU4RHl"
+  },
+  {
+   "uri": "spotify:track:4Yb8otlM6n89NRvKpj3OTd",
+   "name": "Off It",
+   "artist": "The Chats",
+   "artists": [
+    "The Chats"
+   ],
+   "album": "Off It",
+   "album_art": "https://i.scdn.co/image/ab67616d0000b27341db2d21a9c85abc676663f1",
+   "release_date": "2026-10-27",
+   "duration_ms": 139374,
+   "popularity": null,
+   "url": "https://open.spotify.com/track/4Yb8otlM6n89NRvKpj3OTd"
+  }
+ ],
+ "images": [
+  {
+   "url": "https://i.scdn.co/image/ab67616d0000b273960fbc74bdb5923cee56ba83",
+   "width": 640,
+   "height": 640
+  },
+  {
+   "url": "https://i.scdn.co/image/ab67616d00001e02960fbc74bdb5923cee56ba83",
+   "width": 300,
+   "height": 300
+  },
+  {
+   "url": "https://i.scdn.co/image/ab67616d00004851960fbc74bdb5923cee56ba83",
+   "width": 64,
+   "height": 64
+  }
+ ]
+}

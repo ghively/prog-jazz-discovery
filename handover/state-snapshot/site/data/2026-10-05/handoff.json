@@ -1,0 +1,68 @@
+{
+ "schema": "prog-discovery/handoff/v1",
+ "date": "2026-10-05",
+ "week": 9,
+ "playlist_id": "1G2rbBVhpMg1Vev6GIjMyI",
+ "playlist_url": "https://open.spotify.com/playlist/1G2rbBVhpMg1Vev6GIjMyI",
+ "track_count": 37,
+ "scene": "RIO",
+ "scene_mode": "lineage",
+ "lane_counts": {
+  "scene": 7,
+  "core-prog": 11,
+  "fringe": 15,
+  "wildcard": 2,
+  "jazz-fusion": 2
+ },
+ "source_counts": {
+  "PRJ": 15,
+  "Wikipedia": 5,
+  "TOTW": 5,
+  "TPM": 3,
+  "Subway": 1,
+  "ProgReport": 1,
+  "ACL": 3,
+  "JazzWord": 1,
+  "postrock": 3
+ },
+ "tag_counts": {
+  "zeuhl": 2,
+  "avant-prog": 3,
+  "chamber-rock": 3,
+  "art-rock": 3,
+  "prog-rock": 2,
+  "cinematic-prog": 1,
+  "prog-metal": 3,
+  "post-metal": 3,
+  "psych-prog": 1,
+  "post-rock": 2,
+  "ambient": 1,
+  "math-rock": 2,
+  "heavy-psych": 1,
+  "post-prog": 1,
+  "heavy-prog": 1,
+  "cinematic-metal": 1,
+  "crossover-prog": 2,
+  "dark-ambient": 1,
+  "experimental": 1,
+  "lyric-jazz": 1,
+  "dub": 1,
+  "hard-rock": 1
+ },
+ "effective_preferences": {
+  "source": "user-entered preferences.json — never Spotify listening history",
+  "include": [],
+  "exclude": [],
+  "boost": [],
+  "counts": {
+   "include": 0,
+   "exclude": 0,
+   "boost": 0
+  }
+ },
+ "site_url": "https://music.hively.dev/2026-10-05/",
+ "qa": {
+  "exit": 0,
+  "ran_at": "2026-10-05T23:24:45+00:00"
+ }
+}

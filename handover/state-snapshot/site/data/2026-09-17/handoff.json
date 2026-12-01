@@ -1,0 +1,75 @@
+{
+ "schema": "prog-discovery/handoff/v1",
+ "date": "2026-09-17",
+ "week": 6,
+ "playlist_id": "1dJL6HghK6Tq8fGZa5ZOno",
+ "playlist_url": "https://open.spotify.com/playlist/1dJL6HghK6Tq8fGZa5ZOno",
+ "track_count": 34,
+ "scene": "Middle East",
+ "scene_mode": "living",
+ "lane_counts": {
+  "core-prog": 6,
+  "jazz-fusion": 11,
+  "wildcard": 2,
+  "archive": 2,
+  "scene": 4,
+  "fringe": 9
+ },
+ "source_counts": {
+  "ProgRockJournal": 7,
+  "ArcticDrones": 3,
+  "Progspace": 2,
+  "Jazzwise": 8,
+  "TheProgReport": 1,
+  "JazzTimes": 1,
+  "AllAboutJazz": 4,
+  "EARMILK": 3,
+  "Bandcamp": 4,
+  "postrock": 1
+ },
+ "tag_counts": {
+  "prog-metal": 2,
+  "avant-prog": 1,
+  "stoner-rock": 1,
+  "horror-prog": 1,
+  "classic-prog": 2,
+  "archival-prog": 1,
+  "stoner-prog": 1,
+  "israeli-jazz": 4,
+  "spiritual-jazz": 1,
+  "prog-jazz": 1,
+  "arabic-jazz": 2,
+  "piano-trio": 1,
+  "modern-jazz": 2,
+  "modal-jazz": 1,
+  "large-ensemble": 1,
+  "israeli-freejazz": 1,
+  "post-punk": 1,
+  "post-rock": 1,
+  "kraut-psych": 1,
+  "idm-postrock": 1,
+  "world-fusion": 1,
+  "jazz-drums": 1,
+  "flamenco-fusion": 1,
+  "electronic": 1,
+  "shoegaze": 1,
+  "ambient-pop": 1,
+  "modern-composition": 1
+ },
+ "effective_preferences": {
+  "source": "user-entered preferences.json \u2014 never Spotify listening history",
+  "include": [],
+  "exclude": [],
+  "boost": [],
+  "counts": {
+   "include": 0,
+   "exclude": 0,
+   "boost": 0
+  }
+ },
+ "site_url": "https://music.hively.dev/2026-09-17/",
+ "qa": {
+  "exit": 0,
+  "ran_at": "2026-09-17T09:39:26+00:00"
+ }
+}

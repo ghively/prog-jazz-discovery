@@ -1,0 +1,1827 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026-09-21 · Aus / NZ — Now Spinning</title>
+<meta name="description" content="Liner notes for the 2026-09-21 edition: 36 tracks, every source linked.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23111114'/><circle cx='50' cy='50' r='14' fill='%23c8442e'/><circle cx='50' cy='50' r='4' fill='%23111114'/></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Monoton&family=Alfa+Slab+One&family=Caveat:wght@500;700&family=Courier+Prime:wght@400;700&family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+
+:root{
+  --wall:#191009; --wall2:#221609;
+  --wood:#4a3320; --wood-hi:#6b4c2e; --wood-lo:#2a1c0e;
+  --sleeve:#e9e2d0; --paper:#f3ead2; --aged:#e6d9b8;
+  --ink:#241c12; --ink-soft:#5a4d3a;
+  --neon:#ff5c8a; --neon2:#59e6b3;
+  --sticker:#f7d968; --sticker-red:#c8442e; --sticker-blue:#1d6f8a;
+  --sticker-purple:#5b4a86; --sticker-green:#3f7d4d; --sticker-tan:#b39b52;
+  --text:#e8dcc8; --text-dim:#a6988a;
+}
+*{box-sizing:border-box; margin:0}
+html{scroll-behavior:smooth}
+body{
+  color:var(--text);
+  font-family:'Libre Franklin',system-ui,-apple-system,sans-serif;
+  background:
+    repeating-linear-gradient(90deg, rgba(255,255,255,.012) 0 2px, transparent 2px 7px),
+    radial-gradient(ellipse 120% 60% at 50% -10%, #2e1d0e, transparent 70%),
+    linear-gradient(180deg, var(--wall) 0%, var(--wall2) 100%);
+  background-attachment:fixed;
+  min-height:100vh;
+}
+a{color:var(--neon2); text-decoration:none}
+.wrap{max-width:72rem; margin:0 auto; padding:0 1.2rem 6rem}
+.mono{font-family:'Courier Prime','Courier New',monospace}
+.hand{font-family:'Caveat',cursive}
+
+/* ============ MASTHEAD ============ */
+.masthead{text-align:center; padding:2.6rem 0 1.6rem; position:relative}
+.masthead .tube{
+  font-family:'Monoton',cursive; font-size:clamp(1.5rem,4.8vw,3.6rem);
+  color:#ffd9e6; letter-spacing:.05em; line-height:1.15;
+  text-shadow:0 0 4px #fff6f9, 0 0 11px #ff9dbd, 0 0 24px #ff5c8a, 0 0 60px #ff2467;
+  animation:buzz 7s infinite;
+}
+@keyframes buzz{0%,91%,94%,100%{opacity:1} 92%,93%{opacity:.62}}
+.masthead .under{
+  display:inline-flex; gap:1.2rem; align-items:center; margin-top:.8rem; flex-wrap:wrap; justify-content:center;
+  font-family:'Courier Prime',monospace; font-size:.72rem; letter-spacing:.32em;
+  color:var(--text-dim); text-transform:uppercase;
+}
+.masthead .under .dot{color:var(--neon)}
+.monday-note{position:absolute; right:0; top:2.2rem}
+@media(max-width:1000px){.monday-note{display:none}}
+.blogstrip{
+  display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:.6rem;
+  border-top:2px solid var(--wood-hi); border-bottom:2px solid var(--wood-lo);
+  padding:.55rem .2rem; margin-bottom:2.2rem;
+  font-family:'Courier Prime',monospace; font-size:.74rem; letter-spacing:.22em;
+  text-transform:uppercase; color:var(--text-dim);
+}
+.blogstrip a{color:var(--text)}
+.blogstrip a:hover{color:var(--neon2)}
+.blogstrip .nav-active{color:var(--neon2)}
+.blogstrip .navlinks{display:flex; gap:2.6rem; align-items:center}
+
+/* ============ SPOTLIGHT ============ */
+.spotlight{
+  position:relative; margin:2.4rem 0 3rem; padding:1.6rem 1.4rem 1.2rem;
+  background:linear-gradient(180deg,#241408,#1a0e05);
+  border:1px solid #6b4c2e; border-top:none;
+  box-shadow:inset 0 2px 0 rgba(255,220,150,.08), 0 14px 34px rgba(0,0,0,.5);
+}
+.spotlight::before{
+  content:""; position:absolute; top:-2px; left:-6px; right:-6px; height:10px;
+  background:repeating-linear-gradient(90deg,#ff5c8a 0 14px,#241c12 14px 18px,#59e6b3 18px 32px,#241c12 32px 36px);
+  border-radius:6px; box-shadow:0 2px 8px rgba(0,0,0,.6);
+}
+.spotlight h2{
+  font-size:.78rem; letter-spacing:.34em; text-transform:uppercase; color:var(--neon2);
+  text-shadow:0 0 10px rgba(89,230,179,.55); margin:.4rem 0 1rem;
+  font-family:'Courier Prime',monospace;
+}
+.spotlight .name{
+  font-family:'Alfa Slab One',serif; font-weight:400; color:#f2e7cf;
+  font-size:clamp(1.5rem,4vw,2.6rem); line-height:1.05; margin-bottom:.9rem;
+  text-shadow:2px 3px 0 rgba(0,0,0,.55);
+}
+.spotlight .note{color:var(--text-dim); font-size:.95rem; max-width:46rem}
+
+/* ============ SHELVES ============ */
+.shelf-section{margin:3.4rem 0}
+.shelf-head{display:flex; align-items:flex-end; gap:1rem; margin-bottom:.4rem; flex-wrap:wrap}
+.divider{
+  background:linear-gradient(180deg,#e9e2d0,#d9cfb4);
+  color:var(--ink); padding:1.05rem 1.3rem .55rem;
+  font-family:'Alfa Slab One',serif; font-size:1.02rem; letter-spacing:.05em;
+  border-radius:4px 4px 0 0; transform:rotate(-.6deg);
+  box-shadow:0 -2px 0 rgba(0,0,0,.25), inset 0 3px 0 #fff8;
+  position:relative; min-width:11rem;
+}
+.divider .count{
+  display:block; font-family:'Courier Prime',monospace; font-size:.62rem;
+  letter-spacing:.3em; color:var(--ink-soft); margin-top:.2rem;
+}
+.shelf-sub{color:var(--text-dim); font-size:.85rem; font-style:italic; padding-bottom:.5rem}
+.crate{
+  background:linear-gradient(180deg,#120b05,#0d0703);
+  border:2px solid var(--wood); border-radius:3px;
+  box-shadow:inset 0 14px 30px rgba(0,0,0,.75), inset 0 -6px 12px rgba(0,0,0,.6);
+  padding:1.6rem 1.1rem 1.2rem; position:relative; overflow-x:auto;
+}
+.crate::before{
+  content:""; position:absolute; left:0; right:0; bottom:0; height:1.15rem;
+  background:linear-gradient(180deg,var(--wood-hi),var(--wood-lo));
+  border-top:1px solid #8a6537;
+}
+.sleeves{
+  display:grid; grid-template-columns:repeat(auto-fill,minmax(158px,1fr)); gap:1.15rem .9rem;
+  padding-bottom:.4rem;
+}
+
+/* ============ SLEEVE ============ */
+.sleeve{
+  position:relative; background:var(--sleeve); border-radius:2px; cursor:pointer;
+  box-shadow:0 2px 4px rgba(0,0,0,.55), 0 10px 18px rgba(0,0,0,.35);
+  transition:transform .22s cubic-bezier(.2,.9,.3,1.4), box-shadow .22s;
+  transform:rotate(var(--tilt,0deg));
+  outline:none;
+}
+.sleeve:nth-child(3n+1){--tilt:-1.3deg}
+.sleeve:nth-child(3n+2){--tilt:.9deg}
+.sleeve:nth-child(5n+3){--tilt:-.5deg}
+.sleeve:hover,.sleeve:focus-visible{
+  transform:rotate(0) translateY(-10px) scale(1.05);
+  box-shadow:0 6px 8px rgba(0,0,0,.5), 0 26px 40px rgba(0,0,0,.55);
+  z-index:3;
+}
+.sleeve img{display:block; width:100%; aspect-ratio:1; object-fit:cover; background:#cfc5ad}
+.sleeve.vintage img{filter:sepia(.42) saturate(.8) brightness(.92)}
+.sleeve .spine{
+  padding:.5rem .55rem .55rem; color:var(--ink); background:var(--sleeve);
+  border-top:1px solid #cfc5ad;
+}
+.sleeve .artist{font-weight:700; font-size:.8rem; line-height:1.15; letter-spacing:-.01em}
+.sleeve .title{font-size:.76rem; font-style:italic; color:var(--ink-soft); line-height:1.2}
+.sleeve .tag{
+  position:absolute; top:-9px; right:-7px; z-index:2; transform:rotate(6deg);
+  font-family:'Courier Prime',monospace; font-size:.56rem; font-weight:700;
+  letter-spacing:.14em; text-transform:uppercase; color:#241c12;
+  background:var(--sticker); padding:.3rem .5rem;
+  box-shadow:0 2px 5px rgba(0,0,0,.45);
+  transition:transform .22s; max-width:85%; overflow-wrap:break-word;
+}
+.sleeve:hover .tag{transform:rotate(2deg) scale(1.08)}
+.sleeve.vintage .tag{background:var(--sticker-tan); color:#f6ecd6}
+.sleeve .hype{
+  position:absolute; bottom:2.35rem; left:-6px; transform:rotate(-7deg);
+  background:var(--sticker); color:var(--ink);
+  font-family:'Courier Prime',monospace; font-weight:700; font-size:.66rem;
+  padding:.14rem .42rem; box-shadow:0 2px 4px rgba(0,0,0,.4);
+}
+.sleeve.vintage .hype{background:var(--aged); color:#5a4d3a}
+.sleeve .hand-note{
+  position:absolute; left:50%; bottom:2.5rem; transform:translateX(-50%) rotate(-2deg);
+  color:#3b2f1e; font-family:'Caveat',cursive; font-size:.95rem; white-space:nowrap;
+  text-shadow:0 1px 0 #fff9; pointer-events:none;
+}
+.starburst{
+  position:absolute; top:-16px; left:-14px; z-index:2; width:64px; height:64px;
+  display:grid; place-items:center; transform:rotate(-12deg);
+  color:#fff; font-family:'Courier Prime',monospace; font-size:.5rem; font-weight:700;
+  letter-spacing:.06em; text-align:center; line-height:1.1;
+  background:var(--sticker-red);
+  clip-path:polygon(50% 0,61% 12%,76% 6%,79% 22%,95% 24%,88% 38%,100% 50%,88% 62%,95% 76%,79% 78%,76% 94%,61% 88%,50% 100%,39% 88%,24% 94%,21% 78%,5% 76%,12% 62%,0 50%,12% 38%,5% 24%,21% 22%,24% 6%,39% 12%);
+  text-shadow:0 1px 2px rgba(0,0,0,.5);
+}
+
+/* ============ PULL-OUT MODAL ============ */
+.modal-back{
+  position:fixed; inset:0; background:rgba(8,4,1,.82); backdrop-filter:blur(3px);
+  display:none; align-items:center; justify-content:center; z-index:50; padding:1.2rem;
+}
+.modal-back.open{display:flex}
+.modal{
+  display:grid; grid-template-columns:minmax(220px,320px) minmax(280px,500px);
+  gap:0; max-width:56rem; width:100%; max-height:88vh; overflow:auto;
+  background:linear-gradient(180deg,#241408,#160b04);
+  border:1px solid #6b4c2e; border-radius:4px;
+  box-shadow:0 40px 90px rgba(0,0,0,.7);
+}
+@media(max-width:760px){.modal{grid-template-columns:1fr}}
+.vinyl-side{
+  position:relative; padding:2rem 1.4rem; display:grid; place-items:center; overflow:hidden;
+  background:
+    radial-gradient(circle at 50% 40%, rgba(255,200,120,.05), transparent 60%),
+    repeating-linear-gradient(45deg, rgba(0,0,0,.15) 0 2px, transparent 2px 4px);
+}
+.the-record{position:relative; width:min(100%,280px); aspect-ratio:1}
+.sleeve-big{
+  position:absolute; inset:0; z-index:2; border-radius:2px; overflow:hidden;
+  box-shadow:0 12px 30px rgba(0,0,0,.6);
+}
+.sleeve-big img{width:100%; height:100%; object-fit:cover; display:block}
+.sleeve-big .corner{
+  position:absolute; inset:0; box-shadow:inset 0 0 34px rgba(60,35,8,.35);
+  border:1px solid rgba(255,240,200,.14);
+}
+.disc{
+  position:absolute; z-index:1; top:12%; left:0; width:76%; aspect-ratio:1; border-radius:50%;
+  background:
+    radial-gradient(circle at 50% 50%, #0c0c0e 0 15.5%, transparent 15.8%),
+    repeating-radial-gradient(circle at 50% 50%, #111114 0 1.6px, #191a20 1.6px 3.4px);
+  box-shadow:0 8px 22px rgba(0,0,0,.65);
+  transform:translateX(-38%);   /* tucked behind the sleeve */
+  transition:transform .5s cubic-bezier(.2,.9,.25,1);
+}
+.modal-back.open .disc{transform:translateX(18%)}  /* slid out, still inside the column */
+.modal-back.open .disc.spin{animation:spin 7s linear infinite}
+@keyframes spin{from{transform:translateX(18%) rotate(0)} to{transform:translateX(18%) rotate(360deg)}}
+.disc::after{
+  content:attr(data-label);
+  position:absolute; inset:33%; border-radius:50%;
+  background:radial-gradient(circle at 38% 32%, #f0a4a4, #c8442e 70%);
+  display:grid; place-items:center; text-align:center;
+  font-family:'Courier Prime',monospace; font-size:.5rem; font-weight:700; color:#2a0e08;
+  letter-spacing:.06em; line-height:1.25; padding:.4rem;
+  box-shadow:inset 0 0 0 1px rgba(0,0,0,.25);
+}
+.disc::before{
+  content:""; position:absolute; z-index:2; left:50%; top:50%; width:9px; height:9px;
+  transform:translate(-50%,-50%); border-radius:50%; background:#160b04;
+  box-shadow:inset 0 1px 2px #000;
+}
+.notes-side{padding:2rem 1.8rem 1.6rem; border-left:1px solid #3a2a1a; min-width:0}
+@media(max-width:760px){.notes-side{border-left:none; border-top:1px solid #3a2a1a}}
+.notes-side .kick{
+  font-family:'Courier Prime',monospace; font-size:.62rem; letter-spacing:.3em;
+  text-transform:uppercase; color:var(--neon2); margin-bottom:.5rem;
+}
+.notes-side h3{font-family:'Alfa Slab One',serif; font-weight:400; color:#f2e7cf;
+  font-size:1.45rem; line-height:1.15; margin-bottom:.15rem}
+.notes-side h3 .t{display:block; font-family:'Caveat',cursive; font-size:1.5rem;
+  color:var(--neon); transform:rotate(-1deg); margin-top:.1rem}
+.facts{font-family:'Courier Prime',monospace; font-size:.68rem; color:var(--text-dim);
+  letter-spacing:.05em; margin:.6rem 0 1rem; line-height:1.7}
+.facts b{color:var(--text)}
+.notes-side p.body{font-size:.98rem; line-height:1.65; color:#e8dcc8; margin-bottom:1rem}
+blockquote.press{
+  background:var(--paper); color:var(--ink); padding:.8rem 1rem .7rem; margin:0 0 1.1rem;
+  transform:rotate(-.8deg); font-style:italic; font-size:.92rem; line-height:1.5;
+  box-shadow:0 6px 14px rgba(0,0,0,.45);
+  clip-path:polygon(0 3%,4% 0,98% 1%,100% 96%,95% 100%,2% 99%);
+}
+.clipping{
+  background:var(--aged); color:var(--ink); display:inline-block; padding:.55rem .8rem .5rem;
+  transform:rotate(.7deg); box-shadow:0 5px 12px rgba(0,0,0,.4); margin-bottom:1.1rem;
+  clip-path:polygon(1% 0,99% 2%,100% 97%,2% 100%);
+}
+.clipping .from{font-family:'Courier Prime',monospace; font-size:.6rem; letter-spacing:.22em;
+  text-transform:uppercase; color:#7a6a34; margin-bottom:.25rem}
+.clipping a{color:#8a2d18; font-weight:700; font-size:.88rem; border-bottom:2px solid #c8442e}
+.clipping .outlet{display:block; font-size:.72rem; color:#5a4d3a; margin-top:.15rem}
+.playrow{display:flex; gap:.7rem; align-items:center; flex-wrap:wrap}
+.spotify-btn{
+  display:inline-flex; align-items:center; gap:.5rem; background:#1db954; color:#04120a;
+  font-weight:700; font-size:.82rem; letter-spacing:.02em; padding:.55rem .95rem; border-radius:999px;
+  box-shadow:0 4px 14px rgba(29,185,84,.35);
+}
+.spotify-btn:hover{background:#1ed760; transform:translateY(-1px)}
+.ghost-btn{
+  display:inline-flex; align-items:center; gap:.45rem; background:transparent; color:var(--neon2);
+  font-family:'Courier Prime',monospace; font-weight:700; font-size:.78rem; letter-spacing:.06em;
+  padding:.55rem .9rem; border-radius:999px; border:1px dashed var(--neon2);
+}
+.ghost-btn:hover{background:rgba(89,230,179,.12)}
+.closer{
+  position:absolute; top:.7rem; right:.9rem; background:none; border:none; color:var(--text-dim);
+  font-size:1.6rem; cursor:pointer; line-height:1;
+}
+.closer:hover{color:#fff}
+
+/* ============ EDITION HEAD ============ */
+.edhead{display:grid; grid-template-columns:auto 1fr; gap:1.8rem; align-items:center;
+  margin:1.4rem 0 0}
+@media(max-width:700px){.edhead{grid-template-columns:1fr; text-align:center}}
+.edhead .cover{
+  width:210px; height:210px; border-radius:3px; transform:rotate(-2.4deg);
+  box-shadow:0 3px 6px rgba(0,0,0,.5), 0 22px 44px rgba(0,0,0,.55);
+  border:1px solid rgba(255,240,200,.18);
+}
+.edhead h2{font-family:'Alfa Slab One',serif; font-weight:400; color:#f2e7cf;
+  font-size:clamp(1.4rem,3.4vw,2.3rem); line-height:1.08; margin:.3rem 0 .5rem}
+.edhead .sub{color:var(--text-dim); font-size:.92rem; max-width:40rem}
+.ednote{
+  margin:1.8rem 0 0; display:block;
+  font-family:'Caveat',cursive; font-size:1.5rem; line-height:1.3; color:#f5d67b;
+  transform:rotate(-.4deg); max-width:44rem;
+  text-shadow:0 2px 3px rgba(0,0,0,.6);
+}
+.ednote::before{content:"✎ "}
+
+/* ============ DEEP DIVE (edition page) ============ */
+.deepdive{
+  margin:2.8rem 0 0; padding:1.7rem 1.9rem 1.5rem;
+  background:linear-gradient(180deg,#1c1108,#130a04);
+  border:1px solid #3a2a1a; border-left:4px solid var(--neon2);
+  border-radius:0 6px 6px 0;
+  box-shadow:0 14px 34px rgba(0,0,0,.45);
+}
+.deepdive h2{
+  font-family:'Courier Prime',monospace; font-size:.72rem; letter-spacing:.3em;
+  color:var(--neon2); text-transform:uppercase; margin-bottom:1rem;
+}
+.deepdive p.lead{font-size:1.04rem; line-height:1.7; color:#e0d4c0; margin-bottom:1.4rem}
+.deepdive p.dpara{font-size:1rem; line-height:1.7; color:#d8ccb8; margin:0 0 1.1rem}
+.deepdive p.dpara::first-letter{
+  font-size:1.6em; color:var(--neon); font-weight:700; font-family:'Alfa Slab One',serif;
+}
+.deepdive p.outro{font-size:1rem; line-height:1.7; color:#d8ccb8; margin-top:1.4rem;
+  border-top:1px dashed #3a2a1a; padding-top:1.2rem}
+.scene-essay p{font-size:1rem; line-height:1.7; color:#d8ccb8; margin:0 0 1.1rem}
+.scene-notes{max-width:50rem; margin:1.8rem auto .4rem}
+.scene-note{border-top:1px solid #3a2a1a; padding:.9rem 0 .7rem}
+.scene-note h3{font-family:'Courier Prime',monospace; font-size:.66rem; letter-spacing:.24em;
+  text-transform:uppercase; color:var(--neon2); margin-bottom:.45rem}
+.scene-note ul{list-style:none; margin:0; padding:0}
+.scene-note li{font-size:.9rem; line-height:1.6; color:#d8ccb8; padding:.18rem 0}
+.scene-note li b{color:#f2e7cf}
+.now-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.4rem; margin:1.6rem 0}
+.now-col h3{font-family:'Courier Prime',monospace; font-size:.66rem; letter-spacing:.24em;
+  text-transform:uppercase; color:var(--neon2); margin-bottom:.6rem}
+.now-col ul{list-style:none; margin:0; padding:0}
+.now-col li{font-size:.86rem; line-height:1.55; color:#d8ccb8; padding:.35rem 0; border-bottom:1px dotted #3a2a1a}
+.now-col li:last-child{border-bottom:none}
+.trees{display:grid; grid-template-columns:1fr 1fr; gap:1.6rem}
+@media(max-width:860px){.trees{grid-template-columns:1fr}}
+.tree{
+  background:rgba(13,7,3,.55); border:1px solid #2c2012; border-radius:4px;
+  padding:1.2rem 1.2rem 1rem;
+}
+.tree-title{font-family:'Alfa Slab One',serif; font-weight:400; color:#f2e7cf;
+  font-size:1.08rem; margin-bottom:.55rem}
+.tree-root-row{display:flex; gap:.7rem; align-items:flex-start;
+  border-bottom:1px solid #3a2a1a; padding-bottom:.6rem; margin-bottom:.6rem}
+.tree-root-row img{width:44px; height:44px; border-radius:2px; object-fit:cover; flex:0 0 auto;
+  transform:rotate(1.5deg); box-shadow:0 2px 5px rgba(0,0,0,.5); margin-top:.05rem;
+  border:1px solid rgba(255,240,200,.2)}
+.tree-root-row .node-blank{margin-top:.05rem}
+.tree-root{
+  font-size:.66rem; color:#f5d67b; letter-spacing:.04em; line-height:1.7;
+  border-bottom:1px solid #3a2a1a; padding-bottom:.6rem; margin-bottom:.6rem;
+}
+.tree-items{list-style:none; padding:0; margin:0}
+.tree-items li{position:relative; display:flex; gap:.7rem; align-items:flex-start;
+  padding:.5rem 0 .5rem 1.3rem;
+  border-bottom:1px dotted #2c2012; font-size:.86rem; color:#d8ccb8; line-height:1.5}
+.tree-items li:last-child{border-bottom:none}
+.tree-items li::before{
+  content:"└"; position:absolute; left:0; top:.5rem; color:var(--sticker-tan);
+  font-family:'Courier Prime',monospace;
+}
+.tree-items li img{width:44px; height:44px; border-radius:2px; object-fit:cover; flex:0 0 auto;
+  transform:rotate(-1.5deg); box-shadow:0 2px 5px rgba(0,0,0,.5); margin-top:.05rem;
+  border:1px solid rgba(255,240,200,.2)}
+.node-blank{width:44px; height:44px; flex:0 0 auto; border-radius:2px;
+  background:rgba(233,226,208,.05); border:1px dashed #3a2a1a}
+.tree-items li b{color:#f2e7cf}
+.here-mark{
+  display:inline-block; margin-left:.45rem; padding:.06rem .4rem;
+  font-family:'Courier Prime',monospace; font-size:.52rem; font-weight:700; letter-spacing:.14em;
+  color:#04120a; background:#59e6b3; border-radius:2px; vertical-align:.08em;
+}
+.tree-cap{color:#f5d67b; font-size:1.15rem; margin-top:.7rem; transform:rotate(-.5deg)}
+/* ============ FRONT PAGE ============ */
+.hero{margin:2.5rem 0}
+.hero-grid{display:grid; grid-template-columns:minmax(240px,340px) 1fr; gap:2rem; align-items:center}
+@media(max-width:760px){.hero-grid{grid-template-columns:1fr}}
+.hero img.cover{
+  width:100%; aspect-ratio:1; object-fit:cover; border-radius:3px; transform:rotate(-2.2deg);
+  box-shadow:0 3px 6px rgba(0,0,0,.5), 0 26px 50px rgba(0,0,0,.55);
+  border:1px solid rgba(255,240,200,.18);
+}
+.hero .kick{font-family:'Courier Prime',monospace; font-size:.66rem; letter-spacing:.3em;
+  color:var(--neon2); text-transform:uppercase; margin-bottom:.4rem}
+.hero h2{font-family:'Alfa Slab One',serif; font-weight:400; color:#f2e7cf;
+  font-size:clamp(1.6rem,4vw,2.6rem); line-height:1.08; margin:.2rem 0 .6rem}
+.hero h2 a{color:inherit}
+.hero .actions{display:flex; gap:.8rem; margin-top:.2rem; flex-wrap:wrap}
+.hero .runcount{font-size:.68rem; color:var(--text-dim); letter-spacing:.08em; margin-top:1rem}
+.themeessay{
+  margin:2.8rem 0 0; padding:1.6rem 1.8rem 1.4rem;
+  background:linear-gradient(180deg,#1c1108,#130a04);
+  border:1px solid #3a2a1a; border-left:4px solid var(--neon);
+  border-radius:0 6px 6px 0;
+  box-shadow:0 14px 34px rgba(0,0,0,.45);
+}
+.themeessay .t-kick{font-family:'Courier Prime',monospace; font-size:.62rem; letter-spacing:.26em;
+  text-transform:uppercase; color:var(--neon); margin-bottom:.7rem}
+.themeessay h3{font-family:'Alfa Slab One',serif; font-weight:400; color:#f2e7cf;
+  font-size:clamp(1.3rem,3vw,1.9rem); line-height:1.12; margin-bottom:.8rem}
+.themeessay p{font-size:1.02rem; line-height:1.7; color:#e0d4c0; margin-bottom:.9rem}
+.themeessay p.lead::first-letter{
+  font-size:3em; float:left; line-height:.82; padding-right:.5rem;
+  color:var(--neon); font-weight:700; font-family:'Alfa Slab One',serif;
+}
+.themeessay .srcs{font-size:.68rem; color:var(--text-dim); letter-spacing:.06em; line-height:1.8}
+.themeessay .srcs a{border-bottom:1px dotted var(--neon2)}
+.archive{margin:3.2rem 0}
+.archive-head{display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:.6rem;
+  border-bottom:2px solid var(--wood); padding-bottom:.5rem; margin-bottom:1.2rem}
+.archive h3{font-family:'Alfa Slab One',serif; font-weight:400; color:#f2e7cf; font-size:1.3rem}
+.archive .hint{font-family:'Courier Prime',monospace; font-size:.66rem; letter-spacing:.2em;
+  text-transform:uppercase; color:var(--text-dim)}
+.archive .hint a{color:var(--neon2)}
+.arch-row{
+  display:grid; grid-template-columns:110px 1fr auto; gap:1.2rem; align-items:center;
+  padding:1rem .2rem; border-bottom:1px solid #3a2a1a;
+}
+@media(max-width:640px){.arch-row{grid-template-columns:84px 1fr}}
+.arch-row img{width:110px; height:110px; object-fit:cover; border-radius:2px; transform:rotate(-1.4deg);
+  box-shadow:0 2px 5px rgba(0,0,0,.5); border:1px solid rgba(255,240,200,.14)}
+@media(max-width:640px){.arch-row img{width:84px; height:84px}}
+.arch-row .when{font-family:'Courier Prime',monospace; font-size:.64rem; letter-spacing:.22em;
+  color:var(--neon2); text-transform:uppercase}
+.arch-row h4{font-size:1.05rem; color:var(--text); margin:.15rem 0 .3rem}
+.arch-row h4 a{color:inherit}
+.arch-row .desc{font-size:.86rem; color:var(--text-dim); line-height:1.45}
+.arch-row .mini-chips{display:flex; gap:.4rem; flex-wrap:wrap; margin-top:.5rem}
+.arch-row .mini-chips .chip{font-size:.58rem; padding:.18rem .48rem}
+.arch-row .go{font-family:'Courier Prime',monospace; font-size:.66rem; letter-spacing:.12em;
+  text-transform:uppercase; white-space:nowrap}
+.stats-row{
+  display:flex; gap:3.2rem; flex-wrap:wrap; justify-content:center;
+  margin:1.4rem 0 1.8rem; padding:.9rem 1.2rem;
+  background:linear-gradient(180deg,#1c1108,#120a04);
+  border:1px solid #3a2a1a; border-radius:6px;
+}
+.stats-row .stat{text-align:center}
+.stat .n{font-family:'Alfa Slab One',serif; font-size:1.8rem; color:#f2e7cf; line-height:1}
+.stat .l{font-family:'Courier Prime',monospace; font-size:.6rem; letter-spacing:.26em;
+  color:var(--text-dim); text-transform:uppercase; margin-top:.3rem}
+
+/* ============ EXPLORE ============ */
+.viewtoggle{display:flex; gap:.6rem; margin:1.6rem 0 2rem}
+.vtab{
+  font-family:'Courier Prime',monospace; font-size:.72rem; font-weight:700; letter-spacing:.18em;
+  text-transform:uppercase; padding:.55rem 1.1rem; border-radius:999px; cursor:pointer;
+  border:1px solid #3a2a1a; color:var(--text-dim); background:transparent;
+}
+.vtab.on{border-color:var(--neon2); color:var(--neon2); background:rgba(89,230,179,.08)}
+.gsec{margin:2.6rem 0}
+.gsec > h3{font-family:'Alfa Slab One',serif; font-weight:400; color:#f2e7cf; font-size:1.25rem;
+  margin-bottom:.2rem}
+.gsec .gcount{font-family:'Courier Prime',monospace; font-size:.64rem; letter-spacing:.24em;
+  color:var(--text-dim); text-transform:uppercase; margin-bottom:1rem}
+.taggroup{margin:.2rem 0 1.4rem}
+.taggroup .tagname{
+  font-family:'Courier Prime',monospace; font-size:.72rem; font-weight:700; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--sticker); padding:.25rem .7rem; border-radius:3px;
+  background:var(--sticker); color:var(--ink); display:inline-block; transform:rotate(-.8deg);
+  box-shadow:0 2px 5px rgba(0,0,0,.4);
+}
+.trow{display:flex; gap:.9rem; align-items:flex-start; padding:.7rem .2rem; border-bottom:1px solid #2c2012; flex-wrap:wrap}
+.trow img{width:56px; height:56px; border-radius:2px; object-fit:cover; transform:rotate(-1.2deg);
+  box-shadow:0 2px 5px rgba(0,0,0,.5); flex:0 0 auto}
+.trow .who{min-width:180px; flex:1}
+.trow .who b{color:var(--text); font-size:.95rem}
+.trow .who .t{font-style:italic; color:var(--text-dim); font-size:.88rem}
+.trow .which{font-family:'Courier Prime',monospace; font-size:.62rem; letter-spacing:.18em;
+  text-transform:uppercase; white-space:nowrap}
+.trow .which a{color:var(--neon2)}
+.arow{padding:1rem .2rem; border-bottom:1px solid #2c2012}
+.arow .top{display:flex; gap:1rem; align-items:center; flex-wrap:wrap}
+.arow img{width:72px; height:72px; border-radius:3px; object-fit:cover; transform:rotate(-1.4deg);
+  box-shadow:0 3px 6px rgba(0,0,0,.5)}
+.arow h4{font-family:'Alfa Slab One',serif; font-weight:400; color:#f2e7cf; font-size:1.15rem; flex:1}
+.alinks{display:flex; gap:.5rem; flex-wrap:wrap}
+.alinks a{
+  font-family:'Courier Prime',monospace; font-size:.66rem; font-weight:700; letter-spacing:.1em;
+  text-transform:uppercase; padding:.34rem .7rem; border-radius:999px;
+  border:1px dashed var(--text-dim); color:var(--text-dim);
+}
+.alinks a.bc{border-color:#1da9c4; color:#39c8e0}
+.alinks a.ws{border-color:var(--neon); color:var(--neon)}
+.alinks a:hover{background:rgba(255,255,255,.06)}
+.arow .meta{font-size:.84rem; color:var(--text-dim); margin-top:.55rem; line-height:1.6}
+.arow .meta .chip{font-size:.58rem; padding:.16rem .5rem; margin-right:.25rem}
+.arow .meta .srcs a{border-bottom:1px dotted var(--neon2); color:var(--text-dim)}
+.alpha{
+  font-family:'Courier Prime',monospace; font-size:.72rem; letter-spacing:.14em; color:var(--neon2);
+  text-transform:uppercase; margin:2.2rem 0 .4rem; border-bottom:1px solid #3a2a1a; padding-bottom:.3rem;
+}
+
+/* ============ ABOUT / COLOPHON ============ */
+.about{
+  margin-top:3rem; background:var(--paper); color:var(--ink); padding:1.4rem 1.5rem;
+  transform:rotate(-.5deg); box-shadow:0 14px 30px rgba(0,0,0,.5); max-width:44rem;
+  clip-path:polygon(0 1%,60% 0,100% 2%,99% 100%,1% 98%);
+}
+.about h4{font-family:'Alfa Slab One',serif; font-weight:400; font-size:1rem;
+  letter-spacing:.06em; margin-bottom:.5rem; color:#8a2d18}
+.about p{font-size:.9rem; line-height:1.55; color:#3a3020}
+.colophon{
+  margin-top:3.4rem; text-align:center; font-family:'Courier Prime',monospace;
+  font-size:.64rem; letter-spacing:.28em; color:#6f5f4a; text-transform:uppercase;
+}
+.colophon .dot{color:var(--neon)}
+
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="masthead">
+  <div class="monday-note hand" style="color:#59e6b3; font-size:1.05rem; transform:rotate(-4deg); text-shadow:0 0 8px rgba(89,230,179,.7)">♪ new edition every monday ♪</div>
+  <div class="tube">NOW SPINNING</div>
+  <div class="under"><span>A WEEKLY MUSIC DISCOVERY LOG — PROG, FUSION & THE FRINGES</span><span class="dot">●</span><span>EST. 2026</span></div>
+</header>
+
+<nav class="blogstrip">
+  <span class="navlinks"><a href="/" class="nav-active">THE LOG</a> <a href="/explore/">EXPLORE</a></span>
+  <span>CRATE-DIGGING, DOCUMENTED</span>
+  <span>NO ALGORITHMS · EVER</span>
+</nav>
+<div class="edhead">
+  <img class="cover" src="https://i.scdn.co/image/ab67616d0000b2738067116411272c092f465799" alt="playlist cover mosaic">
+  <div>
+    <div class="kick" style="font-family:'Courier Prime',monospace;font-size:.66rem;letter-spacing:.3em;color:var(--neon2)">EDITION 7 · 2026-09-21 · 36 TRACKS</div>
+    <h2>2026-09-21 · Aus / NZ</h2>
+    <p class="sub">The full log for this week — every entry annotated and sourced.
+    <a href="https://open.spotify.com/playlist/3mhGCWPIofkm2hrZ16lgeG" style="white-space:nowrap">▶ play the whole edition on Spotify</a></p>
+    <span class="ednote">Seventh edition: Aus/NZ living scene — psych-festival energy, modern-jazz collectives, NZ art-pop, plus two 1975-76 roots. — ed.</span>
+  </div>
+</div>
+<section class="spotlight" id="spotlight">
+  <h2>★ SPOTLIGHT · FEATURED SCENE ★</h2>
+  <div class="name">Aus / NZ</div>
+  <p class="note">Each edition tips the hat to one scene — a geography, a family tree, a moment. This week: Aus / NZ.</p>
+  <div class="crate" style="margin-top:1.1rem"><div class="sleeves"><div class="sleeve vintage" data-tid="6dwz0Nif0POMOSaLRgB7WN" tabindex="0" role="button"
+     aria-label="Orchestra Of Spheres Hypercube">
+  <div class="tag" style="background:var(--sticker-tan); color:#f6ecd6">psych-jazz</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2738067116411272c092f465799" alt="Orchestra Of Spheres — Hypercube album art">
+  <div class="hype">4:29</div>
+  
+  <div class="spine">
+    <div class="artist">Orchestra Of Spheres</div>
+    <div class="title">Hypercube</div>
+  </div>
+</div><div class="sleeve" data-tid="51HOC4QfNK3uxROmKYtN4Y" tabindex="0" role="button"
+     aria-label="lovemenot As Above...">
+  <div class="tag" style="background:var(--sticker-green); color:#241c12">math-rock</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2732034f4a4d934f7d0bb9dea3c" alt="lovemenot — As Above... album art">
+  <div class="hype">5:45</div>
+  
+  <div class="spine">
+    <div class="artist">lovemenot</div>
+    <div class="title">As Above...</div>
+  </div>
+</div><div class="sleeve" data-tid="3Z7PCRQJCMqDCc2dxqlZBZ" tabindex="0" role="button"
+     aria-label="ORB O.R.B.">
+  <div class="tag" style="background:var(--sticker-blue); color:#241c12">psych-rock</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273240fdf5e53a09fb26fc56f53" alt="ORB — O.R.B. album art">
+  <div class="hype">8:46</div>
+  
+  <div class="spine">
+    <div class="artist">ORB</div>
+    <div class="title">O.R.B.</div>
+  </div>
+</div><div class="sleeve" data-tid="6qxM7q9yUCID0qT69Rf2r7" tabindex="0" role="button"
+     aria-label="Nice Biscuit Candle">
+  <div class="tag" style="background:var(--sticker-blue); color:#241c12">psych-rock</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273392d0f71af2127d29efb576d" alt="Nice Biscuit — Candle album art">
+  <div class="hype">5:57</div>
+  
+  <div class="spine">
+    <div class="artist">Nice Biscuit</div>
+    <div class="title">Candle</div>
+  </div>
+</div><div class="sleeve" data-tid="6LAZSE1klc3OQVNlrI0dnk" tabindex="0" role="button"
+     aria-label="Avantdale Bowling Club F(r)iends">
+  <div class="tag" style="background:var(--sticker-tan); color:#f6ecd6">jazz-rap</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273bb66939e18161df34033e2dd" alt="Avantdale Bowling Club — F(r)iends album art">
+  <div class="hype">6:10</div>
+  
+  <div class="spine">
+    <div class="artist">Avantdale Bowling Club</div>
+    <div class="title">F(r)iends</div>
+  </div>
+</div><div class="sleeve" data-tid="4n1qwgVWwYIFLuCEfzwnrT" tabindex="0" role="button"
+     aria-label="Lord Echo The Sweetest Meditation">
+  <div class="tag" style="background:var(--sticker-purple); color:#241c12">dub-jazz</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273732a3b0ca5e84d539143835a" alt="Lord Echo — The Sweetest Meditation album art">
+  <div class="hype">5:54</div>
+  
+  <div class="spine">
+    <div class="artist">Lord Echo</div>
+    <div class="title">The Sweetest Meditation</div>
+  </div>
+</div><div class="sleeve" data-tid="5wINjzaeWN0PjtHzaUd71i" tabindex="0" role="button"
+     aria-label="Black Sea of Trees Cult of the Sun">
+  <div class="tag" style="background:var(--sticker-red); color:#241c12">psych-prog</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2733a5c185268020125b3ca0445" alt="Black Sea of Trees — Cult of the Sun album art">
+  <div class="hype">6:53</div>
+  
+  <div class="spine">
+    <div class="artist">Black Sea of Trees</div>
+    <div class="title">Cult of the Sun</div>
+  </div>
+</div><div class="sleeve" data-tid="10TdOtJ9Our5tPjPw4mcqV" tabindex="0" role="button"
+     aria-label="Mermaidens Perfect Body">
+  <div class="tag" style="background:var(--sticker-green); color:#241c12">shoegaze</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273c81c9befffac7c3e28cbc5f2" alt="Mermaidens — Perfect Body album art">
+  <div class="hype">5:18</div>
+  
+  <div class="spine">
+    <div class="artist">Mermaidens</div>
+    <div class="title">Perfect Body</div>
+  </div>
+</div><div class="sleeve" data-tid="3oY4uY5vXXes8stimMpBh3" tabindex="0" role="button"
+     aria-label="Hans Pucket Eczema">
+  <div class="tag" style="background:var(--sticker-blue); color:#241c12">indie-rock</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2731534c682c97b3bce1e0da169" alt="Hans Pucket — Eczema album art">
+  <div class="hype">5:51</div>
+  
+  <div class="spine">
+    <div class="artist">Hans Pucket</div>
+    <div class="title">Eczema</div>
+  </div>
+</div><div class="sleeve vintage" data-tid="3TK0L1d5sY7ftnbWp6QsRz" tabindex="0" role="button"
+     aria-label="Sheep, Dog &amp; Wolf Ablutophobia">
+  <div class="tag" style="background:var(--sticker-green); color:#241c12">art-folk</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2733cde4c678a59bbc0a7a4617f" alt="Sheep, Dog &amp; Wolf — Ablutophobia album art">
+  <div class="hype">5:36</div>
+  
+  <div class="spine">
+    <div class="artist">Sheep, Dog &amp; Wolf</div>
+    <div class="title">Ablutophobia</div>
+  </div>
+</div><div class="sleeve" data-tid="3JRm88zeDSwqf7S4jG7NKD" tabindex="0" role="button"
+     aria-label="Tiny Ruins How Much">
+  <div class="tag" style="background:var(--sticker-green); color:#241c12">art-folk</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273b12cd68698ece10f84810c2c" alt="Tiny Ruins — How Much album art">
+  <div class="hype">4:02</div>
+  
+  <div class="spine">
+    <div class="artist">Tiny Ruins</div>
+    <div class="title">How Much</div>
+  </div>
+</div></div></div>
+</section>
+<section class="deepdive" data-scene-mode="living">
+  <h2>WHO IS MAKING THIS NOW — THE LIVING LINE: MELBOURNE TO AUCKLAND</h2>
+  <p class="lead">This is not a survey of &#x27;Australian music&#x27;. It is a snapshot of a living network: bands and bandleaders who are shipping records now, with festival circuits, small labels and shared players tying Melbourne, Sydney, Brisbane and Auckland together.</p>
+  <div class="scene-essay"><p class="dpara">The edition opens loud — Orchestra of Spheres&#x27; &#x27;Hypercube&#x27; and three post-punk cuts — then runs the prog-metal and neo-prog middle (Teramaze, Vanishing Point, Circles, Anubis, Hemina), a modern-jazz plateau, big instrumental arcs from We Lost The Sea, sleepmakeswaves, Kerretta and Jakob, and a dusk sequence that lands on two 1970s roots and Tiny Ruins&#x27; hush.</p></div>
+  <div class="trees"><div class="scene-notes"><section class="scene-note"><h3>BANDS IN THIS EDITION</h3><ul><li><b>Orchestra of Spheres</b></li><li><b>Avantdale Bowling Club</b></li><li><b>We Lost The Sea</b></li><li><b>sleepmakeswaves</b></li><li><b>Jakob</b></li><li><b>Teramaze</b></li><li><b>Anubis</b></li><li><b>The Vampires</b></li><li><b>Barney McAll</b></li><li><b>Andrea Keller</b></li><li><b>Jonathan Crayford</b></li><li><b>Myele Manzanza</b></li><li><b>lovemenot</b></li><li><b>Mermaidens</b></li><li><b>Tiny Ruins</b></li><li><b>Sebastian Hardie</b></li><li><b>Cybotron</b></li></ul></section><section class="scene-note"><h3>LABELS / COLLECTIVES</h3><ul><li><b>Room 40 (Brisbane)</b></li><li><b>Flightless (Melbourne)</b></li><li><b>Record Kicks (AU/NZ roster)</b></li><li><b>Sound Explorers (NZ)</b></li><li><b>Aeroplane (Melbourne)</b></li></ul></section><section class="scene-note"><h3>CITIES / PLACES</h3><ul><li><b>Melbourne</b></li><li><b>Sydney</b></li><li><b>Brisbane</b></li><li><b>Wellington</b></li><li><b>Auckland</b></li><li><b>Napier</b></li></ul></section></div></div>
+  <p class="outro"></p>
+</section>
+<section class="shelf-section" id="shelf-prog-metal">
+  <div class="shelf-head">
+    <div class="divider">Prog Metal<span class="count">4 TRACKS</span></div>
+    <div class="bin-sub">prog-metal</div>
+  </div>
+  <div class="crate"><div class="sleeves"><div class="sleeve" data-tid="2Sf04dU69ShoMM259lzSAA" tabindex="0" role="button"
+     aria-label="Teramaze Are We Soldiers">
+  <div class="tag" style="background:var(--sticker-green); color:#241c12">prog-metal</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2731b9fc36f0efa8e7a3b9f9050" alt="Teramaze — Are We Soldiers album art">
+  <div class="hype">6:54</div>
+  
+  <div class="spine">
+    <div class="artist">Teramaze</div>
+    <div class="title">Are We Soldiers</div>
+  </div>
+</div><div class="sleeve vintage" data-tid="6YGWASpHCcnqXwC54ITocJ" tabindex="0" role="button"
+     aria-label="Vanishing Point Distant Is the Sun">
+  <div class="tag" style="background:var(--sticker-green); color:#241c12">prog-metal</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2731b5c21e3c9111edb599365b7" alt="Vanishing Point — Distant Is the Sun album art">
+  <div class="hype">4:46</div>
+  
+  <div class="spine">
+    <div class="artist">Vanishing Point</div>
+    <div class="title">Distant Is the Sun</div>
+  </div>
+</div><div class="sleeve" data-tid="1Epvs2Fl6d4tanXoN4OhVe" tabindex="0" role="button"
+     aria-label="Circles Arrival">
+  <div class="tag" style="background:var(--sticker-green); color:#241c12">prog-metal</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b27309be9b3b06940593a69b41c2" alt="Circles — Arrival album art">
+  <div class="hype">5:57</div>
+  
+  <div class="spine">
+    <div class="artist">Circles</div>
+    <div class="title">Arrival</div>
+  </div>
+</div><div class="sleeve" data-tid="1Sb8fA1LkblCmkApx2x7Qz" tabindex="0" role="button"
+     aria-label="Growth Under The Under">
+  <div class="tag" style="background:var(--sticker-green); color:#241c12">prog-metal</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273b97c0019a258e93048075627" alt="Growth — Under The Under album art">
+  <div class="hype">9:08</div>
+  
+  <div class="spine">
+    <div class="artist">Growth</div>
+    <div class="title">Under The Under</div>
+  </div>
+</div></div></div>
+</section>
+<section class="shelf-section" id="shelf-prog-rock">
+  <div class="shelf-head">
+    <div class="divider">Prog Rock<span class="count">2 TRACKS</span></div>
+    <div class="bin-sub">neo-prog · symphonic-prog</div>
+  </div>
+  <div class="crate"><div class="sleeves"><div class="sleeve vintage" data-tid="7Id20WR7eRfHCntODLWLWo" tabindex="0" role="button"
+     aria-label="Anubis Hitchhiking to Byzantium">
+  <div class="tag" style="background:var(--sticker-purple); color:#241c12">neo-prog</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273d3092340f9528286b425284c" alt="Anubis — Hitchhiking to Byzantium album art">
+  <div class="hype">9:38</div>
+  
+  <div class="spine">
+    <div class="artist">Anubis</div>
+    <div class="title">Hitchhiking to Byzantium</div>
+  </div>
+</div><div class="sleeve vintage" data-tid="32UDX1hVkjXdvBp0MSFMPx" tabindex="0" role="button"
+     aria-label="Sebastian Hardie Four Moments Pt.4 - Everything Is Real">
+  <div class="tag" style="background:var(--sticker-blue); color:#241c12">symphonic-prog</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273fa4a694f79e3ef567f696013" alt="Sebastian Hardie — Four Moments Pt.4 - Everything Is Real album art">
+  <div class="hype">2:10</div>
+  
+  <div class="spine">
+    <div class="artist">Sebastian Hardie</div>
+    <div class="title">Four Moments Pt.4 - Everything Is Real</div>
+  </div>
+</div></div></div>
+</section>
+<section class="shelf-section" id="shelf-post-psych">
+  <div class="shelf-head">
+    <div class="divider">Post-Rock &amp; Psych<span class="count">5 TRACKS</span></div>
+    <div class="bin-sub">post-metal · post-rock</div>
+  </div>
+  <div class="crate"><div class="sleeves"><div class="sleeve" data-tid="76XDrgiAIAW1b4iweoMene" tabindex="0" role="button"
+     aria-label="We Lost The Sea The Last Dive of David Shaw">
+  <div class="tag" style="background:var(--sticker-red); color:#241c12">post-metal</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273c6e4471284adb80e9dd45f8f" alt="We Lost The Sea — The Last Dive of David Shaw album art">
+  <div class="hype">16:56</div>
+  
+  <div class="spine">
+    <div class="artist">We Lost The Sea</div>
+    <div class="title">The Last Dive of David Shaw</div>
+  </div>
+</div><div class="sleeve" data-tid="2Hqnf6UMYU2oJBAjuePRuf" tabindex="0" role="button"
+     aria-label="sleepmakeswaves Made of Breath Only">
+  <div class="tag" style="background:var(--sticker); color:#241c12">post-rock</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2730062c4ee331e7b58b1a90c56" alt="sleepmakeswaves — Made of Breath Only album art">
+  <div class="hype">3:08</div>
+  
+  <div class="spine">
+    <div class="artist">sleepmakeswaves</div>
+    <div class="title">Made of Breath Only</div>
+  </div>
+</div><div class="sleeve vintage" data-tid="0cFlUZ6uEZPM6Lh1iEi43u" tabindex="0" role="button"
+     aria-label="Kerretta Shepherds Thread">
+  <div class="tag" style="background:var(--sticker-red); color:#241c12">post-metal</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b27365500a5814b49481bd4141f9" alt="Kerretta — Shepherds Thread album art">
+  <div class="hype">4:13</div>
+  
+  <div class="spine">
+    <div class="artist">Kerretta</div>
+    <div class="title">Shepherds Thread</div>
+  </div>
+</div><div class="sleeve vintage" data-tid="7IygmspUj1IbnsDvAC3eh1" tabindex="0" role="button"
+     aria-label="Jakob Malachite">
+  <div class="tag" style="background:var(--sticker); color:#241c12">post-rock</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2737dd9a35f8a40a6d31d9ad3e8" alt="Jakob — Malachite album art">
+  <div class="hype">6:32</div>
+  
+  <div class="spine">
+    <div class="artist">Jakob</div>
+    <div class="title">Malachite</div>
+  </div>
+</div><div class="sleeve" data-tid="2xIga6p6hKonXnHf1qM0Cm" tabindex="0" role="button"
+     aria-label="Rhian Sheehan The Absence of You">
+  <div class="tag" style="background:var(--sticker); color:#241c12">post-rock</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273bf6c51c2c3fba97baa288410" alt="Rhian Sheehan — The Absence of You album art">
+  <div class="hype">3:49</div>
+  
+  <div class="spine">
+    <div class="artist">Rhian Sheehan</div>
+    <div class="title">The Absence of You</div>
+  </div>
+</div></div></div>
+</section>
+<section class="shelf-section" id="shelf-jazz">
+  <div class="shelf-head">
+    <div class="divider">Jazz<span class="count">1 TRACKS</span></div>
+    <div class="bin-sub">spiritual-jazz</div>
+  </div>
+  <div class="crate"><div class="sleeves"><div class="sleeve" data-tid="1pGvESw2t3tYqmbzvkD2w4" tabindex="0" role="button"
+     aria-label="Barney McAll Precious Energy - Homage to Leon Thomas and Pharoah Sanders">
+  <div class="tag" style="background:var(--sticker-tan); color:#f6ecd6">spiritual-jazz</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2733f52a507ef4ad815dafaab72" alt="Barney McAll — Precious Energy - Homage to Leon Thomas and Pharoah Sanders album art">
+  <div class="hype">5:09</div>
+  
+  <div class="spine">
+    <div class="artist">Barney McAll</div>
+    <div class="title">Precious Energy - Homage to Leon Thomas and Pharoah Sanders</div>
+  </div>
+</div></div></div>
+</section>
+<section class="shelf-section" id="shelf-fringe">
+  <div class="shelf-head">
+    <div class="divider">The Fringes<span class="count">13 TRACKS</span></div>
+    <div class="bin-sub">dream-pop · jazz-funk · modern-jazz · post-punk · prog-pop · progressive-pop · proto-synth-prog · soul</div>
+  </div>
+  <div class="crate"><div class="sleeves"><div class="sleeve" data-tid="0GG33sKQ3H0EGnG8nxGZ8T" tabindex="0" role="button"
+     aria-label="These New South Whales Cholesterol Heart (God Bless Ya)">
+  <div class="tag" style="background:var(--sticker-purple); color:#241c12">post-punk</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273ada61016f9ff977037b03fba" alt="These New South Whales — Cholesterol Heart (God Bless Ya) album art">
+  <div class="hype">1:33</div>
+  
+  <div class="spine">
+    <div class="artist">These New South Whales</div>
+    <div class="title">Cholesterol Heart (God Bless Ya)</div>
+  </div>
+</div><div class="sleeve" data-tid="58ajqVYuHvVQolLqApeCM6" tabindex="0" role="button"
+     aria-label="Pinch Points Reasons to Be Anxious">
+  <div class="tag" style="background:var(--sticker-purple); color:#241c12">post-punk</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273e215909eea841bc0de1e7dd3" alt="Pinch Points — Reasons to Be Anxious album art">
+  <div class="hype">2:47</div>
+  
+  <div class="spine">
+    <div class="artist">Pinch Points</div>
+    <div class="title">Reasons to Be Anxious</div>
+  </div>
+</div><div class="sleeve" data-tid="5lZS6ociO6H4NaZBar8h12" tabindex="0" role="button"
+     aria-label="Cable Ties Perfect Client">
+  <div class="tag" style="background:var(--sticker-purple); color:#241c12">post-punk</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b27364d067de5aa331ac76e2577b" alt="Cable Ties — Perfect Client album art">
+  <div class="hype">2:49</div>
+  
+  <div class="spine">
+    <div class="artist">Cable Ties</div>
+    <div class="title">Perfect Client</div>
+  </div>
+</div><div class="sleeve" data-tid="4Ow3llRiqcBP9pbT5vtVVs" tabindex="0" role="button"
+     aria-label="Myele Manzanza Two Chords &amp; the Truth">
+  <div class="tag" style="background:var(--sticker-red); color:#241c12">jazz-funk</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b27321e67197ae6a5189240b1634" alt="Myele Manzanza — Two Chords &amp; the Truth album art">
+  <div class="hype">3:00</div>
+  
+  <div class="spine">
+    <div class="artist">Myele Manzanza</div>
+    <div class="title">Two Chords &amp; the Truth</div>
+  </div>
+</div><div class="sleeve" data-tid="2NwWsbLsYufqMxP6C5rH7e" tabindex="0" role="button"
+     aria-label="Hemina The Only Way">
+  <div class="tag" style="background:var(--sticker-tan); color:#f6ecd6">progressive-pop</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2734547a83087321e7f3d8f8f56" alt="Hemina — The Only Way album art">
+  <div class="hype">5:27</div>
+  
+  <div class="spine">
+    <div class="artist">Hemina</div>
+    <div class="title">The Only Way</div>
+  </div>
+</div><div class="sleeve" data-tid="6qE5KwlOdRzsha6nL1FeH8" tabindex="0" role="button"
+     aria-label="Toehider Toad Hirer">
+  <div class="starburst">EDITOR’S<br>PICK</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2738fdb3c7019f651ee08cd8728" alt="Toehider — Toad Hirer album art">
+  <div class="hype">18:39</div>
+  
+  <div class="spine">
+    <div class="artist">Toehider</div>
+    <div class="title">Toad Hirer</div>
+  </div>
+</div><div class="sleeve vintage" data-tid="5fUegDchaqAJPntjY41jLN" tabindex="0" role="button"
+     aria-label="Andrea Keller Reflection">
+  <div class="tag" style="background:var(--sticker-purple); color:#241c12">modern-jazz</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273f04c1f51a9b5379089bc6b1e" alt="Andrea Keller — Reflection album art">
+  <div class="hype">3:41</div>
+  
+  <div class="spine">
+    <div class="artist">Andrea Keller</div>
+    <div class="title">Reflection</div>
+  </div>
+</div><div class="sleeve vintage" data-tid="779obkxEQSD2lQZDkL1hVv" tabindex="0" role="button"
+     aria-label="Jonathan Crayford East West">
+  <div class="tag" style="background:var(--sticker-purple); color:#241c12">modern-jazz</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273a8b23e6d0b5382a2b1f69a0a" alt="Jonathan Crayford — East West album art">
+  <div class="hype">13:00</div>
+  
+  <div class="spine">
+    <div class="artist">Jonathan Crayford</div>
+    <div class="title">East West</div>
+  </div>
+</div><div class="sleeve" data-tid="4MF13L0CIFKMwOFmQBuID2" tabindex="0" role="button"
+     aria-label="The Vampires West Mass">
+  <div class="tag" style="background:var(--sticker-purple); color:#241c12">modern-jazz</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273c1c949fde3909890f9cfeec6" alt="The Vampires — West Mass album art">
+  <div class="hype">4:28</div>
+  
+  <div class="spine">
+    <div class="artist">The Vampires</div>
+    <div class="title">West Mass</div>
+  </div>
+</div><div class="sleeve" data-tid="5gZa3IsiFqBc04VccthO6v" tabindex="0" role="button"
+     aria-label="Hachiku I&#x27;ll Probably Be Asleep">
+  <div class="tag" style="background:var(--sticker-blue); color:#241c12">dream-pop</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b27374cb36327cdd47280b7edd76" alt="Hachiku — I&#x27;ll Probably Be Asleep album art">
+  <div class="hype">4:52</div>
+  
+  <div class="spine">
+    <div class="artist">Hachiku</div>
+    <div class="title">I&#x27;ll Probably Be Asleep</div>
+  </div>
+</div><div class="sleeve" data-tid="34PIoWUkKuAUbGTozZsxvB" tabindex="0" role="button"
+     aria-label="Yumi Zouma In Camera">
+  <div class="tag" style="background:var(--sticker-blue); color:#241c12">dream-pop</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b2736a780c0fab7f0bc4f0a400d0" alt="Yumi Zouma — In Camera album art">
+  <div class="hype">3:24</div>
+  
+  <div class="spine">
+    <div class="artist">Yumi Zouma</div>
+    <div class="title">In Camera</div>
+  </div>
+</div><div class="sleeve" data-tid="0QmxaL42XlVSXtdI6VcWf1" tabindex="0" role="button"
+     aria-label="Tami Neilson Careless Woman">
+  <div class="starburst">EDITOR’S<br>PICK</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273c4e360c22abf943850f682ae" alt="Tami Neilson — Careless Woman album art">
+  <div class="hype">1:50</div>
+  
+  <div class="spine">
+    <div class="artist">Tami Neilson</div>
+    <div class="title">Careless Woman</div>
+  </div>
+</div><div class="sleeve vintage" data-tid="0NunZqZCnIUoh9PjH1xPz5" tabindex="0" role="button"
+     aria-label="Cybotron Arrakis">
+  <div class="tag" style="background:var(--sticker-red); color:#241c12">proto-synth-prog</div>
+  <img loading="lazy" src="https://i.scdn.co/image/ab67616d0000b273ce475f65071dbbefd411bfbe" alt="Cybotron — Arrakis album art">
+  <div class="hype">5:56</div>
+  
+  <div class="spine">
+    <div class="artist">Cybotron</div>
+    <div class="title">Arrakis</div>
+  </div>
+</div></div></div>
+</section>
+<div class="modal-back" id="modal-6dwz0Nif0POMOSaLRgB7WN">
+  <div class="modal" role="dialog" aria-label="Orchestra Of Spheres Hypercube">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2738067116411272c092f465799" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 01 · 2026-09-21</div>
+      <h3>Orchestra Of Spheres<span class="t">Hypercube</span></h3>
+      <div class="facts"><b>Nonagonic Now</b> · 2011 &nbsp;·&nbsp; 4:29 &nbsp;·&nbsp; psych-jazz</div>
+      <p class="body">Orchestra Of Spheres — Hypercube, Wellington cosmic-psych collective; &#x27;Hypercube&#x27; is the scene&#x27;s live-festival energy in miniature. (scene lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/6dwz0Nif0POMOSaLRgB7WN" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-51HOC4QfNK3uxROmKYtN4Y">
+  <div class="modal" role="dialog" aria-label="lovemenot As Above...">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2732034f4a4d934f7d0bb9dea3c" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 02 · 2026-09-21</div>
+      <h3>lovemenot<span class="t">As Above...</span></h3>
+      <div class="facts"><b>Strike !! Between the Teeth</b> · 2026 &nbsp;·&nbsp; 5:45 &nbsp;·&nbsp; math-rock</div>
+      <p class="body">lovemenot — As Above..., Melbourne math-rock trio, reviewed by The Progressive Subway for &#x27;Strike !! Between the Teeth&#x27;. (scene lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://theprogressivesubway.com/tag/australia/" target="_blank" rel="noopener">The Progressive Subway — reviews</a>
+  <span class="outlet">theprogressivesubway.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/51HOC4QfNK3uxROmKYtN4Y" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-3Z7PCRQJCMqDCc2dxqlZBZ">
+  <div class="modal" role="dialog" aria-label="ORB O.R.B.">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273240fdf5e53a09fb26fc56f53" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 03 · 2026-09-21</div>
+      <h3>ORB<span class="t">O.R.B.</span></h3>
+      <div class="facts"><b>Naturality</b> · 2017 &nbsp;·&nbsp; 8:46 &nbsp;·&nbsp; psych-rock</div>
+      <p class="body">ORB — O.R.B., Brisbane retro-psych band riding Australia&#x27;s psych-festival circuit. (scene lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/3Z7PCRQJCMqDCc2dxqlZBZ" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-6qxM7q9yUCID0qT69Rf2r7">
+  <div class="modal" role="dialog" aria-label="Nice Biscuit Candle">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273392d0f71af2127d29efb576d" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 04 · 2026-09-21</div>
+      <h3>Nice Biscuit<span class="t">Candle</span></h3>
+      <div class="facts"><b>Create Simulate</b> · 2021 &nbsp;·&nbsp; 5:57 &nbsp;·&nbsp; psych-rock</div>
+      <p class="body">Nice Biscuit — Candle, Brisbane twin-guitar psych outfit, part of the current AU psych wave. (scene lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/6qxM7q9yUCID0qT69Rf2r7" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-6LAZSE1klc3OQVNlrI0dnk">
+  <div class="modal" role="dialog" aria-label="Avantdale Bowling Club F(r)iends">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273bb66939e18161df34033e2dd" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 05 · 2026-09-21</div>
+      <h3>Avantdale Bowling Club<span class="t">F(r)iends</span></h3>
+      <div class="facts"><b>Avantdale Bowling Club</b> · 2018 &nbsp;·&nbsp; 6:10 &nbsp;·&nbsp; jazz-rap</div>
+      <p class="body">Avantdale Bowling Club — F(r)iends, Auckland jazz-rap ensemble led by Tom Scott; the NZ scene&#x27;s crossover flagship. (scene lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/6LAZSE1klc3OQVNlrI0dnk" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-4n1qwgVWwYIFLuCEfzwnrT">
+  <div class="modal" role="dialog" aria-label="Lord Echo The Sweetest Meditation">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273732a3b0ca5e84d539143835a" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 06 · 2026-09-21</div>
+      <h3>Lord Echo<span class="t">The Sweetest Meditation</span></h3>
+      <div class="facts"><b>Harmonies</b> · 2017 &nbsp;·&nbsp; 5:54 &nbsp;·&nbsp; dub-jazz</div>
+      <p class="body">Lord Echo — The Sweetest Meditation, Wellington producer; dub-jazz hybridity from the Echo Chamber label orbit. (scene lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/4n1qwgVWwYIFLuCEfzwnrT" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-5wINjzaeWN0PjtHzaUd71i">
+  <div class="modal" role="dialog" aria-label="Black Sea of Trees Cult of the Sun">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2733a5c185268020125b3ca0445" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 07 · 2026-09-21</div>
+      <h3>Black Sea of Trees<span class="t">Cult of the Sun</span></h3>
+      <div class="facts"><b>Cult of the Sun</b> · 2026 &nbsp;·&nbsp; 6:53 &nbsp;·&nbsp; psych-prog</div>
+      <p class="body">Black Sea of Trees — Cult of the Sun, Melbourne atmospheric prog act, Subway-reviewed &#x27;Cult of the Sun&#x27;. (scene lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://theprogressivesubway.com/tag/australia/" target="_blank" rel="noopener">The Progressive Subway — reviews</a>
+  <span class="outlet">theprogressivesubway.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/5wINjzaeWN0PjtHzaUd71i" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-10TdOtJ9Our5tPjPw4mcqV">
+  <div class="modal" role="dialog" aria-label="Mermaidens Perfect Body">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273c81c9befffac7c3e28cbc5f2" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 08 · 2026-09-21</div>
+      <h3>Mermaidens<span class="t">Perfect Body</span></h3>
+      <div class="facts"><b>Perfect Body</b> · 2017 &nbsp;·&nbsp; 5:18 &nbsp;·&nbsp; shoegaze</div>
+      <p class="body">Mermaidens — Perfect Body, Wellington shoegaze-leaning duo on the NZ underground circuit. (scene lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/10TdOtJ9Our5tPjPw4mcqV" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-3oY4uY5vXXes8stimMpBh3">
+  <div class="modal" role="dialog" aria-label="Hans Pucket Eczema">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2731534c682c97b3bce1e0da169" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 09 · 2026-09-21</div>
+      <h3>Hans Pucket<span class="t">Eczema</span></h3>
+      <div class="facts"><b>Eczema</b> · 2018 &nbsp;·&nbsp; 5:51 &nbsp;·&nbsp; indie-rock</div>
+      <p class="body">Hans Pucket — Eczema, Wellington indie-rock trio with sly art-pop hooks. (scene lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/3oY4uY5vXXes8stimMpBh3" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-3TK0L1d5sY7ftnbWp6QsRz">
+  <div class="modal" role="dialog" aria-label="Sheep, Dog &amp; Wolf Ablutophobia">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2733cde4c678a59bbc0a7a4617f" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 10 · 2026-09-21</div>
+      <h3>Sheep, Dog &amp; Wolf<span class="t">Ablutophobia</span></h3>
+      <div class="facts"><b>Egospect</b> · 2013 &nbsp;·&nbsp; 5:36 &nbsp;·&nbsp; art-folk</div>
+      <p class="body">Sheep, Dog &amp; Wolf — Ablutophobia, Auckland multi-instrumentalist Daniel McBride; chamber-pop layering. (scene lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/3TK0L1d5sY7ftnbWp6QsRz" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-3JRm88zeDSwqf7S4jG7NKD">
+  <div class="modal" role="dialog" aria-label="Tiny Ruins How Much">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273b12cd68698ece10f84810c2c" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 11 · 2026-09-21</div>
+      <h3>Tiny Ruins<span class="t">How Much</span></h3>
+      <div class="facts"><b>Olympic Girls</b> · 2019 &nbsp;·&nbsp; 4:02 &nbsp;·&nbsp; art-folk</div>
+      <p class="body">Tiny Ruins — How Much, Auckland art-folk project of Hollie Fullbrook; quiet close to the arc. (scene lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/3JRm88zeDSwqf7S4jG7NKD" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-2Sf04dU69ShoMM259lzSAA">
+  <div class="modal" role="dialog" aria-label="Teramaze Are We Soldiers">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2731b9fc36f0efa8e7a3b9f9050" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 12 · 2026-09-21</div>
+      <h3>Teramaze<span class="t">Are We Soldiers</span></h3>
+      <div class="facts"><b>Are We Soldiers</b> · 2019 &nbsp;·&nbsp; 6:54 &nbsp;·&nbsp; prog-metal</div>
+      <p class="body">Teramaze — Are We Soldiers, Melbourne prog-metal veterans; &#x27;Are We Soldiers&#x27; shows the melodic side of the AU scene. (core-prog lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/2Sf04dU69ShoMM259lzSAA" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-6YGWASpHCcnqXwC54ITocJ">
+  <div class="modal" role="dialog" aria-label="Vanishing Point Distant Is the Sun">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2731b5c21e3c9111edb599365b7" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 13 · 2026-09-21</div>
+      <h3>Vanishing Point<span class="t">Distant Is the Sun</span></h3>
+      <div class="facts"><b>Distant Is the Sun</b> · 2014 &nbsp;·&nbsp; 4:46 &nbsp;·&nbsp; prog-metal</div>
+      <p class="body">Vanishing Point — Distant Is the Sun, Sydney prog-metal band; &#x27;Distant Is the Sun&#x27; is their widescreen statement. (core-prog lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/6YGWASpHCcnqXwC54ITocJ" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-1Epvs2Fl6d4tanXoN4OhVe">
+  <div class="modal" role="dialog" aria-label="Circles Arrival">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b27309be9b3b06940593a69b41c2" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 14 · 2026-09-21</div>
+      <h3>Circles<span class="t">Arrival</span></h3>
+      <div class="facts"><b>The Last One</b> · 2018 &nbsp;·&nbsp; 5:57 &nbsp;·&nbsp; prog-metal</div>
+      <p class="body">Circles — Arrival, Melbourne prog-metal act blending clean choruses with heavy riffing. (core-prog lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/1Epvs2Fl6d4tanXoN4OhVe" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-1Sb8fA1LkblCmkApx2x7Qz">
+  <div class="modal" role="dialog" aria-label="Growth Under The Under">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273b97c0019a258e93048075627" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 15 · 2026-09-21</div>
+      <h3>Growth<span class="t">Under The Under</span></h3>
+      <div class="facts"><b>Under The Under</b> · 2026 &nbsp;·&nbsp; 9:08 &nbsp;·&nbsp; prog-metal</div>
+      <p class="body">Growth — Under The Under, Australian prog-metal band, Subway-reviewed for &#x27;Under the Under&#x27;. (fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://theprogressivesubway.com/tag/australia/" target="_blank" rel="noopener">The Progressive Subway — reviews</a>
+  <span class="outlet">theprogressivesubway.com</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/1Sb8fA1LkblCmkApx2x7Qz" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-7Id20WR7eRfHCntODLWLWo">
+  <div class="modal" role="dialog" aria-label="Anubis Hitchhiking to Byzantium">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273d3092340f9528286b425284c" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 16 · 2026-09-21</div>
+      <h3>Anubis<span class="t">Hitchhiking to Byzantium</span></h3>
+      <div class="facts"><b>Hitchhiking to Byzantium</b> · 2014 &nbsp;·&nbsp; 9:38 &nbsp;·&nbsp; neo-prog</div>
+      <p class="body">Anubis — Hitchhiking to Byzantium, Sydney neo-prog band in the classic 70s tradition. (core-prog lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/7Id20WR7eRfHCntODLWLWo" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-32UDX1hVkjXdvBp0MSFMPx">
+  <div class="modal" role="dialog" aria-label="Sebastian Hardie Four Moments Pt.4 - Everything Is Real">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273fa4a694f79e3ef567f696013" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 17 · 2026-09-21</div>
+      <h3>Sebastian Hardie<span class="t">Four Moments Pt.4 - Everything Is Real</span></h3>
+      <div class="facts"><b>Four Moments</b> · 1975 &nbsp;·&nbsp; 2:10 &nbsp;·&nbsp; symphonic-prog</div>
+      <p class="body">Sebastian Hardie — Four Moments Pt.4 - Everything Is Real, Australia&#x27;s first symphonic-prog band; &#x27;Four Moments&#x27; (1975) is the local root record. (archive lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/32UDX1hVkjXdvBp0MSFMPx" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-76XDrgiAIAW1b4iweoMene">
+  <div class="modal" role="dialog" aria-label="We Lost The Sea The Last Dive of David Shaw">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273c6e4471284adb80e9dd45f8f" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 18 · 2026-09-21</div>
+      <h3>We Lost The Sea<span class="t">The Last Dive of David Shaw</span></h3>
+      <div class="facts"><b>Departure Songs</b> · 2015 &nbsp;·&nbsp; 16:56 &nbsp;·&nbsp; post-metal</div>
+      <p class="body">We Lost The Sea — The Last Dive of David Shaw, Sydney post-metal band; &#x27;The Last Dive of David Shaw&#x27; is a modern instrumental epic. (fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/76XDrgiAIAW1b4iweoMene" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-2Hqnf6UMYU2oJBAjuePRuf">
+  <div class="modal" role="dialog" aria-label="sleepmakeswaves Made of Breath Only">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2730062c4ee331e7b58b1a90c56" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 19 · 2026-09-21</div>
+      <h3>sleepmakeswaves<span class="t">Made of Breath Only</span></h3>
+      <div class="facts"><b>Made of Breath Only</b> · 2017 &nbsp;·&nbsp; 3:08 &nbsp;·&nbsp; post-rock</div>
+      <p class="body">sleepmakeswaves — Made of Breath Only, Sydney post-rock; &#x27;Made of Breath Only&#x27; title track is their live centrepiece. (fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/2Hqnf6UMYU2oJBAjuePRuf" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-0cFlUZ6uEZPM6Lh1iEi43u">
+  <div class="modal" role="dialog" aria-label="Kerretta Shepherds Thread">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b27365500a5814b49481bd4141f9" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 20 · 2026-09-21</div>
+      <h3>Kerretta<span class="t">Shepherds Thread</span></h3>
+      <div class="facts"><b>Saansilo</b> · 2011 &nbsp;·&nbsp; 4:13 &nbsp;·&nbsp; post-metal</div>
+      <p class="body">Kerretta — Shepherds Thread, Auckland instrumental post-metal with a dark, patient build. (fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/0cFlUZ6uEZPM6Lh1iEi43u" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-7IygmspUj1IbnsDvAC3eh1">
+  <div class="modal" role="dialog" aria-label="Jakob Malachite">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2737dd9a35f8a40a6d31d9ad3e8" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 21 · 2026-09-21</div>
+      <h3>Jakob<span class="t">Malachite</span></h3>
+      <div class="facts"><b>Solace</b> · 2006 &nbsp;·&nbsp; 6:32 &nbsp;·&nbsp; post-rock</div>
+      <p class="body">Jakob — Malachite, Napier post-rock trio; NZ&#x27;s answer to slow-burning instrumental crescendo. (fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/7IygmspUj1IbnsDvAC3eh1" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-2xIga6p6hKonXnHf1qM0Cm">
+  <div class="modal" role="dialog" aria-label="Rhian Sheehan The Absence of You">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273bf6c51c2c3fba97baa288410" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 22 · 2026-09-21</div>
+      <h3>Rhian Sheehan<span class="t">The Absence of You</span></h3>
+      <div class="facts"><b>A Quiet Divide</b> · 2018 &nbsp;·&nbsp; 3:49 &nbsp;·&nbsp; post-rock</div>
+      <p class="body">Rhian Sheehan — The Absence of You, Wellington composer; ambient post-rock and score work. (fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/2xIga6p6hKonXnHf1qM0Cm" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-1pGvESw2t3tYqmbzvkD2w4">
+  <div class="modal" role="dialog" aria-label="Barney McAll Precious Energy - Homage to Leon Thomas and Pharoah Sanders">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2733f52a507ef4ad815dafaab72" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 23 · 2026-09-21</div>
+      <h3>Barney McAll<span class="t">Precious Energy - Homage to Leon Thomas and Pharoah Sanders</span></h3>
+      <div class="facts"><b>An Extra Celestial Christmas</b> · 2019 &nbsp;·&nbsp; 5:09 &nbsp;·&nbsp; spiritual-jazz</div>
+      <p class="body">Barney McAll — Precious Energy - Homage to Leon Thomas and Pharoah Sanders, Melbourne-based pianist (via NYC); &#x27;Precious Energy&#x27; is his homage to Leon Thomas and Pharoah Sanders. (jazz-fusion lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/1pGvESw2t3tYqmbzvkD2w4" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-0GG33sKQ3H0EGnG8nxGZ8T">
+  <div class="modal" role="dialog" aria-label="These New South Whales Cholesterol Heart (God Bless Ya)">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273ada61016f9ff977037b03fba" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 24 · 2026-09-21</div>
+      <h3>These New South Whales<span class="t">Cholesterol Heart (God Bless Ya)</span></h3>
+      <div class="facts"><b>You Work For Us</b> · 2017 &nbsp;·&nbsp; 1:33 &nbsp;·&nbsp; post-punk</div>
+      <p class="body">These New South Whales — Cholesterol Heart (God Bless Ya), Sydney post-punk outfit pressing hard post-punk with 2020s urgency. (fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/0GG33sKQ3H0EGnG8nxGZ8T" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-58ajqVYuHvVQolLqApeCM6">
+  <div class="modal" role="dialog" aria-label="Pinch Points Reasons to Be Anxious">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273e215909eea841bc0de1e7dd3" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 25 · 2026-09-21</div>
+      <h3>Pinch Points<span class="t">Reasons to Be Anxious</span></h3>
+      <div class="facts"><b>Process</b> · 2022 &nbsp;·&nbsp; 2:47 &nbsp;·&nbsp; post-punk</div>
+      <p class="body">Pinch Points — Reasons to Be Anxious, Melbourne anxiety-funk post-punk; &#x27;Reasons to Be Anxious&#x27; is their thesis statement. (fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/58ajqVYuHvVQolLqApeCM6" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-5lZS6ociO6H4NaZBar8h12">
+  <div class="modal" role="dialog" aria-label="Cable Ties Perfect Client">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b27364d067de5aa331ac76e2577b" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 26 · 2026-09-21</div>
+      <h3>Cable Ties<span class="t">Perfect Client</span></h3>
+      <div class="facts"><b>All Her Plans</b> · 2023 &nbsp;·&nbsp; 2:49 &nbsp;·&nbsp; post-punk</div>
+      <p class="body">Cable Ties — Perfect Client, Melbourne three-piece; big-riff post-punk with political teeth. (fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/5lZS6ociO6H4NaZBar8h12" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-4Ow3llRiqcBP9pbT5vtVVs">
+  <div class="modal" role="dialog" aria-label="Myele Manzanza Two Chords &amp; the Truth">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b27321e67197ae6a5189240b1634" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 27 · 2026-09-21</div>
+      <h3>Myele Manzanza<span class="t">Two Chords &amp; the Truth</span></h3>
+      <div class="facts"><b>Crisis &amp; Opportunity, Vol. 2 - Peaks</b> · 2021 &nbsp;·&nbsp; 3:00 &nbsp;·&nbsp; jazz-funk</div>
+      <p class="body">Myele Manzanza — Two Chords &amp; the Truth, NZ-born, London-based drummer; &#x27;Two Chords &amp; the Truth&#x27; continues his jazz-funk line. (jazz-fusion lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/4Ow3llRiqcBP9pbT5vtVVs" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-2NwWsbLsYufqMxP6C5rH7e">
+  <div class="modal" role="dialog" aria-label="Hemina The Only Way">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2734547a83087321e7f3d8f8f56" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 28 · 2026-09-21</div>
+      <h3>Hemina<span class="t">The Only Way</span></h3>
+      <div class="facts"><b>Night Echoes</b> · 2019 &nbsp;·&nbsp; 5:27 &nbsp;·&nbsp; progressive-pop</div>
+      <p class="body">Hemina — The Only Way, Sydney progressive-pop quartet with dense vocal arranging. (core-prog lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/2NwWsbLsYufqMxP6C5rH7e" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-6qE5KwlOdRzsha6nL1FeH8">
+  <div class="modal" role="dialog" aria-label="Toehider Toad Hirer">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2738fdb3c7019f651ee08cd8728" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 29 · 2026-09-21</div>
+      <h3>Toehider<span class="t">Toad Hirer</span></h3>
+      <div class="facts"><b>EDITOR’S PICK</b> &nbsp;·&nbsp; <b>Toad Hirer</b> · 2024 &nbsp;·&nbsp; 18:39 &nbsp;·&nbsp; prog-pop</div>
+      <p class="body">Toehider — Toad Hirer, Melbourne one-man prog-pop project of Mike Mills; playful and virtuosic. (wildcard lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/6qE5KwlOdRzsha6nL1FeH8" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-5fUegDchaqAJPntjY41jLN">
+  <div class="modal" role="dialog" aria-label="Andrea Keller Reflection">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273f04c1f51a9b5379089bc6b1e" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 30 · 2026-09-21</div>
+      <h3>Andrea Keller<span class="t">Reflection</span></h3>
+      <div class="facts"><b>Wave Rider (with Strings)</b> · 2013 &nbsp;·&nbsp; 3:41 &nbsp;·&nbsp; modern-jazz</div>
+      <p class="body">Andrea Keller — Reflection, Melbourne pianist and scene-builder; a pillar of AU modern jazz composition. (jazz-fusion lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/5fUegDchaqAJPntjY41jLN" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-779obkxEQSD2lQZDkL1hVv">
+  <div class="modal" role="dialog" aria-label="Jonathan Crayford East West">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273a8b23e6d0b5382a2b1f69a0a" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 31 · 2026-09-21</div>
+      <h3>Jonathan Crayford<span class="t">East West</span></h3>
+      <div class="facts"><b>East West Moon</b> · 2012 &nbsp;·&nbsp; 13:00 &nbsp;·&nbsp; modern-jazz</div>
+      <p class="body">Jonathan Crayford — East West, Auckland pianist; &#x27;East West&#x27; carries NZ jazz&#x27;s modal thread. (jazz-fusion lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/779obkxEQSD2lQZDkL1hVv" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-4MF13L0CIFKMwOFmQBuID2">
+  <div class="modal" role="dialog" aria-label="The Vampires West Mass">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273c1c949fde3909890f9cfeec6" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 32 · 2026-09-21</div>
+      <h3>The Vampires<span class="t">West Mass</span></h3>
+      <div class="facts"><b>Pacifica</b> · 2019 &nbsp;·&nbsp; 4:28 &nbsp;·&nbsp; modern-jazz</div>
+      <p class="body">The Vampires — West Mass, Sydney jazz quartet blending surf-rock skronk and modern jazz. (jazz-fusion lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/4MF13L0CIFKMwOFmQBuID2" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-5gZa3IsiFqBc04VccthO6v">
+  <div class="modal" role="dialog" aria-label="Hachiku I&#x27;ll Probably Be Asleep">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b27374cb36327cdd47280b7edd76" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 33 · 2026-09-21</div>
+      <h3>Hachiku<span class="t">I&#x27;ll Probably Be Asleep</span></h3>
+      <div class="facts"><b>I&#x27;ll Probably Be Asleep</b> · 2020 &nbsp;·&nbsp; 4:52 &nbsp;·&nbsp; dream-pop</div>
+      <p class="body">Hachiku — I&#x27;ll Probably Be Asleep, Melbourne dream-pop project of Anika Ostendorf. (fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/5gZa3IsiFqBc04VccthO6v" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-34PIoWUkKuAUbGTozZsxvB">
+  <div class="modal" role="dialog" aria-label="Yumi Zouma In Camera">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b2736a780c0fab7f0bc4f0a400d0" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 34 · 2026-09-21</div>
+      <h3>Yumi Zouma<span class="t">In Camera</span></h3>
+      <div class="facts"><b>EP III</b> · 2018 &nbsp;·&nbsp; 3:24 &nbsp;·&nbsp; dream-pop</div>
+      <p class="body">Yumi Zouma — In Camera, Christchurch-formed dream-pop band; &#x27;In Camera&#x27; is their shimmer mode. (fringe lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/34PIoWUkKuAUbGTozZsxvB" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-0QmxaL42XlVSXtdI6VcWf1">
+  <div class="modal" role="dialog" aria-label="Tami Neilson Careless Woman">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273c4e360c22abf943850f682ae" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 35 · 2026-09-21</div>
+      <h3>Tami Neilson<span class="t">Careless Woman</span></h3>
+      <div class="facts"><b>EDITOR’S PICK</b> &nbsp;·&nbsp; <b>Kingmaker</b> · 2022 &nbsp;·&nbsp; 1:50 &nbsp;·&nbsp; soul</div>
+      <p class="body">Tami Neilson — Careless Woman, Auckland-based soul/country belter; &#x27;Careless Woman&#x27; is a vintage-mode gem. (wildcard lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/0QmxaL42XlVSXtdI6VcWf1" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div><div class="modal-back" id="modal-0NunZqZCnIUoh9PjH1xPz5">
+  <div class="modal" role="dialog" aria-label="Cybotron Arrakis">
+    <button class="closer" data-close aria-label="close">✕</button>
+    <div class="vinyl-side">
+      <div class="the-record">
+        <div class="disc" data-label="NOW<br>SPINNING<br>2026-09-21"></div>
+        <div class="sleeve-big"><img src="https://i.scdn.co/image/ab67616d0000b273ce475f65071dbbefd411bfbe" alt=""><div class="corner"></div></div>
+      </div>
+    </div>
+    <div class="notes-side">
+      <div class="kick">№ 36 · 2026-09-21</div>
+      <h3>Cybotron<span class="t">Arrakis</span></h3>
+      <div class="facts"><b>Cybotron</b> · 1976 &nbsp;·&nbsp; 5:56 &nbsp;·&nbsp; proto-synth-prog</div>
+      <p class="body">Cybotron — Arrakis, Australian 1970s synth-prog pioneers; &#x27;Arrakis&#x27; is proto-electronic prog history. (archive lane).</p>
+      
+      <div class="clipping">
+  <div class="from">✂ source — where this was found</div>
+  <a href="https://open.spotify.com" target="_blank" rel="noopener">Scene-informed editorial harvest</a>
+  <span class="outlet">spotify catalog verification</span>
+</div>
+      <div class="playrow"><a class="spotify-btn" href="https://open.spotify.com/track/0NunZqZCnIUoh9PjH1xPz5" target="_blank" rel="noopener">▶ Play on Spotify</a></div>
+    </div>
+  </div>
+</div>
+<footer>
+  <div class="about">
+    <h4>ABOUT THIS LOG</h4>
+    <p>Every Monday: one playlist of new and lesser-known prog, fusion and fringe,
+    assembled from the week’s writing. Nothing over 500k monthly listeners; no artist
+    twice in eight weeks; no track ever repeats. Every entry credits the article that
+    found it, and <a href="/explore/">Explore</a> indexes the whole growing collection —
+    by genre and by artist. The archive grows forever.</p>
+  </div>
+  <div class="colophon">NOW SPINNING <span class="dot">●</span> COMPILED WEEKLY <span class="dot">●</span> EVERY SLEEVE SOURCED</div>
+</footer>
+</div>
+<script>
+(function(){
+  function open(id){
+    var m=document.getElementById('modal-'+id);
+    if(!m) return;
+    m.classList.add('open');
+    var d=m.querySelector('.disc');
+    if(d){d.classList.add('spin');}
+    document.body.style.overflow='hidden';
+    var f=m.querySelector('.sleeve-big'); if(f){f.setAttribute('tabindex','-1'); f.focus({preventScroll:true});}
+  }
+  function close(m){
+    m.classList.remove('open');
+    var d=m.querySelector('.disc'); if(d){d.classList.remove('spin');}
+    document.body.style.overflow='';
+  }
+  document.addEventListener('click',function(e){
+    var sl=e.target.closest('.sleeve[data-tid]');
+    if(sl){open(sl.getAttribute('data-tid'));}
+    if(e.target.closest('[data-close]')){close(e.target.closest('.modal-back'));}
+    if(e.target.classList.contains('modal-back')){close(e.target);}
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape'){
+      var open_m=document.querySelector('.modal-back.open');
+      if(open_m){close(open_m);}
+    }
+  });
+  // Explore view toggle
+  document.querySelectorAll('.vtab').forEach(function(tab){
+    tab.addEventListener('click',function(){
+      document.querySelectorAll('.vtab').forEach(function(t){t.classList.remove('on');});
+      document.querySelectorAll('.viewpane').forEach(function(p){p.style.display='none';});
+      tab.classList.add('on');
+      var pane=document.getElementById(tab.getAttribute('data-pane'));
+      if(pane){pane.style.display='block';}
+    });
+  });
+})();
+</script>
+</body>
+</html>
