@@ -8,20 +8,63 @@ Writes:  site/out/index.html            (blog front — hero w/ themes, archive)
          site/out/explore/index.html    (EXPLORE: genre + artist database)
          site/out/<date>/index.html     (one page per edition — stable design)
 
-Aesthetic: a collector's listening log — sleeves on wooden shelves, genre
-stickers, grease-pencil notes. Blog voice, not shop cosplay.
-Additive by construction: edition pages never regenerate; the front page
-and Explore assemble from whatever data exists.
+Aesthetic (2026-10-07, "the listening room"): a paper page you read like a
+magazine feature, with the crates as dark wooden bands you flip through.
+Design spec: docs/superpowers/specs/2026-10-07-site-redesign-design.md.
+Every run re-renders every edition, so a design change reaches the archive.
 """
-import json, html, sys
+import json, html, os, re, shutil, sys, time
 from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
-DATA = BASE / "data"
-OUT = BASE / "out"
+
+if "PD_SITE_DIR" in os.environ:
+    STATE_DIR = Path(os.environ["PD_SITE_DIR"]).resolve()
+elif "PD_HOME" in os.environ:
+    STATE_DIR = Path(os.environ["PD_HOME"]).resolve() / "site"
+else:
+    STATE_DIR = BASE
+
+DATA = STATE_DIR / "data"
+OUT = STATE_DIR / "out"
 
 SITE_NAME = "Now Spinning"
-TAGLINE = "a weekly music discovery log — prog, fusion & the fringes"
+TAGLINE = "A weekly crate of new prog, fusion and the fringes, dug out of the week’s music writing."
+
+
+def ensure_output_dir(path):
+    """Replace an inaccessible root-owned edition output with a user copy."""
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if not hasattr(os, "getuid"):  # Windows dev box: no uid semantics, nothing to repair
+        path.mkdir(parents=True, exist_ok=True)
+        return
+    uid = os.getuid()
+    needs_repair = not path.exists() or path.stat().st_uid != uid or not os.access(path, os.W_OK)
+    if not needs_repair:
+        for child in path.rglob("*"):
+            if child.lstat().st_uid != uid or (child.is_file() and not os.access(child, os.W_OK)):
+                needs_repair = True
+                break
+    if not path.exists():
+        path.mkdir(mode=0o775)
+        return
+    if not needs_repair:
+        return
+    stamp = time.time_ns()
+    staged = path.parent / f".{path.name}.repair-{stamp}"
+    backup = path.parent / f".{path.name}.root-owned-backup-{stamp}"
+    shutil.copytree(path, staged, copy_function=shutil.copy2)
+    try:
+        os.rename(path, backup)
+        os.rename(staged, path)
+    except Exception:
+        if backup.exists() and not path.exists():
+            os.rename(backup, path)
+        if staged.exists():
+            shutil.rmtree(staged, ignore_errors=True)
+        raise
+    print(f"BUILD_RECOVERY: replaced inaccessible {path}; preserved {backup}", file=sys.stderr)
 
 # ---- taxonomy: fine tag -> shelf. Shelves are stable; tags accumulate. ----
 SHELVES = [
@@ -57,543 +100,698 @@ def year(rd): return (rd or "")[:4]
 def shelf_for(tag):
     return SHELF_OF.get((tag or "").strip().lower(), "fringe")
 
+# ---- design: "the listening room" (2026-10-07) --------------------------------
+# A paper page you read like a magazine feature, with the crates as dark wooden
+# bands you flip through. Tokens live on :root; the after-hours variant is one
+# (body), Permanent Marker (divider cards and grease pencil only).
+#
+# RENDERED TEXT IS AN API. tools/music_tools.py:_parse_edition() and
+# tools/site_extras.py:inject() read the built page's text. Keep these exact:
+#   "№ NN · date" kicker · facts "· YYYY · M:SS · tag" joined "&nbsp;·&nbsp;" ·
+#   "✂ source" · "▶ Play on Spotify" · "N TRACKS" on its own line after the shelf
+#   label · the intro line ending "— ed." · "★ SPOTLIGHT" · "BANDS IN THIS
+#   EDITION" · <title>… YYYY-MM-DD · scene — Now Spinning</title>.
+# site/qa.py also needs one class="sleeve" per class="modal-back", data-tid,
+# class="stats-row" between </header> and <nav>, class="hero", and the mode
+# markers tree / scene-notes / moment-timeline / microgenre-essay.
+
 CSS = """
 :root{
-  --wall:#191009; --wall2:#221609;
-  --wood:#4a3320; --wood-hi:#6b4c2e; --wood-lo:#2a1c0e;
-  --sleeve:#e9e2d0; --paper:#f3ead2; --aged:#e6d9b8;
-  --ink:#241c12; --ink-soft:#5a4d3a;
-  --neon:#ff5c8a; --neon2:#59e6b3;
-  --sticker:#f7d968; --sticker-red:#c8442e; --sticker-blue:#1d6f8a;
-  --sticker-purple:#5b4a86; --sticker-green:#3f7d4d; --sticker-tan:#b39b52;
-  --text:#e8dcc8; --text-dim:#a6988a;
+  --paper:#161210; --paper-2:#1d1814; --paper-3:#28211b;
+  --card:#f1e8d4; --card-2:#e4dac3;
+  --kraft:#c9a062; --kraft-2:#a67d44;
+  --wood:#6a4a2b; --wood-2:#45301b; --wood-3:#2e2014;
+  --vinyl:#0e0b09; --vinyl-2:#1a1512;
+  --ink:#efe6d4; --ink-2:#b9ac98; --ink-3:#8a7d6c; --rule:rgba(239,230,212,.14);
+  --sticker:#ff6b1a; --sticker-2:#ff4fa3; --accent-ink:#1a0f05; --sticker-ink:#1a0f05;
+  --marker:#1d3f7c; --marker-light:#8fb0ec;
+  --spotify:#1db954;
+  --tape:rgba(255,236,170,.38);
+  --shadow:0 1px 2px rgba(0,0,0,.5), 0 18px 34px -12px rgba(0,0,0,.7);
+  --display:'Bricolage Grotesque',system-ui,sans-serif;
+  --body:'Newsreader',Georgia,serif;
+  --hand:'Permanent Marker',cursive;
+  --measure:66ch;
+  color-scheme:dark;
 }
 *{box-sizing:border-box; margin:0}
-html{scroll-behavior:smooth}
+html{scroll-behavior:smooth; -webkit-text-size-adjust:100%; overflow-x:clip}
+body{overflow-x:clip}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{
-  color:var(--text);
-  font-family:'Libre Franklin',system-ui,-apple-system,sans-serif;
+  color:var(--ink);
   background:
-    repeating-linear-gradient(90deg, rgba(255,255,255,.012) 0 2px, transparent 2px 7px),
-    radial-gradient(ellipse 120% 60% at 50% -10%, #2e1d0e, transparent 70%),
-    linear-gradient(180deg, var(--wall) 0%, var(--wall2) 100%);
-  background-attachment:fixed;
-  min-height:100vh;
+    radial-gradient(ellipse 70% 38% at 50% -4%, color-mix(in srgb, var(--sticker) 16%, transparent), transparent 70%),
+    radial-gradient(ellipse 40% 30% at 100% 60%, color-mix(in srgb, var(--sticker-2) 8%, transparent), transparent 70%),
+    var(--paper);
+  font-family:var(--body); font-size:1.0625rem; line-height:1.55;
+  font-optical-sizing:auto; min-height:100vh; position:relative;
+  transition:background .35s, color .35s;
 }
-a{color:var(--neon2); text-decoration:none}
-.wrap{max-width:72rem; margin:0 auto; padding:0 1.2rem 6rem}
-.mono{font-family:'Courier Prime','Courier New',monospace}
-.hand{font-family:'Caveat',cursive}
+body::before{ /* paper grain */
+  content:""; position:fixed; inset:0; pointer-events:none; z-index:0; opacity:.5; mix-blend-mode:multiply;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .38 0 0 0 0 .28 0 0 0 .18 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  opacity:.22; mix-blend-mode:screen;
+}
+a{color:inherit; text-decoration:underline; text-decoration-color:var(--kraft); text-underline-offset:.14em; text-decoration-thickness:.08em}
+a:hover{text-decoration-color:var(--sticker)}
+img{max-width:100%}
+button{font:inherit; color:inherit}
+:focus-visible{outline:3px solid var(--sticker); outline-offset:3px; border-radius:2px}
+.wrap{position:relative; z-index:1; max-width:76rem; margin:0 auto; padding:0 clamp(1rem,3vw,2.4rem) 5rem}
+.hand{font-family:var(--hand)}
+.prose{max-width:var(--measure)}
+.prose p{margin:0 0 1.05em; font-size:1.125rem; line-height:1.6}
+.prose p.lead{font-size:1.35rem; line-height:1.45; font-style:italic; color:var(--ink-2)}
+.deck,.standfirst{color:var(--ink-2)}
+.prose p.dpara.first::first-letter, .prose p.feature-lead::first-letter{
+  float:left; font-family:var(--display); font-weight:800; font-size:4.6em; line-height:.78;
+  padding:.08em .12em 0 0; color:var(--sticker);
+}
+h1,h2,h3,h4{font-family:var(--display); font-weight:700; line-height:1.02; letter-spacing:-.015em; text-wrap:balance}
 
-/* ============ MASTHEAD ============ */
-.masthead{text-align:center; padding:2.6rem 0 1.6rem; position:relative}
-.masthead .tube{
-  font-family:'Monoton',cursive; font-size:clamp(1.5rem,4.8vw,3.6rem);
-  color:#ffd9e6; letter-spacing:.05em; line-height:1.15;
-  text-shadow:0 0 4px #fff6f9, 0 0 11px #ff9dbd, 0 0 24px #ff5c8a, 0 0 60px #ff2467;
-  animation:buzz 7s infinite;
+/* ---- masthead ---- */
+.masthead{display:grid; grid-template-columns:1fr auto; align-items:end; gap:1rem 2rem; padding:1.6rem 0 1rem}
+@media(max-width:700px){.masthead{grid-template-columns:1fr}}
+.logo{display:inline-flex; align-items:baseline; gap:.5rem; text-decoration:none; color:inherit}
+.logo .word{
+  font-family:var(--display); font-weight:800; font-stretch:80%; font-size:clamp(2.6rem,7.5vw,5.4rem);
+  line-height:.85; letter-spacing:-.04em; text-transform:lowercase;
 }
-@keyframes buzz{0%,91%,94%,100%{opacity:1} 92%,93%{opacity:.62}}
-.masthead .under{
-  display:inline-flex; gap:1.2rem; align-items:center; margin-top:.8rem; flex-wrap:wrap; justify-content:center;
-  font-family:'Courier Prime',monospace; font-size:.72rem; letter-spacing:.32em;
-  color:var(--text-dim); text-transform:uppercase;
+.logo .word b{font-weight:800; background:linear-gradient(90deg, var(--sticker), var(--sticker-2) 55%, #ffd23f); -webkit-background-clip:text; background-clip:text; color:transparent}
+.logo .badge{
+  width:1.1em; height:1.1em; border-radius:50%; align-self:center; flex:0 0 auto; font-size:clamp(2rem,5.6vw,4rem);
+  background:radial-gradient(circle, var(--sticker-2) 0 27%, #0a0808 28% 100%); box-shadow:0 0 0 1px rgba(255,255,255,.12), 0 6px 16px rgba(0,0,0,.6);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.08);
+  position:relative; animation:turn 9s linear infinite;
 }
-.masthead .under .dot{color:var(--neon)}
-.monday-note{position:absolute; right:0; top:2.2rem}
-@media(max-width:1000px){.monday-note{display:none}}
-.blogstrip{
-  display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:.6rem;
-  border-top:2px solid var(--wood-hi); border-bottom:2px solid var(--wood-lo);
-  padding:.55rem .2rem; margin-bottom:2.2rem;
-  font-family:'Courier Prime',monospace; font-size:.74rem; letter-spacing:.22em;
-  text-transform:uppercase; color:var(--text-dim);
+.logo .badge::after{content:""; position:absolute; inset:0; border-radius:50%;
+  background:repeating-radial-gradient(circle, transparent 0 2px, rgba(255,255,255,.045) 2px 3px)}
+@media(prefers-reduced-motion:reduce){.logo .badge{animation:none}}
+.masthead .strap{font-family:var(--body); font-style:italic; font-size:1.05rem; color:var(--ink-2); margin-top:.5rem; max-width:34rem}
+.masthead .tools{display:flex; gap:.6rem; align-items:center; justify-self:end}
+.open-sign{font-family:var(--hand); font-size:1.15rem; color:var(--marker-light); transform:rotate(-2deg); display:inline-block; text-shadow:0 0 14px color-mix(in srgb, var(--marker-light) 60%, transparent)}
+.stats-row{
+  display:flex; flex-wrap:wrap; gap:.4rem 2.2rem; align-items:baseline; padding:.8rem 1rem .9rem; margin:.4rem 0 .2rem;
+  background:var(--card); color:#5b5044; font-family:var(--display); font-size:.95rem; box-shadow:var(--shadow);
+  -webkit-mask:linear-gradient(#000,#000) top/100% calc(100% - 7px) no-repeat, radial-gradient(circle at 7px 100%, transparent 0 4px, #000 4.5px) bottom/14px 7px repeat-x;
+  mask:linear-gradient(#000,#000) top/100% calc(100% - 7px) no-repeat, radial-gradient(circle at 7px 100%, transparent 0 4px, #000 4.5px) bottom/14px 7px repeat-x;
 }
-.blogstrip a{color:var(--text)}
-.blogstrip a:hover{color:var(--neon2)}
-.blogstrip .nav-active{color:var(--neon2)}
-.blogstrip .navlinks{display:flex; gap:2.6rem; align-items:center}
+.stats-row .stat .n{color:#1f1a15}
+.stats-row .stat .n{font-weight:800; color:#1f1a15; font-size:1.15rem; margin-right:.3rem; font-variant-numeric:tabular-nums}
+.stats-row .lede{flex:1 1 100%; font-family:var(--body); font-style:italic; margin-bottom:-.2rem}
+@media(min-width:900px){.stats-row .lede{flex:0 1 auto; margin-right:auto}}
+nav.blogstrip{
+  display:flex; gap:1.4rem; align-items:center; flex-wrap:wrap; padding:.7rem 0; margin-bottom:2rem;
+  border-top:1px solid var(--rule); border-bottom:3px double var(--rule);
+  font-family:var(--display); font-weight:600; font-size:1rem;
+}
+nav.blogstrip a{text-decoration:none; padding:.2rem 0; border-bottom:2px solid transparent}
+nav.blogstrip a:hover,nav.blogstrip a.nav-active{border-bottom-color:var(--sticker)}
+nav.blogstrip .right{margin-left:auto; font-family:var(--body); font-style:italic; font-weight:400; color:var(--ink-2)}
 
-/* ============ SPOTLIGHT ============ */
-.spotlight{
-  position:relative; margin:2.4rem 0 3rem; padding:1.6rem 1.4rem 1.2rem;
-  background:linear-gradient(180deg,#241408,#1a0e05);
-  border:1px solid #6b4c2e; border-top:none;
-  box-shadow:inset 0 2px 0 rgba(255,220,150,.08), 0 14px 34px rgba(0,0,0,.5);
-}
-.spotlight::before{
-  content:""; position:absolute; top:-2px; left:-6px; right:-6px; height:10px;
-  background:repeating-linear-gradient(90deg,#ff5c8a 0 14px,#241c12 14px 18px,#59e6b3 18px 32px,#241c12 32px 36px);
-  border-radius:6px; box-shadow:0 2px 8px rgba(0,0,0,.6);
-}
-.spotlight h2{
-  font-size:.78rem; letter-spacing:.34em; text-transform:uppercase; color:var(--neon2);
-  text-shadow:0 0 10px rgba(89,230,179,.55); margin:.4rem 0 1rem;
-  font-family:'Courier Prime',monospace;
-}
-.spotlight .name{
-  font-family:'Alfa Slab One',serif; font-weight:400; color:#f2e7cf;
-  font-size:clamp(1.5rem,4vw,2.6rem); line-height:1.05; margin-bottom:.9rem;
-  text-shadow:2px 3px 0 rgba(0,0,0,.55);
-}
-.spotlight .note{color:var(--text-dim); font-size:.95rem; max-width:46rem}
-
-/* ============ SHELVES ============ */
-.shelf-section{margin:3.4rem 0}
-.shelf-head{display:flex; align-items:flex-end; gap:1rem; margin-bottom:.4rem; flex-wrap:wrap}
-.divider{
-  background:linear-gradient(180deg,#e9e2d0,#d9cfb4);
-  color:var(--ink); padding:1.05rem 1.3rem .55rem;
-  font-family:'Alfa Slab One',serif; font-size:1.02rem; letter-spacing:.05em;
-  border-radius:4px 4px 0 0; transform:rotate(-.6deg);
-  box-shadow:0 -2px 0 rgba(0,0,0,.25), inset 0 3px 0 #fff8;
-  position:relative; min-width:11rem;
-}
-.divider .count{
-  display:block; font-family:'Courier Prime',monospace; font-size:.62rem;
-  letter-spacing:.3em; color:var(--ink-soft); margin-top:.2rem;
-}
-.shelf-sub{color:var(--text-dim); font-size:.85rem; font-style:italic; padding-bottom:.5rem}
-.crate{
-  background:linear-gradient(180deg,#120b05,#0d0703);
-  border:2px solid var(--wood); border-radius:3px;
-  box-shadow:inset 0 14px 30px rgba(0,0,0,.75), inset 0 -6px 12px rgba(0,0,0,.6);
-  padding:1.6rem 1.1rem 1.2rem; position:relative; overflow-x:auto;
-}
-.crate::before{
-  content:""; position:absolute; left:0; right:0; bottom:0; height:1.15rem;
-  background:linear-gradient(180deg,var(--wood-hi),var(--wood-lo));
-  border-top:1px solid #8a6537;
-}
-.sleeves{
-  display:grid; grid-template-columns:repeat(auto-fill,minmax(158px,1fr)); gap:1.15rem .9rem;
-  padding-bottom:.4rem;
-}
-
-/* ============ SLEEVE ============ */
-.sleeve{
-  position:relative; background:var(--sleeve); border-radius:2px; cursor:pointer;
-  box-shadow:0 2px 4px rgba(0,0,0,.55), 0 10px 18px rgba(0,0,0,.35);
-  transition:transform .22s cubic-bezier(.2,.9,.3,1.4), box-shadow .22s;
-  transform:rotate(var(--tilt,0deg));
-  outline:none;
-}
-.sleeve:nth-child(3n+1){--tilt:-1.3deg}
-.sleeve:nth-child(3n+2){--tilt:.9deg}
-.sleeve:nth-child(5n+3){--tilt:-.5deg}
-.sleeve:hover,.sleeve:focus-visible{
-  transform:rotate(0) translateY(-10px) scale(1.05);
-  box-shadow:0 6px 8px rgba(0,0,0,.5), 0 26px 40px rgba(0,0,0,.55);
-  z-index:3;
-}
-.sleeve img{display:block; width:100%; aspect-ratio:1; object-fit:cover; background:#cfc5ad}
-.sleeve.vintage img{filter:sepia(.42) saturate(.8) brightness(.92)}
-.sleeve .spine{
-  padding:.5rem .55rem .55rem; color:var(--ink); background:var(--sleeve);
-  border-top:1px solid #cfc5ad;
-}
-.sleeve .artist{font-weight:700; font-size:.8rem; line-height:1.15; letter-spacing:-.01em}
-.sleeve .title{font-size:.76rem; font-style:italic; color:var(--ink-soft); line-height:1.2}
-.sleeve .tag{
-  position:absolute; top:-9px; right:-7px; z-index:2; transform:rotate(6deg);
-  font-family:'Courier Prime',monospace; font-size:.56rem; font-weight:700;
-  letter-spacing:.14em; text-transform:uppercase; color:#241c12;
-  background:var(--sticker); padding:.3rem .5rem;
-  box-shadow:0 2px 5px rgba(0,0,0,.45);
-  transition:transform .22s; max-width:85%; overflow-wrap:break-word;
-}
-.sleeve:hover .tag{transform:rotate(2deg) scale(1.08)}
-.sleeve.vintage .tag{background:var(--sticker-tan); color:#f6ecd6}
-.sleeve .hype{
-  position:absolute; bottom:2.35rem; left:-6px; transform:rotate(-7deg);
-  background:var(--sticker); color:var(--ink);
-  font-family:'Courier Prime',monospace; font-weight:700; font-size:.66rem;
-  padding:.14rem .42rem; box-shadow:0 2px 4px rgba(0,0,0,.4);
-}
-.sleeve.vintage .hype{background:var(--aged); color:#5a4d3a}
-.sleeve .hand-note{
-  position:absolute; left:50%; bottom:2.5rem; transform:translateX(-50%) rotate(-2deg);
-  color:#3b2f1e; font-family:'Caveat',cursive; font-size:.95rem; white-space:nowrap;
-  text-shadow:0 1px 0 #fff9; pointer-events:none;
-}
-.starburst{
-  position:absolute; top:-16px; left:-14px; z-index:2; width:64px; height:64px;
-  display:grid; place-items:center; transform:rotate(-12deg);
-  color:#fff; font-family:'Courier Prime',monospace; font-size:.5rem; font-weight:700;
-  letter-spacing:.06em; text-align:center; line-height:1.1;
-  background:var(--sticker-red);
-  clip-path:polygon(50% 0,61% 12%,76% 6%,79% 22%,95% 24%,88% 38%,100% 50%,88% 62%,95% 76%,79% 78%,76% 94%,61% 88%,50% 100%,39% 88%,24% 94%,21% 78%,5% 76%,12% 62%,0 50%,12% 38%,5% 24%,21% 22%,24% 6%,39% 12%);
-  text-shadow:0 1px 2px rgba(0,0,0,.5);
-}
-
-/* ============ PULL-OUT MODAL ============ */
-.modal-back{
-  position:fixed; inset:0; background:rgba(8,4,1,.82); backdrop-filter:blur(3px);
-  display:none; align-items:center; justify-content:center; z-index:50; padding:1.2rem;
-}
-.modal-back.open{display:flex}
-.modal{
-  display:grid; grid-template-columns:minmax(220px,320px) minmax(280px,500px);
-  gap:0; max-width:56rem; width:100%; max-height:88vh; overflow:auto;
-  background:linear-gradient(180deg,#241408,#160b04);
-  border:1px solid #6b4c2e; border-radius:4px;
-  box-shadow:0 40px 90px rgba(0,0,0,.7);
-}
-@media(max-width:760px){.modal{grid-template-columns:1fr}}
-.vinyl-side{
-  position:relative; padding:2rem 1.4rem; display:grid; place-items:center; overflow:hidden;
-  background:
-    radial-gradient(circle at 50% 40%, rgba(255,200,120,.05), transparent 60%),
-    repeating-linear-gradient(45deg, rgba(0,0,0,.15) 0 2px, transparent 2px 4px);
-}
-.the-record{position:relative; width:min(100%,280px); aspect-ratio:1}
-.sleeve-big{
-  position:absolute; inset:0; z-index:2; border-radius:2px; overflow:hidden;
-  box-shadow:0 12px 30px rgba(0,0,0,.6);
-}
-.sleeve-big img{width:100%; height:100%; object-fit:cover; display:block}
-.sleeve-big .corner{
-  position:absolute; inset:0; box-shadow:inset 0 0 34px rgba(60,35,8,.35);
-  border:1px solid rgba(255,240,200,.14);
+/* ---- the record (hero + edition head + modal) ---- */
+.record{position:relative; width:min(100%,520px); aspect-ratio:1.42; margin:0 auto}
+.record .sleeve-big{position:absolute; left:0; top:0; width:70.4%; height:100%; z-index:2; overflow:hidden; border-radius:2px; background:var(--card); box-shadow:var(--shadow)}
+.record .sleeve-big img{width:100%; height:100%; object-fit:cover; display:block}
+.record .sleeve-big .corner{position:absolute; inset:0; border:1px solid rgba(255,245,220,.25); box-shadow:inset 0 0 40px rgba(60,35,8,.28)}
+.record .sleeve-big::after{ /* a strip of tape */
+  content:""; position:absolute; top:-6px; left:38%; width:24%; height:18px; background:var(--tape);
+  transform:rotate(-2deg); box-shadow:0 1px 2px rgba(0,0,0,.15);
 }
 .disc{
-  position:absolute; z-index:1; top:12%; left:0; width:76%; aspect-ratio:1; border-radius:50%;
+  position:absolute; z-index:1; top:4%; left:3%; width:64.8%; aspect-ratio:1; border-radius:50%;
   background:
-    radial-gradient(circle at 50% 50%, #0c0c0e 0 15.5%, transparent 15.8%),
-    repeating-radial-gradient(circle at 50% 50%, #111114 0 1.6px, #191a20 1.6px 3.4px);
-  box-shadow:0 8px 22px rgba(0,0,0,.65);
-  transform:translateX(-38%);   /* tucked behind the sleeve */
-  transition:transform .5s cubic-bezier(.2,.9,.25,1);
+    radial-gradient(circle at 50% 50%, var(--vinyl) 0 15.5%, transparent 15.8%),
+    repeating-radial-gradient(circle at 50% 50%, #121010 0 1.4px, #1d1a1a 1.4px 3.2px);
+  box-shadow:0 10px 24px rgba(0,0,0,.45);
+  transform:translateX(0);
+  transition:transform .9s cubic-bezier(.2,.8,.2,1);
 }
-.modal-back.open .disc{transform:translateX(18%)}  /* slid out, still inside the column */
-.modal-back.open .disc.spin{animation:spin 7s linear infinite}
-@keyframes spin{from{transform:translateX(18%) rotate(0)} to{transform:translateX(18%) rotate(360deg)}}
 .disc::after{
-  content:attr(data-label);
-  position:absolute; inset:33%; border-radius:50%;
-  background:radial-gradient(circle at 38% 32%, #f0a4a4, #c8442e 70%);
-  display:grid; place-items:center; text-align:center;
-  font-family:'Courier Prime',monospace; font-size:.5rem; font-weight:700; color:#2a0e08;
-  letter-spacing:.06em; line-height:1.25; padding:.4rem;
-  box-shadow:inset 0 0 0 1px rgba(0,0,0,.25);
+  content:attr(data-label); position:absolute; inset:32%; border-radius:50%;
+  background:radial-gradient(circle at 38% 32%, #ff9a5c, var(--sticker) 68%);
+  display:grid; place-items:center; text-align:center; padding:.5rem;
+  font-family:var(--display); font-weight:800; font-size:.62rem; line-height:1.2; letter-spacing:.02em; color:var(--sticker-ink);
+  text-transform:uppercase; box-shadow:inset 0 0 0 1px rgba(0,0,0,.2);
 }
-.disc::before{
-  content:""; position:absolute; z-index:2; left:50%; top:50%; width:9px; height:9px;
-  transform:translate(-50%,-50%); border-radius:50%; background:#160b04;
-  box-shadow:inset 0 1px 2px #000;
+.disc::before{content:""; position:absolute; z-index:2; left:50%; top:50%; width:9px; height:9px; transform:translate(-50%,-50%);
+  border-radius:50%; background:var(--paper); box-shadow:inset 0 1px 2px #000}
+.record.out .disc{transform:translateX(50%)}
+.record.out .disc.spin{animation:spin 6s linear infinite; transform:translateX(50%)}
+@keyframes spin{from{transform:translateX(50%) rotate(0)} to{transform:translateX(50%) rotate(360deg)}}
+@keyframes turn{to{transform:rotate(360deg)}}
+.record .arm{ /* tonearm */
+  position:absolute; z-index:3; right:1%; top:-6%; width:5px; height:60%; transform-origin:top center;
+  background:linear-gradient(180deg,#d9d2c4,#8d867a); border-radius:3px; transform:rotate(-24deg);
+  transition:transform .8s .5s cubic-bezier(.3,.7,.2,1); opacity:0;
+  box-shadow:0 2px 4px rgba(0,0,0,.3);
 }
-.notes-side{padding:2rem 1.8rem 1.6rem; border-left:1px solid #3a2a1a; min-width:0}
-@media(max-width:760px){.notes-side{border-left:none; border-top:1px solid #3a2a1a}}
-.notes-side .kick{
-  font-family:'Courier Prime',monospace; font-size:.62rem; letter-spacing:.3em;
-  text-transform:uppercase; color:var(--neon2); margin-bottom:.5rem;
+.record .arm::before{content:""; position:absolute; top:-10px; left:50%; width:22px; height:22px; transform:translateX(-50%); border-radius:50%; background:#6a6256; box-shadow:inset 0 0 0 4px #b9b1a2}
+.record .arm::after{content:""; position:absolute; bottom:-6px; left:50%; width:14px; height:26px; transform:translateX(-50%) rotate(12deg); background:#2c2622; border-radius:2px}
+.record.out .arm{opacity:1; transform:rotate(-6deg)}
+@media(prefers-reduced-motion:reduce){.disc,.record .arm{transition:none}.record.out .disc.spin{animation:none}}
+
+/* ---- colour band (hero + edition head) ---- */
+[data-band]{position:relative; margin:0 calc(50% - 50vw) 0; padding:clamp(1.6rem,4vw,3.4rem) calc(50vw - 50% + clamp(1rem,3vw,2.4rem)) clamp(1.8rem,4vw,3.6rem);
+  background:
+    radial-gradient(ellipse 55% 70% at 88% 8%, rgba(255,255,255,.22), transparent 60%),
+    radial-gradient(ellipse 60% 50% at 0% 100%, rgba(0,0,0,.22), transparent 60%),
+    linear-gradient(118deg, var(--sticker) 0%, var(--sticker) 38%, var(--sticker-2) 100%);
+  color:var(--accent-ink); overflow:hidden; box-shadow:0 30px 60px -30px rgba(0,0,0,.9);}
+[data-band] .kick{color:var(--accent-ink); opacity:.85}
+[data-band] .kick b{color:var(--accent-ink); text-decoration:underline; text-decoration-thickness:.12em; text-underline-offset:.15em}
+[data-band] .deck,[data-band] .standfirst{color:var(--accent-ink); opacity:.92}
+[data-band] .standfirst{border-left-color:var(--accent-ink)}
+[data-band] h1,[data-band] h2{color:var(--accent-ink)}
+[data-band] h2 a:hover,[data-band] h1:hover{color:var(--accent-ink); opacity:.85}
+[data-band] .btn{background:var(--accent-ink); color:var(--sticker); border-color:var(--accent-ink)}
+[data-band] .btn.ghost{background:transparent; color:var(--accent-ink)}
+[data-band] .btn.ghost:hover{background:rgba(255,255,255,.18)}
+[data-band] .record .sleeve-big{box-shadow:0 2px 3px rgba(0,0,0,.35), 0 30px 50px -18px rgba(0,0,0,.6)}
+[data-band] .disc::after{background:radial-gradient(circle at 38% 32%, #fff4e0, var(--card) 68%); color:#1a0f05}
+.ghost-no{position:absolute; right:-.04em; bottom:-.26em; z-index:0; pointer-events:none; user-select:none;
+  font-family:var(--display); font-weight:800; font-stretch:80%; font-size:clamp(9rem,28vw,26rem); line-height:1; letter-spacing:-.06em;
+  color:var(--accent-ink); opacity:.14; mix-blend-mode:multiply}
+[data-band] > *{position:relative; z-index:1}
+[data-band] > .ghost-no{position:absolute; z-index:0}
+/* conveyor belt of this week's sleeves */
+.belt{margin:0 calc(50% - 50vw); background:var(--vinyl); padding:.9rem 0 1.9rem; overflow:hidden; position:relative;
+  box-shadow:inset 0 12px 20px -12px rgba(0,0,0,.8), inset 0 -12px 20px -12px rgba(0,0,0,.8)}
+.belt::before,.belt::after{content:""; position:absolute; top:0; bottom:0; width:12%; z-index:2; pointer-events:none}
+.belt::before{left:0; background:linear-gradient(90deg,var(--vinyl),transparent)}
+.belt::after{right:0; background:linear-gradient(270deg,var(--vinyl),transparent)}
+.belt-track{display:flex; gap:.7rem; width:max-content; animation:belt 60s linear infinite}
+.belt:hover .belt-track{animation-play-state:paused}
+@keyframes belt{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.belt-track{animation:none}}
+.belt img{width:88px; height:88px; object-fit:cover; border-radius:2px; box-shadow:0 2px 4px rgba(0,0,0,.6); transform:rotate(var(--r,0deg)); flex:0 0 auto; background:var(--card)}
+.belt img:nth-child(3n){--r:1.5deg}.belt img:nth-child(3n+1){--r:-1.2deg}.belt img:nth-child(5n){--r:2.2deg}
+.belt-label{position:absolute; right:calc(50vw - 50% + 1.2rem); bottom:.3rem; z-index:3; font-family:var(--hand); font-size:.95rem; color:var(--card); opacity:.8; pointer-events:none; text-shadow:0 1px 3px rgba(0,0,0,.8)}
+
+/* ---- hero (front) ---- */
+.hero{display:grid; grid-template-columns:minmax(280px,520px) 1fr; gap:clamp(1.5rem,4vw,3.5rem); align-items:center; margin:1rem calc(50% - 50vw) 0}
+@media(max-width:860px){.hero{grid-template-columns:1fr}}
+.hero .record{width:100%}
+.kick{font-family:var(--display); font-weight:600; font-size:.95rem; color:var(--ink-2); margin-bottom:.6rem}
+.kick b{color:var(--sticker-2)}
+.hero h2{font-size:clamp(2.2rem,5.4vw,4.4rem); font-weight:800; margin:0 0 .7rem; font-stretch:92%}
+.hero h2 a{text-decoration:none}
+.hero h2 a:hover{color:var(--sticker)}
+.deck{font-size:1.3rem; line-height:1.4; font-style:italic; color:var(--ink-2); max-width:40rem; margin-bottom:1.3rem}
+.actions{display:flex; gap:.8rem; flex-wrap:wrap; align-items:center}
+.btn{display:inline-flex; align-items:center; gap:.5rem; padding:.7rem 1.15rem; border-radius:999px; text-decoration:none;
+  font-family:var(--display); font-weight:700; font-size:.98rem; border:2px solid var(--ink); background:var(--ink); color:#1a1512;
+  transition:transform .15s, background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn .dot{width:.65em; height:.65em; border-radius:50%; background:var(--spotify)}
+.btn.ghost{background:transparent; color:var(--ink)}
+.btn.ghost:hover{background:rgba(255,255,255,.08)}
+.spotify-btn{display:inline-flex; align-items:center; gap:.5rem; padding:.6rem 1.05rem; border-radius:999px; text-decoration:none;
+  font-family:var(--display); font-weight:700; font-size:.95rem; background:var(--spotify); color:#06220f}
+.spotify-btn:hover{filter:brightness(1.06)}
+.ghost-btn{display:inline-flex; align-items:center; gap:.45rem; padding:.6rem 1rem; border-radius:999px; text-decoration:none;
+  font-family:var(--display); font-weight:700; font-size:.9rem; border:1.5px solid currentColor}
+
+/* ---- feature essay ---- */
+.feature{margin:3rem 0 3.5rem; padding-top:0}
+.feature .aside{font-size:1rem; color:var(--ink-2); margin-bottom:1.2rem; font-style:italic}
+.feature .aside .rubric{font-style:normal; display:inline; margin-right:.5rem}
+.feature h3{font-size:clamp(1.6rem,3.4vw,2.4rem); margin:.2rem 0 1rem}
+.srcs{font-size:.95rem; color:var(--ink-2); border-top:1px solid var(--rule); padding-top:.7rem; margin-top:1.2rem; font-style:italic}
+.srcs a{white-space:nowrap}
+.rubric{font-family:var(--display); font-weight:700; font-size:.9rem; color:var(--sticker-2); margin-bottom:.3rem}
+
+/* ---- edition head ---- */
+.edhead{display:grid; grid-template-columns:minmax(260px,440px) 1fr; gap:clamp(1.4rem,4vw,3rem); align-items:center; margin:0 calc(50% - 50vw)}
+@media(max-width:800px){.edhead{grid-template-columns:1fr}}
+.edhead .record{width:100%}
+.edhead h1{font-size:clamp(2.1rem,5vw,4rem); font-weight:800; margin:0 0 .8rem; font-stretch:92%}
+.edhead .deck{margin-bottom:1rem}
+.standfirst{font-size:1.2rem; line-height:1.5; max-width:42rem; margin:1rem 0 1.2rem; padding-left:1rem; border-left:4px solid var(--sticker)}
+
+/* ---- divider cards + crates ---- */
+.shelf-section,.spotlight{margin:3.2rem 0}
+.divider{
+  position:relative; display:inline-block; max-width:100%; background:var(--card); padding:.9rem 1.4rem .7rem 1.2rem;
+  border-radius:3px 14px 3px 3px; transform:rotate(-1deg); box-shadow:var(--shadow); margin-left:.4rem;
+  font-family:var(--hand); font-size:clamp(1.25rem,2.6vw,1.75rem); line-height:1; letter-spacing:.01em; color:#1d3f7c;
 }
-.notes-side h3{font-family:'Alfa Slab One',serif; font-weight:400; color:#f2e7cf;
-  font-size:1.45rem; line-height:1.15; margin-bottom:.15rem}
-.notes-side h3 .t{display:block; font-family:'Caveat',cursive; font-size:1.5rem;
-  color:var(--neon); transform:rotate(-1deg); margin-top:.1rem}
-.facts{font-family:'Courier Prime',monospace; font-size:.68rem; color:var(--text-dim);
-  letter-spacing:.05em; margin:.6rem 0 1rem; line-height:1.7}
-.facts b{color:var(--text)}
-.notes-side p.body{font-size:.98rem; line-height:1.65; color:#e8dcc8; margin-bottom:1rem}
-blockquote.press{
-  background:var(--paper); color:var(--ink); padding:.8rem 1rem .7rem; margin:0 0 1.1rem;
-  transform:rotate(-.8deg); font-style:italic; font-size:.92rem; line-height:1.5;
-  box-shadow:0 6px 14px rgba(0,0,0,.45);
-  clip-path:polygon(0 3%,4% 0,98% 1%,100% 96%,95% 100%,2% 99%);
+.divider::before{content:""; position:absolute; top:-8px; left:14%; width:30%; height:14px; background:var(--tape); transform:rotate(-1.5deg)}
+.divider .count{display:block; font-family:var(--display); font-weight:700; font-size:.78rem; letter-spacing:.06em; color:var(--ink-2); margin-top:.4rem}
+.shelf-head{display:flex; align-items:flex-end; gap:1.2rem; flex-wrap:wrap; margin-bottom:-.2rem; position:relative; z-index:2}
+.bin-sub{font-size:.95rem; font-style:italic; color:var(--ink-2); padding-bottom:.6rem}
+.shelf-note{font-family:var(--hand); font-size:1.1rem; color:var(--marker-light); transform:rotate(.6deg); padding-bottom:.7rem; max-width:34rem}
+.crate{
+  position:relative; background:
+    linear-gradient(180deg, rgba(255,255,255,.05), transparent 30%),
+    linear-gradient(180deg,#24180f,#0c0908 70%);
+  border:4px solid var(--wood); border-radius:5px; outline:1px solid rgba(255,220,160,.12); outline-offset:-6px;
+  box-shadow:inset 0 18px 40px rgba(0,0,0,.75), inset 0 0 140px -10px color-mix(in srgb, var(--sticker) 42%, transparent), 0 24px 50px -20px rgba(0,0,0,.9);
+  padding:1.6rem 1rem 1.4rem; color:var(--ink);
 }
-.clipping{
-  background:var(--aged); color:var(--ink); display:inline-block; padding:.55rem .8rem .5rem;
-  transform:rotate(.7deg); box-shadow:0 5px 12px rgba(0,0,0,.4); margin-bottom:1.1rem;
-  clip-path:polygon(1% 0,99% 2%,100% 97%,2% 100%);
+.crate::after{content:""; position:absolute; left:0; right:0; bottom:0; height:1.1rem; background:repeating-linear-gradient(90deg, rgba(0,0,0,.08) 0 3px, transparent 3px 11px), linear-gradient(180deg,var(--wood),var(--wood-2)); border-top:1px solid var(--kraft); border-radius:0 0 2px 2px}
+.crate-bar{position:absolute; top:-.9rem; right:1rem; z-index:3; display:flex; gap:.4rem}
+.crate-bar button{
+  display:inline-grid; place-items:center; width:2.1rem; height:2.1rem; border-radius:50%; cursor:pointer;
+  border:1px solid var(--kraft); background:var(--card); color:#1f1a15; font-family:var(--display); font-weight:700; box-shadow:0 2px 6px rgba(0,0,0,.3);
 }
-.clipping .from{font-family:'Courier Prime',monospace; font-size:.6rem; letter-spacing:.22em;
-  text-transform:uppercase; color:#7a6a34; margin-bottom:.25rem}
-.clipping a{color:#8a2d18; font-weight:700; font-size:.88rem; border-bottom:2px solid #c8442e}
-.clipping .outlet{display:block; font-size:.72rem; color:#5a4d3a; margin-top:.15rem}
+.crate-bar button:hover{background:var(--sticker); color:var(--sticker-ink)}
+.crate-bar .view{width:auto; padding:0 .8rem; border-radius:999px; font-size:.85rem}
+.crate[data-view="grid"] .crate-bar .nav{display:none}
+.sleeves{display:grid; grid-template-columns:repeat(auto-fill,minmax(150px,1fr)); gap:1.3rem 1rem; padding:.4rem .2rem .6rem}
+/* the flip view: records standing in a crate, in perspective */
+.crate[data-view="flip"] .sleeves{
+  display:flex; align-items:flex-end; gap:0; overflow-x:auto; overflow-y:hidden; overscroll-behavior-x:contain; scroll-snap-type:x mandatory;
+  perspective:1100px; perspective-origin:50% 40%; padding:1.6rem calc(50% - 95px) 1.2rem; scrollbar-width:none;
+}
+.crate[data-view="flip"] .sleeves::-webkit-scrollbar{display:none}
+.crate[data-view="flip"] .sleeve{
+  flex:0 0 190px; scroll-snap-align:center; margin-right:-96px; transform-style:preserve-3d;
+  transform:rotateY(calc(var(--d,0) * 58deg)) translateZ(calc(var(--a,0) * -200px)) translateY(calc(var(--a,0) * 18px));
+  z-index:calc(100 - var(--zi,0)); opacity:calc(1 - var(--a,0) * .45);
+  transition:transform .25s, opacity .25s;
+}
+.crate[data-view="flip"] .sleeve:last-child{margin-right:0}
+.crate[data-view="flip"] .sleeve:hover,.crate[data-view="flip"] .sleeve:focus-visible{transform:rotateY(calc(var(--d,0) * 58deg)) translateZ(calc(var(--a,0) * -200px)) translateY(-10px); z-index:200}
+.crate[data-view="flip"] .sleeve .hand-note{display:none}
+.crate.few[data-view="flip"] .sleeves{justify-content:center; padding-inline:1rem}
+.crate.few[data-view="flip"] .sleeve{scroll-snap-align:none}
+
+.crate[data-view="grid"] .sleeve{transform:rotate(var(--tilt,0deg)) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)); transform-style:preserve-3d}
+.crate[data-view="grid"] .sleeves{perspective:900px}
+
+/* ---- sleeve ---- */
+.sleeve{
+  position:relative; background:var(--card); border-radius:2px; cursor:pointer; outline:none; color:#1f1a15;
+  box-shadow:0 1px 2px rgba(0,0,0,.5), 0 12px 20px -8px rgba(0,0,0,.6);
+  transition:transform .2s cubic-bezier(.2,.9,.3,1.3), box-shadow .2s; transform:rotate(var(--tilt,0deg));
+}
+.crate[data-view="grid"] .sleeve:nth-child(3n+1){--tilt:-1deg}
+.crate[data-view="grid"] .sleeve:nth-child(3n+2){--tilt:.8deg}
+.crate[data-view="grid"] .sleeve:hover,.crate[data-view="grid"] .sleeve:focus-visible{transform:rotate(0) translateY(-8px) scale(1.04); z-index:3; box-shadow:0 4px 6px rgba(0,0,0,.4), 0 26px 40px -10px rgba(0,0,0,.7)}
+.sleeve img{display:block; width:100%; aspect-ratio:1; object-fit:cover; background:var(--card-2)}
+.sleeve.vintage img{filter:sepia(.45) saturate(.75) contrast(.95)}
+.sleeve .spine{padding:.5rem .55rem .55rem; border-top:1px solid rgba(0,0,0,.08)}
+.sleeve .artist{font-family:var(--display); font-weight:700; font-size:.86rem; line-height:1.1; letter-spacing:-.01em}
+.sleeve .title{font-size:.86rem; font-style:italic; color:#5b5044; line-height:1.2; margin-top:.1rem}
+.sleeve .tag{
+  position:absolute; top:-8px; right:-7px; z-index:2; transform:rotate(5deg); max-width:86%; overflow-wrap:anywhere;
+  font-family:var(--display); font-weight:800; font-size:.66rem; letter-spacing:.02em; line-height:1.05; text-transform:lowercase;
+  padding:.32rem .5rem; border-radius:2px; box-shadow:0 2px 5px rgba(0,0,0,.4); transition:transform .2s;
+}
+.sleeve:hover .tag{transform:rotate(1deg) scale(1.06)}
+.sleeve .hype{position:absolute; left:-6px; bottom:2.5rem; transform:rotate(-6deg); z-index:2;
+  background:var(--sticker); color:var(--sticker-ink); font-family:var(--display); font-weight:800; font-size:.72rem; padding:.16rem .45rem; border-radius:2px; box-shadow:0 2px 4px rgba(0,0,0,.35); font-variant-numeric:tabular-nums}
+.sleeve.vintage .hype{background:var(--kraft); color:#1a0f05}
+.sleeve.vintage::after{content:"from the vault"; position:absolute; left:.45rem; top:.45rem; z-index:2; font-family:var(--hand); font-size:.78rem; color:#fff6dc; text-shadow:0 1px 2px rgba(0,0,0,.6); transform:rotate(-4deg)}
+.sleeve .hand-note{position:absolute; left:50%; bottom:2.6rem; transform:translateX(-50%) rotate(-2deg); z-index:2; pointer-events:none; white-space:nowrap; max-width:92%; overflow:hidden; text-overflow:ellipsis;
+  font-family:var(--hand); font-size:.9rem; color:#fff6dc; text-shadow:0 1px 3px rgba(0,0,0,.8)}
+.starburst{
+  position:absolute; top:-14px; left:-12px; z-index:2; width:66px; height:66px; display:grid; place-items:center; transform:rotate(-12deg);
+  color:#fff; font-family:var(--display); font-weight:800; font-size:.6rem; line-height:1.05; text-align:center; letter-spacing:.02em;
+  background:var(--sticker); text-shadow:0 1px 2px rgba(0,0,0,.4);
+  clip-path:polygon(50% 0,61% 12%,76% 6%,79% 22%,95% 24%,88% 38%,100% 50%,88% 62%,95% 76%,79% 78%,76% 94%,61% 88%,50% 100%,39% 88%,24% 94%,21% 78%,5% 76%,12% 62%,0 50%,12% 38%,5% 24%,21% 22%,24% 6%,39% 12%);
+}
+
+/* ---- spotlight ---- */
+.spotlight .divider{color:#1f1a15; background:linear-gradient(120deg, var(--sticker), var(--sticker-2)); color:var(--accent-ink); font-family:var(--display); font-weight:800; font-size:1rem; letter-spacing:.04em; transform:rotate(-.6deg)}
+.spotlight .scene-name{font-size:clamp(1.9rem,4.6vw,3.2rem); font-weight:800; margin:1.1rem 0 .4rem; font-stretch:90%}
+.spotlight .angle{font-size:1.2rem; font-style:italic; color:var(--ink-2); max-width:44rem; margin-bottom:1.2rem}
+
+/* ---- deep dive ---- */
+.deepdive{margin:3rem 0 0; padding-top:2rem; border-top:3px double var(--rule)}
+.deepdive.prose{max-width:none}
+.deepdive h2,.deepdive p,.deepdive .scene-essay{max-width:var(--measure)}
+.deepdive h2{font-size:clamp(1.7rem,3.6vw,2.6rem); margin:.2rem 0 1.2rem}
+.deepdive .mode{font-family:var(--display); font-weight:700; font-size:.95rem; color:var(--sticker-2); margin-bottom:.4rem}
+.deepdive .outro{border-top:1px solid var(--rule); padding-top:1.1rem; margin-top:1.4rem}
+.blocks{margin:1.8rem 0}
+.card,.tree{background:var(--card); color:#1f1a15; padding:1.2rem 1.3rem 1.1rem; border-radius:3px; box-shadow:var(--shadow); position:relative}
+.card::before,.tree::before{content:""; position:absolute; top:-7px; right:12%; width:22%; height:14px; background:var(--tape); transform:rotate(2deg)}
+.card h3,.tree h3{font-size:1.05rem; margin-bottom:.6rem; color:#1d3f7c; font-family:var(--hand); font-weight:400; letter-spacing:.01em}
+.card ul,.card ol,.tree ul{margin:0; padding:0; list-style:none}
+.card li,.tree li{font-size:.98rem; line-height:1.45; padding:.4rem 0; border-top:1px dotted rgba(0,0,0,.18)}
+.card li:first-child,.tree li:first-child{border-top:none}
+.card li b,.tree li b{font-family:var(--display); font-weight:700}
+.scene-notes{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.4rem; align-items:start}
+.trees{display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1.6rem}
+.tree .tree-title{font-family:var(--display); font-weight:800; font-size:1.2rem; margin-bottom:.5rem}
+.tree-root-row{display:flex; gap:.7rem; align-items:center; padding-bottom:.6rem; border-bottom:2px solid rgba(0,0,0,.18); margin-bottom:.4rem}
+.tree-root{font-size:.95rem; color:#5b5044; line-height:1.4}
+.tree-items li{display:flex; gap:.7rem; align-items:flex-start; padding-left:1rem; position:relative}
+.tree-items li::before{content:"↳"; position:absolute; left:0; top:.45rem; color:var(--kraft-2)}
+.tree-items img,.tree-root-row img{width:46px; height:46px; object-fit:cover; border-radius:2px; flex:0 0 auto; box-shadow:0 2px 4px rgba(0,0,0,.35); transform:rotate(-2deg)}
+.node-blank{width:46px; height:46px; flex:0 0 auto; border-radius:2px; border:1px dashed rgba(0,0,0,.25)}
+.here-mark{display:inline-block; margin-left:.4rem; padding:.05rem .4rem; border-radius:2px; background:var(--sticker); color:var(--sticker-ink); font-family:var(--display); font-weight:800; font-size:.62rem; vertical-align:.1em}
+.tree-cap{font-family:var(--hand); color:#1d3f7c; font-size:1.05rem; margin-top:.8rem; transform:rotate(-.5deg)}
+.moment-timeline{list-style:none; margin:0; padding:0; border-left:3px solid var(--kraft); max-width:var(--measure)}
+.moment-timeline li{position:relative; padding:.3rem 0 1rem 1.6rem; font-size:1.05rem; line-height:1.5}
+.moment-timeline li::before{content:""; position:absolute; left:-9px; top:.75rem; width:15px; height:15px; border-radius:50%; background:var(--sticker); box-shadow:0 0 0 3px var(--paper)}
+.moment-stamp{display:block; font-family:var(--display); font-weight:800; font-size:.95rem; color:var(--marker-light); margin-bottom:.1rem}
+.microgenre-essay{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.4rem}
+
+/* ---- sign-off ---- */
+.signoff{margin:3rem 0 0; max-width:var(--measure); font-size:1.15rem; line-height:1.55}
+.signoff .sig{font-family:var(--hand); color:var(--marker-light); font-size:1.4rem; display:block; margin-top:.4rem; transform:rotate(-1.5deg)}
+
+/* ---- pull-out modal ---- */
+.modal-back{position:fixed; inset:0; z-index:50; display:none; align-items:center; justify-content:center; padding:1rem;
+  background:rgba(20,14,8,.78); backdrop-filter:blur(4px)}
+.modal-back.open{display:flex}
+.modal{position:relative; display:grid; grid-template-columns:minmax(220px,330px) minmax(280px,520px); max-width:60rem; width:100%; max-height:92vh; overflow:auto;
+  background:var(--paper); color:var(--ink); border-radius:4px; box-shadow:0 40px 90px rgba(0,0,0,.6)}
+@media(max-width:760px){.modal{grid-template-columns:1fr}}
+.record-side{padding:2.2rem 1.6rem 2rem; display:grid; place-items:center; background:linear-gradient(180deg,var(--wood-3),var(--vinyl)); overflow:hidden}
+.record-side .record{width:100%}
+.record-side .disc{box-shadow:0 10px 24px rgba(0,0,0,.7)}
+.liner{padding:2rem 1.9rem 1.6rem; min-width:0}
+.liner .kick{margin-bottom:.4rem}
+.liner h3{font-size:1.65rem; font-weight:800; margin-bottom:.2rem}
+.liner h3 .t{display:block; font-family:var(--body); font-style:italic; font-weight:400; font-size:1.25rem; color:var(--ink-2); letter-spacing:0; margin-top:.15rem}
+.facts{font-family:var(--display); font-size:.9rem; color:var(--ink-2); margin:.6rem 0 1rem; line-height:1.7}
+.facts b{color:var(--ink); font-weight:700}
+.liner p.body{font-size:1.1rem; line-height:1.6; margin-bottom:1rem}
+blockquote.press{background:var(--card); color:#1f1a15; padding:.9rem 1.1rem .8rem; margin:0 0 1.1rem; font-style:italic; font-size:1.02rem; line-height:1.5;
+  transform:rotate(-.6deg); box-shadow:var(--shadow); clip-path:polygon(0 3%,4% 0,98% 1%,100% 96%,95% 100%,2% 99%)}
+.clipping{display:inline-block; background:var(--kraft); color:#1a0f05; padding:.6rem .9rem .55rem; margin-bottom:1.1rem; transform:rotate(.6deg);
+  box-shadow:var(--shadow); clip-path:polygon(1% 0,99% 2%,100% 97%,2% 100%)}
+.clipping .from{font-family:var(--display); font-weight:700; font-size:.78rem; color:#4a3010; margin-bottom:.2rem}
+.clipping a{color:#1a0f05; font-weight:700; text-decoration-color:#1a0f05}
+.clipping .outlet{display:block; font-size:.85rem; color:#4a3010; margin-top:.1rem; font-style:italic}
 .playrow{display:flex; gap:.7rem; align-items:center; flex-wrap:wrap}
-.spotify-btn{
-  display:inline-flex; align-items:center; gap:.5rem; background:#1db954; color:#04120a;
-  font-weight:700; font-size:.82rem; letter-spacing:.02em; padding:.55rem .95rem; border-radius:999px;
-  box-shadow:0 4px 14px rgba(29,185,84,.35);
-}
-.spotify-btn:hover{background:#1ed760; transform:translateY(-1px)}
-.ghost-btn{
-  display:inline-flex; align-items:center; gap:.45rem; background:transparent; color:var(--neon2);
-  font-family:'Courier Prime',monospace; font-weight:700; font-size:.78rem; letter-spacing:.06em;
-  padding:.55rem .9rem; border-radius:999px; border:1px dashed var(--neon2);
-}
-.ghost-btn:hover{background:rgba(89,230,179,.12)}
-.closer{
-  position:absolute; top:.7rem; right:.9rem; background:none; border:none; color:var(--text-dim);
-  font-size:1.6rem; cursor:pointer; line-height:1;
-}
-.closer:hover{color:#fff}
+.playrow .ghost-btn{color:var(--ink)}
+.modal-nav{display:flex; justify-content:space-between; gap:.6rem; margin-top:1.4rem; padding-top:.8rem; border-top:1px solid var(--rule); font-family:var(--display); font-size:.92rem}
+.modal-nav button{background:none; border:0; cursor:pointer; padding:.2rem 0; color:var(--ink-2); font-weight:600}
+.modal-nav button:hover{color:var(--sticker)}
+.closer{position:absolute; top:.6rem; right:.8rem; z-index:2; width:2.2rem; height:2.2rem; border-radius:50%; border:0; cursor:pointer;
+  background:var(--card); color:#1f1a15; font-size:1.2rem; line-height:1; box-shadow:0 2px 6px rgba(0,0,0,.3)}
+.closer:hover{background:var(--sticker)}
 
-/* ============ EDITION HEAD ============ */
-.edhead{display:grid; grid-template-columns:auto 1fr; gap:1.8rem; align-items:center;
-  margin:1.4rem 0 0}
-@media(max-width:700px){.edhead{grid-template-columns:1fr; text-align:center}}
-.edhead .cover{
-  width:210px; height:210px; border-radius:3px; transform:rotate(-2.4deg);
-  box-shadow:0 3px 6px rgba(0,0,0,.5), 0 22px 44px rgba(0,0,0,.55);
-  border:1px solid rgba(255,240,200,.18);
-}
-.edhead h2{font-family:'Alfa Slab One',serif; font-weight:400; color:#f2e7cf;
-  font-size:clamp(1.4rem,3.4vw,2.3rem); line-height:1.08; margin:.3rem 0 .5rem}
-.edhead .sub{color:var(--text-dim); font-size:.92rem; max-width:40rem}
-.ednote{
-  margin:1.8rem 0 0; display:block;
-  font-family:'Caveat',cursive; font-size:1.5rem; line-height:1.3; color:#f5d67b;
-  transform:rotate(-.4deg); max-width:44rem;
-  text-shadow:0 2px 3px rgba(0,0,0,.6);
-}
-.ednote::before{content:"✎ "}
+/* ---- back issues ---- */
+.archive{margin:3.5rem 0 1.5rem}
+.archive-head{display:flex; justify-content:space-between; align-items:baseline; gap:1rem; flex-wrap:wrap; margin-bottom:1.4rem}
+.archive h3{font-size:clamp(1.6rem,3vw,2.2rem)}
+.archive .hint{font-style:italic; color:var(--ink-2)}
+.ledge{position:relative; padding:1.4rem 1rem 0; margin-top:.4rem}
+.ledge::after{content:""; position:absolute; left:-.4rem; right:-.4rem; bottom:-.9rem; height:1.3rem; z-index:0;
+  background:repeating-linear-gradient(90deg, rgba(0,0,0,.08) 0 3px, transparent 3px 11px), linear-gradient(180deg,var(--kraft),var(--wood) 55%, var(--wood-2));
+  border-radius:2px; box-shadow:0 18px 30px -12px rgba(0,0,0,.9), inset 0 1px 0 rgba(255,235,190,.35)}
+.issues{position:relative; z-index:1; display:flex; gap:1.4rem; align-items:flex-end; overflow-x:auto; overscroll-behavior-x:contain; scroll-snap-type:x proximity; padding:1.6rem .4rem 0; scrollbar-width:thin}
+.issue{position:relative; flex:0 0 212px; scroll-snap-align:start; display:block; text-decoration:none; color:inherit; transform:rotate(var(--lean,0deg)); transform-origin:bottom center; transition:transform .3s cubic-bezier(.2,.9,.3,1.25)}
+.issue:nth-child(3n+2){--lean:1.6deg}.issue:nth-child(3n){--lean:-1.2deg}
+.issue:hover,.issue:focus-visible{transform:translateY(-14px) rotate(0); z-index:3}
+.issue .cover{position:relative; background:var(--card); padding:6px 6px 0; border-radius:2px 2px 0 0; box-shadow:0 3px 4px rgba(0,0,0,.55), 0 26px 40px -16px rgba(0,0,0,.9)}
+.issue .cover img{display:block; width:100%; aspect-ratio:1; object-fit:cover; border-radius:1px; transform:none; box-shadow:none}
+.issue .ed{position:absolute; top:-12px; left:-10px; z-index:2; padding:.3rem .55rem; border-radius:2px; transform:rotate(-7deg);
+  background:var(--sticker); color:var(--accent-ink); font-family:var(--display); font-weight:800; font-size:.78rem; letter-spacing:.03em; box-shadow:0 2px 6px rgba(0,0,0,.5)}
+.issue .label{background:var(--card); color:#1f1a15; padding:.6rem .7rem .7rem; border-radius:0 0 2px 2px; border-top:1px dashed rgba(0,0,0,.18); min-height:7.4rem; box-shadow:0 3px 4px rgba(0,0,0,.55)}
+.issue .when{font-family:var(--hand); font-size:.95rem; color:var(--marker); margin:0 0 .25rem}
+.issue h4{font-size:1.05rem; font-weight:800; line-height:1.08; color:#1f1a15}
+.issue .desc{font-size:.86rem; line-height:1.35; color:#5b5044; margin-top:.35rem; display:-webkit-box; -webkit-line-clamp:3; -webkit-box-orient:vertical; overflow:hidden}
+.issue:hover h4{color:#1f1a15}
+.empty{font-style:italic; color:var(--ink-2)}
 
-/* ============ DEEP DIVE (edition page) ============ */
-.deepdive{
-  margin:2.8rem 0 0; padding:1.7rem 1.9rem 1.5rem;
-  background:linear-gradient(180deg,#1c1108,#130a04);
-  border:1px solid #3a2a1a; border-left:4px solid var(--neon2);
-  border-radius:0 6px 6px 0;
-  box-shadow:0 14px 34px rgba(0,0,0,.45);
-}
-.deepdive h2{
-  font-family:'Courier Prime',monospace; font-size:.72rem; letter-spacing:.3em;
-  color:var(--neon2); text-transform:uppercase; margin-bottom:1rem;
-}
-.deepdive p.lead{font-size:1.04rem; line-height:1.7; color:#e0d4c0; margin-bottom:1.4rem}
-.deepdive p.dpara{font-size:1rem; line-height:1.7; color:#d8ccb8; margin:0 0 1.1rem}
-.deepdive p.dpara::first-letter{
-  font-size:1.6em; color:var(--neon); font-weight:700; font-family:'Alfa Slab One',serif;
-}
-.deepdive p.outro{font-size:1rem; line-height:1.7; color:#d8ccb8; margin-top:1.4rem;
-  border-top:1px dashed #3a2a1a; padding-top:1.2rem}
-.trees{display:grid; grid-template-columns:1fr 1fr; gap:1.6rem}
-@media(max-width:860px){.trees{grid-template-columns:1fr}}
-.tree{
-  background:rgba(13,7,3,.55); border:1px solid #2c2012; border-radius:4px;
-  padding:1.2rem 1.2rem 1rem;
-}
-.tree-title{font-family:'Alfa Slab One',serif; font-weight:400; color:#f2e7cf;
-  font-size:1.08rem; margin-bottom:.55rem}
-.tree-root-row{display:flex; gap:.7rem; align-items:flex-start;
-  border-bottom:1px solid #3a2a1a; padding-bottom:.6rem; margin-bottom:.6rem}
-.tree-root-row img{width:44px; height:44px; border-radius:2px; object-fit:cover; flex:0 0 auto;
-  transform:rotate(1.5deg); box-shadow:0 2px 5px rgba(0,0,0,.5); margin-top:.05rem;
-  border:1px solid rgba(255,240,200,.2)}
-.tree-root-row .node-blank{margin-top:.05rem}
-.tree-root{
-  font-size:.66rem; color:#f5d67b; letter-spacing:.04em; line-height:1.7;
-  border-bottom:1px solid #3a2a1a; padding-bottom:.6rem; margin-bottom:.6rem;
-}
-.tree-items{list-style:none; padding:0; margin:0}
-.tree-items li{position:relative; display:flex; gap:.7rem; align-items:flex-start;
-  padding:.5rem 0 .5rem 1.3rem;
-  border-bottom:1px dotted #2c2012; font-size:.86rem; color:#d8ccb8; line-height:1.5}
-.tree-items li:last-child{border-bottom:none}
-.tree-items li::before{
-  content:"└"; position:absolute; left:0; top:.5rem; color:var(--sticker-tan);
-  font-family:'Courier Prime',monospace;
-}
-.tree-items li img{width:44px; height:44px; border-radius:2px; object-fit:cover; flex:0 0 auto;
-  transform:rotate(-1.5deg); box-shadow:0 2px 5px rgba(0,0,0,.5); margin-top:.05rem;
-  border:1px solid rgba(255,240,200,.2)}
-.node-blank{width:44px; height:44px; flex:0 0 auto; border-radius:2px;
-  background:rgba(233,226,208,.05); border:1px dashed #3a2a1a}
-.tree-items li b{color:#f2e7cf}
-.here-mark{
-  display:inline-block; margin-left:.45rem; padding:.06rem .4rem;
-  font-family:'Courier Prime',monospace; font-size:.52rem; font-weight:700; letter-spacing:.14em;
-  color:#04120a; background:#59e6b3; border-radius:2px; vertical-align:.08em;
-}
-.tree-cap{color:#f5d67b; font-size:1.15rem; margin-top:.7rem; transform:rotate(-.5deg)}
+/* ---- explore ---- */
+.explore-head h2{font-size:clamp(2rem,5vw,3.6rem); font-weight:800; margin-bottom:.4rem}
+.explore-head p{max-width:46rem; font-size:1.15rem; color:var(--ink-2)}
+.finder{display:flex; gap:.8rem; align-items:center; flex-wrap:wrap; margin:1.6rem 0 1rem}
+.finder input{flex:1 1 18rem; font:inherit; font-size:1.05rem; padding:.7rem 1rem; border-radius:999px; border:1.5px solid var(--kraft); background:var(--card); color:#1f1a15}
+.finder input::placeholder{color:#8a7d6c; font-style:italic}
+.finder .hits{font-family:var(--display); color:var(--ink-2); font-size:.95rem}
+.deepdive{border-top-color:color-mix(in srgb, var(--sticker) 55%, var(--rule))}
+.feature{border-top:3px double color-mix(in srgb, var(--sticker-2) 55%, var(--rule)); padding-top:2rem}
+footer.site{border-top-color:color-mix(in srgb, var(--sticker) 40%, var(--rule))}
+.viewtoggle{display:flex; gap:.2rem; margin:0 0 1.6rem; border-bottom:2px solid var(--rule)}
+.vtab{font-family:var(--hand); font-size:1.15rem; padding:.55rem 1.1rem .45rem; cursor:pointer; border:1px solid var(--rule); border-bottom:0; background:var(--paper-2); color:var(--ink-2); border-radius:8px 8px 0 0; transform:translateY(2px)}
+.vtab.on{background:var(--card); color:#1d3f7c; transform:translateY(0); box-shadow:0 -3px 8px -4px rgba(0,0,0,.25)}
+.viewpane{display:block}
+/* sticker wall: every tag as a filter */
+.sticker-wall{display:flex; flex-wrap:wrap; gap:.5rem .45rem; margin:0 0 2.2rem; padding:1rem 1rem 1.1rem; background:var(--vinyl-2); border-radius:6px; border:1px solid var(--rule)}
+.sticker-wall button{font-family:var(--display); font-weight:800; font-size:.78rem; padding:.3rem .6rem; border-radius:2px; border:0; cursor:pointer; box-shadow:0 2px 4px rgba(0,0,0,.45); transform:rotate(var(--r,0deg)); transition:transform .15s, opacity .15s}
+.sticker-wall button:nth-child(3n){--r:-1.5deg}.sticker-wall button:nth-child(4n){--r:1.6deg}.sticker-wall button:nth-child(7n){--r:-.8deg}
+.sticker-wall button:hover{transform:rotate(0) scale(1.08)}
+.sticker-wall button.off{opacity:.28}
+.sticker-wall .all{background:var(--card); color:#1f1a15; font-family:var(--hand); font-weight:400; font-size:.95rem}
+.gsec{margin:0 0 3rem}
+.gsec-head{display:flex; align-items:baseline; gap:1rem; flex-wrap:wrap; margin-bottom:.9rem; padding-bottom:.4rem; border-bottom:2px solid color-mix(in srgb, var(--sticker) 45%, var(--rule))}
+.gsec-head h3{font-size:clamp(1.5rem,3vw,2.1rem)}
+.gcount{font-style:italic; color:var(--ink-2)}
+.wall{display:grid; grid-template-columns:repeat(auto-fill,minmax(132px,1fr)); gap:1.1rem .9rem}
+.mini{position:relative; display:block; text-decoration:none; color:#1f1a15; background:var(--card); border-radius:2px; padding:5px 5px 0;
+  box-shadow:0 1px 2px rgba(0,0,0,.5), 0 12px 20px -10px rgba(0,0,0,.8); transform:rotate(var(--tilt,0deg)); transition:transform .2s cubic-bezier(.2,.9,.3,1.3)}
+.mini:nth-child(4n+1){--tilt:-1.1deg}.mini:nth-child(4n+3){--tilt:.9deg}
+.mini:hover,.mini:focus-visible{transform:rotate(0) translateY(-6px) scale(1.04); z-index:3}
+.mini img{display:block; width:100%; aspect-ratio:1; object-fit:cover; border-radius:1px; background:var(--card-2)}
+.mini .tag{position:absolute; top:-7px; right:-6px; z-index:2; transform:rotate(5deg); font-family:var(--display); font-weight:800; font-size:.62rem; padding:.26rem .45rem; border-radius:2px; box-shadow:0 2px 4px rgba(0,0,0,.4); max-width:88%; overflow-wrap:anywhere; line-height:1.05}
+.mini .who{padding:.45rem .3rem .5rem; line-height:1.1}
+.mini .who b{font-family:var(--display); font-weight:700; font-size:.8rem; display:block}
+.mini .who i{font-size:.8rem; color:#5b5044; display:block; margin-top:.1rem; white-space:nowrap; overflow:hidden; text-overflow:ellipsis}
+.mini .ed{position:absolute; left:-6px; top:-7px; z-index:2; transform:rotate(-6deg); background:var(--sticker); color:var(--accent-ink); font-family:var(--display); font-weight:800; font-size:.66rem; padding:.14rem .4rem; border-radius:2px; box-shadow:0 2px 4px rgba(0,0,0,.4)}
+/* artists */
+.alpha{font-family:var(--hand); font-size:1.5rem; color:var(--marker-light); margin:2.4rem 0 .8rem; padding-bottom:.2rem; border-bottom:2px solid var(--kraft); display:flex; align-items:baseline; gap:.6rem}
+.alpha:first-child{margin-top:0}
+.artists{display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:1rem}
+.arow{display:grid; grid-template-columns:72px 1fr; gap:.8rem; align-items:start; padding:.8rem; background:var(--vinyl-2); border:1px solid var(--rule); border-radius:4px; transition:border-color .15s, transform .15s}
+.arow:hover{border-color:color-mix(in srgb, var(--sticker) 60%, var(--rule)); transform:translateY(-2px)}
+.arow img{width:72px; height:72px; object-fit:cover; border-radius:2px; box-shadow:0 3px 6px rgba(0,0,0,.5); transform:rotate(-2deg); grid-row:span 2}
+.arow .top{display:flex; flex-direction:column; gap:.3rem; min-width:0}
+.arow h4{font-size:1.1rem; font-weight:800; line-height:1.05}
+.alinks{display:flex; gap:.35rem; flex-wrap:wrap}
+.alinks a{font-family:var(--display); font-weight:700; font-size:.74rem; padding:.2rem .55rem; border-radius:999px; border:1.5px solid var(--rule); text-decoration:none; color:var(--ink-2)}
+.alinks a:hover{border-color:var(--sticker-2); color:var(--ink)}
+.arow .meta{grid-column:2; font-size:.9rem; color:var(--ink-2); line-height:1.5}
+.mini-chips{display:flex; gap:.3rem; flex-wrap:wrap; margin-top:.35rem}
+.chip{display:inline-block; font-family:var(--display); font-weight:700; font-size:.72rem; padding:.14rem .5rem; border-radius:999px; border:1px solid var(--rule); text-decoration:none; color:var(--ink-2)}
+.chip:hover{border-color:var(--sticker); color:var(--ink)}
+.hidden{display:none !important}
+/* feed page */
+.feedbox{display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:2rem; align-items:start; margin:1.5rem 0 3rem}
+@media(max-width:800px){.feedbox{grid-template-columns:1fr}}
+.feedbox .card{padding:1.4rem 1.5rem 1.3rem}
+.feedbox .card h3{font-family:var(--display); color:#1f1a15; font-size:1.2rem; font-weight:800}
+.feedbox .card p{font-size:1rem; line-height:1.5; margin:.4rem 0 .8rem}
+.copyrow{display:flex; gap:.5rem; align-items:stretch}
+.copyrow input{flex:1; font:inherit; font-size:.95rem; padding:.55rem .8rem; border-radius:999px; border:1.5px solid var(--kraft); background:#fff8ea; color:#1f1a15; min-width:0}
+.copyrow button{font-family:var(--display); font-weight:800; font-size:.9rem; padding:.55rem 1rem; border-radius:999px; border:0; cursor:pointer; background:var(--sticker); color:var(--accent-ink)}
+.feedlist{list-style:none; margin:0; padding:0}
+.feedlist li{display:grid; grid-template-columns:auto 1fr; gap:.8rem; align-items:baseline; padding:.7rem 0; border-top:1px solid var(--rule)}
+.feedlist .when{font-family:var(--display); font-weight:700; color:var(--ink-2); font-size:.9rem; white-space:nowrap}
+.feedlist a{font-family:var(--display); font-weight:800; font-size:1.1rem; text-decoration:none}
+.feedlist a:hover{color:var(--sticker-2)}
+.feedlist i{display:block; font-size:.95rem; color:var(--ink-2); margin-top:.15rem}
 
-/* ============ FRONT PAGE ============ */
-.hero{margin:2.5rem 0}
-.hero-grid{display:grid; grid-template-columns:minmax(240px,340px) 1fr; gap:2rem; align-items:center}
-@media(max-width:760px){.hero-grid{grid-template-columns:1fr}}
-.hero img.cover{
-  width:100%; aspect-ratio:1; object-fit:cover; border-radius:3px; transform:rotate(-2.2deg);
-  box-shadow:0 3px 6px rgba(0,0,0,.5), 0 26px 50px rgba(0,0,0,.55);
-  border:1px solid rgba(255,240,200,.18);
-}
-.hero .kick{font-family:'Courier Prime',monospace; font-size:.66rem; letter-spacing:.3em;
-  color:var(--neon2); text-transform:uppercase; margin-bottom:.4rem}
-.hero h2{font-family:'Alfa Slab One',serif; font-weight:400; color:#f2e7cf;
-  font-size:clamp(1.6rem,4vw,2.6rem); line-height:1.08; margin:.2rem 0 .6rem}
-.hero h2 a{color:inherit}
-.hero .actions{display:flex; gap:.8rem; margin-top:.2rem; flex-wrap:wrap}
-.hero .runcount{font-size:.68rem; color:var(--text-dim); letter-spacing:.08em; margin-top:1rem}
-.themeessay{
-  margin:2.8rem 0 0; padding:1.6rem 1.8rem 1.4rem;
-  background:linear-gradient(180deg,#1c1108,#130a04);
-  border:1px solid #3a2a1a; border-left:4px solid var(--neon);
-  border-radius:0 6px 6px 0;
-  box-shadow:0 14px 34px rgba(0,0,0,.45);
-}
-.themeessay .t-kick{font-family:'Courier Prime',monospace; font-size:.62rem; letter-spacing:.26em;
-  text-transform:uppercase; color:var(--neon); margin-bottom:.7rem}
-.themeessay h3{font-family:'Alfa Slab One',serif; font-weight:400; color:#f2e7cf;
-  font-size:clamp(1.3rem,3vw,1.9rem); line-height:1.12; margin-bottom:.8rem}
-.themeessay p{font-size:1.02rem; line-height:1.7; color:#e0d4c0; margin-bottom:.9rem}
-.themeessay p.lead::first-letter{
-  font-size:3em; float:left; line-height:.82; padding-right:.5rem;
-  color:var(--neon); font-weight:700; font-family:'Alfa Slab One',serif;
-}
-.themeessay .srcs{font-size:.68rem; color:var(--text-dim); letter-spacing:.06em; line-height:1.8}
-.themeessay .srcs a{border-bottom:1px dotted var(--neon2)}
-.archive{margin:3.2rem 0}
-.archive-head{display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:.6rem;
-  border-bottom:2px solid var(--wood); padding-bottom:.5rem; margin-bottom:1.2rem}
-.archive h3{font-family:'Alfa Slab One',serif; font-weight:400; color:#f2e7cf; font-size:1.3rem}
-.archive .hint{font-family:'Courier Prime',monospace; font-size:.66rem; letter-spacing:.2em;
-  text-transform:uppercase; color:var(--text-dim)}
-.archive .hint a{color:var(--neon2)}
-.arch-row{
-  display:grid; grid-template-columns:110px 1fr auto; gap:1.2rem; align-items:center;
-  padding:1rem .2rem; border-bottom:1px solid #3a2a1a;
-}
-@media(max-width:640px){.arch-row{grid-template-columns:84px 1fr}}
-.arch-row img{width:110px; height:110px; object-fit:cover; border-radius:2px; transform:rotate(-1.4deg);
-  box-shadow:0 2px 5px rgba(0,0,0,.5); border:1px solid rgba(255,240,200,.14)}
-@media(max-width:640px){.arch-row img{width:84px; height:84px}}
-.arch-row .when{font-family:'Courier Prime',monospace; font-size:.64rem; letter-spacing:.22em;
-  color:var(--neon2); text-transform:uppercase}
-.arch-row h4{font-size:1.05rem; color:var(--text); margin:.15rem 0 .3rem}
-.arch-row h4 a{color:inherit}
-.arch-row .desc{font-size:.86rem; color:var(--text-dim); line-height:1.45}
-.arch-row .mini-chips{display:flex; gap:.4rem; flex-wrap:wrap; margin-top:.5rem}
-.arch-row .mini-chips .chip{font-size:.58rem; padding:.18rem .48rem}
-.arch-row .go{font-family:'Courier Prime',monospace; font-size:.66rem; letter-spacing:.12em;
-  text-transform:uppercase; white-space:nowrap}
-.stats-row{
-  display:flex; gap:3.2rem; flex-wrap:wrap; justify-content:center;
-  margin:1.4rem 0 1.8rem; padding:.9rem 1.2rem;
-  background:linear-gradient(180deg,#1c1108,#120a04);
-  border:1px solid #3a2a1a; border-radius:6px;
-}
-.stats-row .stat{text-align:center}
-.stat .n{font-family:'Alfa Slab One',serif; font-size:1.8rem; color:#f2e7cf; line-height:1}
-.stat .l{font-family:'Courier Prime',monospace; font-size:.6rem; letter-spacing:.26em;
-  color:var(--text-dim); text-transform:uppercase; margin-top:.3rem}
-
-/* ============ EXPLORE ============ */
-.viewtoggle{display:flex; gap:.6rem; margin:1.6rem 0 2rem}
-.vtab{
-  font-family:'Courier Prime',monospace; font-size:.72rem; font-weight:700; letter-spacing:.18em;
-  text-transform:uppercase; padding:.55rem 1.1rem; border-radius:999px; cursor:pointer;
-  border:1px solid #3a2a1a; color:var(--text-dim); background:transparent;
-}
-.vtab.on{border-color:var(--neon2); color:var(--neon2); background:rgba(89,230,179,.08)}
-.gsec{margin:2.6rem 0}
-.gsec > h3{font-family:'Alfa Slab One',serif; font-weight:400; color:#f2e7cf; font-size:1.25rem;
-  margin-bottom:.2rem}
-.gsec .gcount{font-family:'Courier Prime',monospace; font-size:.64rem; letter-spacing:.24em;
-  color:var(--text-dim); text-transform:uppercase; margin-bottom:1rem}
-.taggroup{margin:.2rem 0 1.4rem}
-.taggroup .tagname{
-  font-family:'Courier Prime',monospace; font-size:.72rem; font-weight:700; letter-spacing:.16em;
-  text-transform:uppercase; color:var(--sticker); padding:.25rem .7rem; border-radius:3px;
-  background:var(--sticker); color:var(--ink); display:inline-block; transform:rotate(-.8deg);
-  box-shadow:0 2px 5px rgba(0,0,0,.4);
-}
-.trow{display:flex; gap:.9rem; align-items:flex-start; padding:.7rem .2rem; border-bottom:1px solid #2c2012; flex-wrap:wrap}
-.trow img{width:56px; height:56px; border-radius:2px; object-fit:cover; transform:rotate(-1.2deg);
-  box-shadow:0 2px 5px rgba(0,0,0,.5); flex:0 0 auto}
-.trow .who{min-width:180px; flex:1}
-.trow .who b{color:var(--text); font-size:.95rem}
-.trow .who .t{font-style:italic; color:var(--text-dim); font-size:.88rem}
-.trow .which{font-family:'Courier Prime',monospace; font-size:.62rem; letter-spacing:.18em;
-  text-transform:uppercase; white-space:nowrap}
-.trow .which a{color:var(--neon2)}
-.arow{padding:1rem .2rem; border-bottom:1px solid #2c2012}
-.arow .top{display:flex; gap:1rem; align-items:center; flex-wrap:wrap}
-.arow img{width:72px; height:72px; border-radius:3px; object-fit:cover; transform:rotate(-1.4deg);
-  box-shadow:0 3px 6px rgba(0,0,0,.5)}
-.arow h4{font-family:'Alfa Slab One',serif; font-weight:400; color:#f2e7cf; font-size:1.15rem; flex:1}
-.alinks{display:flex; gap:.5rem; flex-wrap:wrap}
-.alinks a{
-  font-family:'Courier Prime',monospace; font-size:.66rem; font-weight:700; letter-spacing:.1em;
-  text-transform:uppercase; padding:.34rem .7rem; border-radius:999px;
-  border:1px dashed var(--text-dim); color:var(--text-dim);
-}
-.alinks a.bc{border-color:#1da9c4; color:#39c8e0}
-.alinks a.ws{border-color:var(--neon); color:var(--neon)}
-.alinks a:hover{background:rgba(255,255,255,.06)}
-.arow .meta{font-size:.84rem; color:var(--text-dim); margin-top:.55rem; line-height:1.6}
-.arow .meta .chip{font-size:.58rem; padding:.16rem .5rem; margin-right:.25rem}
-.arow .meta .srcs a{border-bottom:1px dotted var(--neon2); color:var(--text-dim)}
-.alpha{
-  font-family:'Courier Prime',monospace; font-size:.72rem; letter-spacing:.14em; color:var(--neon2);
-  text-transform:uppercase; margin:2.2rem 0 .4rem; border-bottom:1px solid #3a2a1a; padding-bottom:.3rem;
-}
-
-/* ============ ABOUT / COLOPHON ============ */
-.about{
-  margin-top:3rem; background:var(--paper); color:var(--ink); padding:1.4rem 1.5rem;
-  transform:rotate(-.5deg); box-shadow:0 14px 30px rgba(0,0,0,.5); max-width:44rem;
-  clip-path:polygon(0 1%,60% 0,100% 2%,99% 100%,1% 98%);
-}
-.about h4{font-family:'Alfa Slab One',serif; font-weight:400; font-size:1rem;
-  letter-spacing:.06em; margin-bottom:.5rem; color:#8a2d18}
-.about p{font-size:.9rem; line-height:1.55; color:#3a3020}
-.colophon{
-  margin-top:3.4rem; text-align:center; font-family:'Courier Prime',monospace;
-  font-size:.64rem; letter-spacing:.28em; color:#6f5f4a; text-transform:uppercase;
-}
-.colophon .dot{color:var(--neon)}
+/* ---- about / colophon ---- */
+footer.site{margin-top:4rem; border-top:3px double var(--rule); padding-top:2rem; display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:2rem}
+@media(max-width:760px){footer.site{grid-template-columns:1fr}}
+.about h4{font-size:1.2rem; margin-bottom:.5rem}
+.about p{font-size:1rem; line-height:1.55; color:var(--ink-2); max-width:38rem}
+.colophon{font-family:var(--display); font-size:.92rem; color:var(--ink-2); align-self:end; justify-self:end; text-align:right}
+@media(max-width:760px){.colophon{justify-self:start; text-align:left}}
+.colophon a{text-decoration:none; border-bottom:1px solid var(--rule)}
 """
+
 
 JS = """
 (function(){
-  function open(id){
-    var m=document.getElementById('modal-'+id);
-    if(!m) return;
-    m.classList.add('open');
-    var d=m.querySelector('.disc');
-    if(d){d.classList.add('spin');}
-    document.body.style.overflow='hidden';
-    var f=m.querySelector('.sleeve-big'); if(f){f.setAttribute('tabindex','-1'); f.focus({preventScroll:true});}
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var mem = function(k, v){ try{ if(v===undefined) return localStorage.getItem('ns:'+k); localStorage.setItem('ns:'+k, v);}catch(e){ return null; } };
+
+  /* the hero record slides out once the page is ready */
+  var hero = document.querySelector('.record[data-autoplay]');
+  if(hero){ setTimeout(function(){ hero.classList.add('out'); var d=hero.querySelector('.disc'); if(d && !reduce) d.classList.add('spin'); }, 350); }
+
+  /* pull-out records */
+  var order = Array.prototype.map.call(document.querySelectorAll('.sleeve[data-tid]'), function(s){ return s.getAttribute('data-tid'); });
+  var opener = null;
+  function openRecord(id, push){
+    var m = document.getElementById('modal-'+id); if(!m) return;
+    var cur = document.querySelector('.modal-back.open'); if(cur && cur!==m) closeRecord(cur, false);
+    m.classList.add('open'); document.body.style.overflow='hidden';
+    var r = m.querySelector('.record'); if(r){ requestAnimationFrame(function(){ r.classList.add('out'); var d=r.querySelector('.disc'); if(d && !reduce) d.classList.add('spin'); }); }
+    var f = m.querySelector('.liner'); if(f){ f.setAttribute('tabindex','-1'); f.focus({preventScroll:true}); }
+    if(push!==false && history.replaceState){ history.replaceState(null, '', '#modal-'+id); }
   }
-  function close(m){
-    m.classList.remove('open');
-    var d=m.querySelector('.disc'); if(d){d.classList.remove('spin');}
-    document.body.style.overflow='';
+  function closeRecord(m, restore){
+    m.classList.remove('open'); document.body.style.overflow='';
+    var r = m.querySelector('.record'); if(r){ r.classList.remove('out'); var d=r.querySelector('.disc'); if(d) d.classList.remove('spin'); }
+    if(history.replaceState){ history.replaceState(null, '', location.pathname + location.search); }
+    if(restore!==false && opener){ opener.focus({preventScroll:true}); }
   }
-  document.addEventListener('click',function(e){
-    var sl=e.target.closest('.sleeve[data-tid]');
-    if(sl){open(sl.getAttribute('data-tid'));}
-    if(e.target.closest('[data-close]')){close(e.target.closest('.modal-back'));}
-    if(e.target.classList.contains('modal-back')){close(e.target);}
+  function step(m, dir){
+    var id = (m.id||'').replace('modal-',''); var i = order.indexOf(id); if(i<0) return;
+    var n = order[(i + dir + order.length) % order.length]; openRecord(n);
+  }
+  document.addEventListener('click', function(e){
+    var sl = e.target.closest('.sleeve[data-tid]');
+    if(sl){ opener = sl; openRecord(sl.getAttribute('data-tid')); return; }
+    var nav = e.target.closest('[data-step]');
+    if(nav){ step(e.target.closest('.modal-back'), parseInt(nav.getAttribute('data-step'),10)); return; }
+    if(e.target.closest('[data-close]')){ closeRecord(e.target.closest('.modal-back')); return; }
+    if(e.target.classList.contains('modal-back')){ closeRecord(e.target); }
   });
-  document.addEventListener('keydown',function(e){
-    if(e.key==='Escape'){
-      var open_m=document.querySelector('.modal-back.open');
-      if(open_m){close(open_m);}
+  document.addEventListener('keydown', function(e){
+    var m = document.querySelector('.modal-back.open');
+    if(m){
+      if(e.key==='Escape') closeRecord(m);
+      if(e.key==='ArrowRight') step(m, 1);
+      if(e.key==='ArrowLeft') step(m, -1);
+      return;
     }
+    var sl = e.target.closest && e.target.closest('.sleeve[data-tid]');
+    if(sl && (e.key==='Enter' || e.key===' ')){ e.preventDefault(); opener = sl; openRecord(sl.getAttribute('data-tid')); }
   });
-  // Explore view toggle
+  if(location.hash && location.hash.indexOf('#modal-')===0){ openRecord(location.hash.slice(7), false); }
+
+  /* crates: flip view with perspective; grid view one click away */
+  var crates = document.querySelectorAll('.crate[data-view]');
+  var pref = mem('crate');
+  function lean(crate){
+    if(crate.getAttribute('data-view')!=='flip') return;
+    var strip = crate.querySelector('.sleeves'); if(!strip) return;
+    var rect = strip.getBoundingClientRect(); var mid = rect.left + rect.width/2; var half = Math.max(rect.width/2, 1);
+    var sleeves = strip.querySelectorAll('.sleeve');
+    for(var i=0;i<sleeves.length;i++){
+      var s = sleeves[i]; var r = s.getBoundingClientRect();
+      var d = ((r.left + r.width/2) - mid) / half; if(d>1.6) d=1.6; if(d<-1.6) d=-1.6;
+      var a = Math.min(Math.abs(d), 1);
+      s.style.setProperty('--d', d.toFixed(3)); s.style.setProperty('--a', a.toFixed(3)); s.style.setProperty('--zi', Math.round(a*90));
+    }
+  }
+  Array.prototype.forEach.call(crates, function(crate){
+    if(pref==='grid' || pref==='flip') crate.setAttribute('data-view', pref);
+    var strip = crate.querySelector('.sleeves');
+    var ticking = false;
+    var onscroll = function(){ if(ticking) return; ticking = true; requestAnimationFrame(function(){ lean(crate); ticking=false; }); };
+    if(strip){ strip.addEventListener('scroll', onscroll, {passive:true}); }
+    window.addEventListener('resize', onscroll);
+    var toggle = crate.querySelector('[data-crate-toggle]');
+    var paintToggle = function(){ if(toggle){ toggle.textContent = crate.getAttribute('data-view')==='flip' ? 'grid' : 'flip'; toggle.setAttribute('aria-label', 'switch to '+toggle.textContent+' view'); } };
+    if(toggle){ toggle.addEventListener('click', function(){
+      var v = crate.getAttribute('data-view')==='flip' ? 'grid' : 'flip'; mem('crate', v);
+      Array.prototype.forEach.call(crates, function(c){ c.setAttribute('data-view', v); lean(c); });
+      Array.prototype.forEach.call(document.querySelectorAll('[data-crate-toggle]'), function(t){ t.textContent = v==='flip' ? 'grid' : 'flip'; });
+    }); }
+    paintToggle();
+    var go = function(dir){ if(!strip) return; var w = 94; strip.scrollBy({left: dir*w, behavior: reduce ? 'auto' : 'smooth'}); };
+    var prev = crate.querySelector('[data-crate-prev]'), next = crate.querySelector('[data-crate-next]');
+    if(prev) prev.addEventListener('click', function(){ go(-1); });
+    if(next) next.addEventListener('click', function(){ go(1); });
+    crate.addEventListener('keydown', function(e){
+      if(crate.getAttribute('data-view')!=='flip') return;
+      if(e.key==='ArrowRight'){ e.preventDefault(); go(1); } if(e.key==='ArrowLeft'){ e.preventDefault(); go(-1); }
+    });
+    /* open on the middle of the crate, so there are records to flip both ways */
+    if(strip && crate.getAttribute('data-view')==='flip' && !crate.classList.contains('few')){
+      var count = strip.querySelectorAll('.sleeve').length; strip.scrollLeft = Math.floor(count/2) * 94;
+    }
+    lean(crate);
+  });
+  window.addEventListener('load', function(){ Array.prototype.forEach.call(crates, lean); });
+
+  /* grid sleeves tilt toward the pointer */
+  document.addEventListener('pointermove', function(e){
+    var sl = e.target.closest && e.target.closest('.crate[data-view="grid"] .sleeve'); if(!sl || reduce) return;
+    var r = sl.getBoundingClientRect(); var x = (e.clientX - r.left)/r.width - .5, y = (e.clientY - r.top)/r.height - .5;
+    sl.style.setProperty('--ry', (x*16).toFixed(2)+'deg'); sl.style.setProperty('--rx', (-y*16).toFixed(2)+'deg');
+  });
+  document.addEventListener('pointerout', function(e){
+    var sl = e.target.closest && e.target.closest('.sleeve'); if(sl){ sl.style.removeProperty('--ry'); sl.style.removeProperty('--rx'); }
+  });
+
+  /* explore: tabs + finder */
   document.querySelectorAll('.vtab').forEach(function(tab){
-    tab.addEventListener('click',function(){
-      document.querySelectorAll('.vtab').forEach(function(t){t.classList.remove('on');});
-      document.querySelectorAll('.viewpane').forEach(function(p){p.style.display='none';});
-      tab.classList.add('on');
-      var pane=document.getElementById(tab.getAttribute('data-pane'));
-      if(pane){pane.style.display='block';}
+    tab.addEventListener('click', function(){
+      document.querySelectorAll('.vtab').forEach(function(t){ t.classList.remove('on'); t.setAttribute('aria-selected','false'); });
+      document.querySelectorAll('.viewpane').forEach(function(p){ p.style.display='none'; });
+      tab.classList.add('on'); tab.setAttribute('aria-selected','true');
+      var pane = document.getElementById(tab.getAttribute('data-pane')); if(pane){ pane.style.display='block'; }
     });
   });
+  /* sticker wall: click a tag to filter the wall; click again to clear */
+  var wall = document.querySelector('.sticker-wall');
+  if(wall){
+    var active = null;
+    var applyWall = function(){
+      wall.querySelectorAll('button[data-tag]').forEach(function(b){ b.classList.toggle('off', !!active && b.getAttribute('data-tag')!==active); });
+      document.querySelectorAll('.mini[data-tag]').forEach(function(m){ m.classList.toggle('hidden', !!active && m.getAttribute('data-tag')!==active); });
+      document.querySelectorAll('.gsec').forEach(function(g){ g.classList.toggle('hidden', !!active && !g.querySelector('.mini[data-tag="'+active+'"]')); });
+    };
+    wall.addEventListener('click', function(e){
+      var b = e.target.closest('button'); if(!b) return;
+      var tag = b.getAttribute('data-tag'); active = (tag && tag!==active) ? tag : null; applyWall();
+      var first = active && document.querySelector('.mini[data-tag="'+active+'"]'); if(first){ first.closest('.gsec').scrollIntoView({behavior: reduce ? 'auto' : 'smooth', block:'start'}); }
+    });
+  }
+  var copy = document.querySelector('[data-copy]');
+  if(copy){ copy.addEventListener('click', function(){ var inp = document.getElementById(copy.getAttribute('data-copy')); if(!inp) return; inp.select();
+    (navigator.clipboard ? navigator.clipboard.writeText(inp.value) : Promise.reject()).then(function(){ copy.textContent='copied'; }, function(){ document.execCommand && document.execCommand('copy'); copy.textContent='copied'; });
+    setTimeout(function(){ copy.textContent='copy'; }, 1800); }); }
+
+  var finder = document.querySelector('.finder input');
+  if(finder){
+    var hits = document.querySelector('.finder .hits');
+    var rows = document.querySelectorAll('[data-find]');
+    var run = function(){
+      var q = finder.value.trim().toLowerCase(); var n = 0;
+      rows.forEach(function(r){ var ok = !q || r.getAttribute('data-find').indexOf(q)>=0; r.classList.toggle('hidden', !ok); if(ok) n++; });
+      document.querySelectorAll('.gsec, .alpha-group').forEach(function(h){
+        var any = Array.prototype.some.call(h.querySelectorAll('[data-find]'), function(r){ return !r.classList.contains('hidden'); });
+        h.classList.toggle('hidden', !any && !!q);
+      });
+      if(hits) hits.textContent = q ? (n + (n===1 ? ' match' : ' matches')) : '';
+    };
+    finder.addEventListener('input', run);
+  }
 })();
 """
 
-TAG_COLORS = ["var(--sticker)", "var(--sticker-blue)", "var(--sticker-green)",
-              "var(--sticker-purple)", "var(--sticker-red)", "var(--sticker-tan)"]
+STICKERS = [("#ff6b1a", "#1a0f05"), ("#ffd23f", "#1a0f05"), ("#ff4fa3", "#1a0f05"),
+            ("#8be04e", "#1a0f05"), ("#5ec8f2", "#1a0f05"), ("#f4eddc", "#1a0f05"), ("#1d3f7c", "#fff6dc")]
+
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
+          "September", "October", "November", "December"]
+DAYS = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
+
+
+ACCENTS = [  # (main, second, ink) — every edition gets a pair
+    ("#ff6b1a", "#ff2e88", "#1a0f05"), ("#ffd23f", "#8be04e", "#1a0f05"), ("#ff4fa3", "#7a4bd6", "#fff6dc"),
+    ("#5ec8f2", "#17a589", "#06202b"), ("#2d5bff", "#8a3ffc", "#fff6dc"), ("#e63b2e", "#ffa21a", "#1a0f05"),
+    ("#17a589", "#c6ff4a", "#06211c"), ("#f28c28", "#ff4fa3", "#1a0f05"), ("#b7ff3c", "#17a589", "#0f2305"),
+    ("#ff3d6e", "#ffb347", "#1a0f05"),
+]
+
+
+def accent_for(ed):
+    """Every edition gets its own colour pair: band gradient, stickers, crate glow, back-issue sticker."""
+    key = str(ed.get("date") or ed.get("week") or "")
+    a, b, ink = ACCENTS[sum(ord(c) * (i + 3) for i, c in enumerate(key)) % len(ACCENTS)]
+    return f"--sticker:{a}; --sticker-2:{b}; --accent-ink:{ink}"
+
+
+def belt_html(tracks, label="this week’s crate"):
+    arts = [t["album_art"] for t in tracks if t.get("album_art")][:24]
+    if len(arts) < 6:
+        return ""
+    imgs = "".join(f'<img loading="lazy" src="{esc(a)}" alt="">' for a in arts)
+    return f'<div class="belt" aria-hidden="true"><div class="belt-track">{imgs}{imgs}</div><span class="belt-label">{esc(label)}</span></div>'
+
+
+def nice_date(iso, weekday=True):
+    """'2026-09-28' → 'Monday 28 September 2026' (falls back to the input)."""
+    try:
+        import datetime as _dt
+        d = _dt.date.fromisoformat(iso)
+        day = f"{DAYS[d.weekday()]} " if weekday else ""
+        return f"{day}{d.day} {MONTHS[d.month - 1]} {d.year}"
+    except Exception:
+        return iso or ""
+
 
 def tag_color(tag):
-    h = sum(ord(c) for c in tag)
-    c = TAG_COLORS[h % len(TAG_COLORS)]
-    dark = c == "var(--sticker-tan)"
-    return f"background:{c}; color:{'#f6ecd6' if dark else '#241c12'}"
+    bg, fg = STICKERS[sum(ord(c) for c in tag) % len(STICKERS)]
+    return f"background:{bg}; color:{fg}"
+
 
 def chip(tag, count=None, href=None):
     inner = f"{esc(tag)} <b>{count}</b>" if count is not None else esc(tag)
@@ -601,14 +799,43 @@ def chip(tag, count=None, href=None):
         return f'<a class="chip" href="{esc(href)}">{inner}</a>'
     return f'<span class="chip">{inner}</span>'
 
+
 def vintage(track):
     try:
         return int(year(track.get("release_date")) or 0) < 2015
     except ValueError:
         return False
 
+
 def artist_name(tr):
     return tr["artists"][0] if tr.get("artists") else tr.get("artist", "")
+
+
+def headline_of(ed):
+    """The article title: an explicit headline, else the theme name, else the
+    playlist title's tail. Editions without a headline read as a date — the
+    lint warns about that."""
+    return (ed.get("headline") or (ed.get("theme") or {}).get("name")
+            or ed.get("playlist_title", "").split("— ")[-1]).strip()
+
+
+def intro_text(ed):
+    """The '— ed.' intro: the full editor note, signed once."""
+    note = (ed.get("editor_note") or "").strip()
+    for tail in (" — ed.", "— ed.", " —ed.", "-- ed."):
+        if note.endswith(tail):
+            note = note[: -len(tail)].rstrip()
+    return note
+
+
+def record_html(art, label, alt="", autoplay=False, cls=""):
+    auto = " data-autoplay" if autoplay else ""
+    return f'''<div class="record {cls}"{auto}>
+  <div class="disc" data-label="{esc(label)}"></div>
+  <div class="sleeve-big"><img src="{esc(art)}" alt="{esc(alt)}"><div class="corner"></div></div>
+  <div class="arm"></div>
+</div>'''
+
 
 def sleeve_html(tr, ed, tag, is_pick):
     b = ed["blurbs"].get(tr["uri"], {})
@@ -618,7 +845,7 @@ def sleeve_html(tr, ed, tag, is_pick):
     title = esc(tr.get("name") or tr.get("track"))
     hype = dur(tr.get("duration_ms")) or "—"
     vint = " vintage" if vintage(tr) else ""
-    tag_html = (f'<div class="starburst">EDITOR’S<br>PICK</div>' if is_pick
+    tag_html = ('<div class="starburst">EDITOR’S<br>PICK</div>' if is_pick
                 else f'<div class="tag" style="{tag_color(tag)}">{esc(tag)}</div>')
     hand = ""
     if b.get("quote") and len(b["quote"]) < 70:
@@ -636,11 +863,12 @@ def sleeve_html(tr, ed, tag, is_pick):
   </div>
 </div>'''
 
+
 def modal_html(tr, ed, tag, pos, is_pick, ed_date, artist_links=None):
     b = ed["blurbs"].get(tr["uri"], {})
     src = ed["sources"].get(b.get("src", ""), {})
     uri_id = tr["uri"].rsplit(":", 1)[-1]
-    art = esc(tr.get("album_art") or "")
+    art = tr.get("album_art") or ""
     artist = esc(artist_name(tr))
     title = esc(tr.get("name") or tr.get("track"))
     album = esc(tr.get("album"))
@@ -651,7 +879,7 @@ def modal_html(tr, ed, tag, pos, is_pick, ed_date, artist_links=None):
     if album: facts.append(f"<b>{album}</b>" + (f" · {y}" if y else ""))
     if d: facts.append(d)
     if tag: facts.append(esc(tag))
-    label = f"NOW<br>SPINNING<br>{ed_date}"
+    label = f"Now Spinning · {ed_date}"
     quote = f'<blockquote class="press">{esc(b["quote"])}</blockquote>' if b.get("quote") else ""
     clip = ""
     if src and src.get("url"):
@@ -673,15 +901,10 @@ def modal_html(tr, ed, tag, pos, is_pick, ed_date, artist_links=None):
         bc = (f'<a class="ghost-btn" href="{esc(artist_links["bandcamp"])}" target="_blank" rel="noopener">'
               f'◆ Bandcamp</a>')
     return f'''<div class="modal-back" id="modal-{uri_id}">
-  <div class="modal" role="dialog" aria-label="{artist} {title}">
+  <div class="modal" role="dialog" aria-modal="true" aria-label="{artist} {title}">
     <button class="closer" data-close aria-label="close">✕</button>
-    <div class="vinyl-side">
-      <div class="the-record">
-        <div class="disc" data-label="{label}"></div>
-        <div class="sleeve-big"><img src="{art}" alt=""><div class="corner"></div></div>
-      </div>
-    </div>
-    <div class="notes-side">
+    <div class="record-side">{record_html(art, label)}</div>
+    <div class="liner">
       <div class="kick">№ {pos:02d} · {esc(ed_date)}</div>
       <h3>{artist}<span class="t">{title}</span></h3>
       <div class="facts">{" &nbsp;·&nbsp; ".join(facts)}</div>
@@ -689,17 +912,38 @@ def modal_html(tr, ed, tag, pos, is_pick, ed_date, artist_links=None):
       {quote}
       {clip}
       <div class="playrow">{play}{bc}</div>
+      <div class="modal-nav">
+        <button type="button" data-step="-1">← previous record</button>
+        <button type="button" data-step="1">next record →</button>
+      </div>
     </div>
   </div>
 </div>'''
 
-def page(title, body, desc="", nav_active="", pre_nav=""):
-    nav = [("THE LOG", "/", "log"), ("EXPLORE", "/explore/", "explore")]
+
+def crate_html(sleeves_html, n, extra_cls=""):
+    """A crate of sleeves. Flip view by default when there is something to flip
+    through; the visitor's choice is remembered across pages."""
+    view = "flip" if n >= 4 else "grid"
+    few = " few" if n < 7 else ""
+    return f'''<div class="crate{few} {extra_cls}" data-view="{view}" tabindex="0" role="group" aria-label="crate of {n} records; use the arrow keys to flip through">
+  <div class="crate-bar">
+    <button type="button" class="nav" data-crate-prev aria-label="previous records">‹</button>
+    <button type="button" class="nav" data-crate-next aria-label="next records">›</button>
+    <button type="button" class="view" data-crate-toggle>grid</button>
+  </div>
+  <div class="sleeves">{sleeves_html}</div>
+</div>'''
+
+
+def page(title, body, desc="", nav_active="", pre_nav="", accent=""):
+    nav = [("Latest", "/", "log"), ("Back issues", "/#back-issues", "issues"), ("Explore", "/explore/", "explore"),
+           ("Feed", "/feed/", "feed")]
     parts = []
     for label, href, key in nav:
         cls = ' class="nav-active"' if key == nav_active else ""
         parts.append(f'<a href="{href}"{cls}>{label}</a>')
-    nav_html = f'<span class="navlinks">{" ".join(parts)}</span>'
+    nav_html = "\n  ".join(parts)
     return f'''<!doctype html>
 <html lang="en">
 <head>
@@ -707,54 +951,61 @@ def page(title, body, desc="", nav_active="", pre_nav=""):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <meta name="description" content="{esc(desc)}">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='46' fill='%23111114'/><circle cx='50' cy='50' r='14' fill='%23c8442e'/><circle cx='50' cy='50' r='4' fill='%23111114'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='48' fill='%2315110e'/><circle cx='50' cy='50' r='15' fill='%23ff6b1a'/><circle cx='50' cy='50' r='4' fill='%2315110e'/></svg>">
+<link rel="alternate" type="application/rss+xml" title="Now Spinning" href="/feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Monoton&family=Alfa+Slab+One&family=Caveat:wght@500;700&family=Courier+Prime:wght@400;700&family=Libre+Franklin:wght@400;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..700&family=Permanent+Marker&display=swap" rel="stylesheet">
 <style>
 {CSS}
 </style>
 </head>
-<body>
+<body style="{accent}">
 <div class="wrap">
 <header class="masthead">
-  <div class="monday-note hand" style="color:#59e6b3; font-size:1.05rem; transform:rotate(-4deg); text-shadow:0 0 8px rgba(89,230,179,.7)">♪ new edition every monday ♪</div>
-  <div class="tube">NOW SPINNING</div>
-  <div class="under"><span>{TAGLINE.upper()}</span><span class="dot">●</span><span>EST. 2026</span></div>
+  <div>
+    <a class="logo" href="/" aria-label="Now Spinning, home"><span class="badge" aria-hidden="true"></span><span class="word">now<b>spinning</b></span></a>
+    <p class="strap">{TAGLINE}</p>
+  </div>
+  <div class="tools"><span class="open-sign">open late · every Monday</span></div>
 </header>
 {pre_nav}
-<nav class="blogstrip">
+<nav class="blogstrip" aria-label="site">
   {nav_html}
-  <span>CRATE-DIGGING, DOCUMENTED</span>
-  <span>NO ALGORITHMS · EVER</span>
+  <span class="right">every sleeve sourced</span>
 </nav>
 {body}
-<footer>
+<footer class="site">
   <div class="about">
-    <h4>ABOUT THIS LOG</h4>
-    <p>Every Monday: one playlist of new and lesser-known prog, fusion and fringe,
-    assembled from the week’s writing. Nothing over 500k monthly listeners; no artist
-    twice in eight weeks; no track ever repeats. Every entry credits the article that
-    found it, and <a href="/explore/">Explore</a> indexes the whole growing collection —
-    by genre and by artist. The archive grows forever.</p>
+    <h4>About this log</h4>
+    <p>Every Monday: one playlist of new and lesser-known prog, fusion and fringe music,
+    pulled from the week’s writing about it. Nothing over 500k monthly listeners; no artist
+    twice in eight weeks; no track ever repeats. Every record credits the article that
+    found it, and <a href="/explore/">Explore</a> indexes the whole growing collection
+    by genre and by artist.</p>
   </div>
-  <div class="colophon">NOW SPINNING <span class="dot">●</span> COMPILED WEEKLY <span class="dot">●</span> EVERY SLEEVE SOURCED</div>
+  <div class="colophon">Now Spinning · compiled weekly · every sleeve sourced<br>
+  <a href="/status/">status</a> · <a href="/corrections/">corrections</a> · <a href="/feed.xml">rss</a></div>
 </footer>
 </div>
 <script>{JS}</script>
 </body>
 </html>'''
 
+
 def load_all():
     artists = {}
     ap = DATA / "artists.json"
     if ap.exists():
-        artists = json.loads(ap.read_text())
+        artists = json.loads(ap.read_text(encoding="utf-8"))
     editions = []
     for d in sorted(DATA.iterdir(), reverse=True) if DATA.exists() else []:
+        if not d.is_dir() or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", d.name):
+            continue
         if not (d / "edition.json").exists() or not (d / "tracks.json").exists():
             continue
-        ed = json.loads((d / "edition.json").read_text())
-        tk = json.loads((d / "tracks.json").read_text())
+        ed = json.loads((d / "edition.json").read_text(encoding="utf-8"))
+        tk = json.loads((d / "tracks.json").read_text(encoding="utf-8"))
         # D-4 fix (2026-09-02): lanes live IN the edition, never in the live
         # draft.json (which holds only the current week and would corrupt every
         # older edition on rebuild).
@@ -768,68 +1019,121 @@ def load_all():
         editions.append({"dir": d.name, "ed": ed, "tk": tk, "tracks": tracks})
     return editions, artists
 
-def build_edition(e, artists):
-    ed, tk, tracks = e["ed"], e["tk"], e["tracks"]
-    cover = (tk.get("images") or [{}])[0].get("url", "")
-    n = len(tracks)
-    date = ed["date"]
-    title_bit = ed["playlist_title"].split("— ")[-1]
+
+SHELF_ORDER = {k: i for i, (k, _l, _t) in enumerate(SHELVES)}
+
+MODE_HEAD = {
+    "lineage":    "The deep dive",
+    "living":     "Who is making this now",
+    "moment":     "The moment",
+    "microgenre": "What defines the sound",
+}
+
+
+def deep_dive_html(ed, tracks, headline=""):
     theme = ed.get("theme", {})
     deep = theme.get("deep", {})
-    deep_block = ""
-    if deep:
-        art_of = {}
-        for tr in tracks:
-            an = artist_name(tr)
-            if an not in art_of and tr.get("album_art"):
-                art_of[an] = tr["album_art"]
-        paras = "".join(f'<p class="dpara">{esc(p)}</p>' for p in deep.get("paras", []))
-        trees = []
+    if not deep:
+        return ""
+    art_of = {}
+    for tr in tracks:
+        an = artist_name(tr)
+        if an not in art_of and tr.get("album_art"):
+            art_of[an] = tr["album_art"]
+    mode = ed.get("scene_mode") or "lineage"  # legacy editions render as before
+    plist = deep.get("paras", [])
+    paras = "".join(f'<p class="dpara{" first" if i == 0 else ""}">{esc(p)}</p>' for i, p in enumerate(plist))
+    if mode == "living":
+        paras = f'<div class="scene-essay">{paras}</div>'
+    blocks = []
+    if mode == "living" and deep.get("now"):
+        now = deep["now"]
+        notes = []
+        for key, label in (("bands", "BANDS IN THIS EDITION"), ("labels", "LABELS / COLLECTIVES"), ("cities", "CITIES / PLACES")):
+            items = [i for i in now.get(key, []) if i.get("name")]
+            if items:
+                lis = "".join(
+                    f'<li><b>{esc(i["name"])}</b>' + (f' — {esc(i["note"])}' if i.get("note") else '') + '</li>'
+                    for i in items)
+                notes.append(f'<section class="scene-note card"><h3>{label}</h3><ul>{lis}</ul></section>')
+        if notes:
+            blocks.append(f'<div class="scene-notes">{"".join(notes)}</div>')
+    elif mode == "moment" and deep.get("timeline"):
+        entries = []
+        for item in deep["timeline"]:
+            stamp = " · ".join(str(item[k]) for k in ("year", "place") if item.get(k))
+            entries.append(f'<li><span class="moment-stamp">{esc(stamp)}</span><span><b>{esc(item["event"])}</b> — {esc(item["note"])}</span></li>')
+        blocks.append(f'<ol class="moment-timeline">{"".join(entries)}</ol>')
+    elif mode == "microgenre" and deep.get("sound_markers"):
+        markers = "".join(f'<li><b>{esc(item["marker"])}</b> — {esc(item["note"])}</li>' for item in deep["sound_markers"])
+        records = "".join(f'<li><b>{esc(item["title"])}</b> — {esc(item["note"])}</li>' for item in deep.get("key_records", []))
+        practitioners = "".join(f'<li><b>{esc(item["name"])}</b> — {esc(item["note"])}</li>' for item in deep.get("practitioners", []))
+        blocks.append(f'''<div class="microgenre-essay">
+  <div class="sound-column card"><h3>Sound markers</h3><ul>{markers}</ul></div>
+  <div class="sound-column card"><h3>Key records</h3><ul>{records}</ul></div>
+  <div class="sound-column card"><h3>Making it now</h3><ul>{practitioners}</ul></div>
+</div>''')
+    else:
         for t in deep.get("trees", []):
             items = []
             root_art = t.get("root_art")
             root_img = (f'<img loading="lazy" src="{esc(root_art)}" alt="">' if root_art
                         else '<span class="node-blank"></span>')
             for it in t.get("items", []):
-                mark = '<span class="here-mark">◆ THIS EDITION</span>' if it.get("here") else ""
+                mark = '<span class="here-mark">this edition</span>' if it.get("here") else ""
                 art = it.get("art") or art_of.get(it["name"].split(" (")[0].split(" →")[0].strip())
                 img = (f'<img loading="lazy" src="{esc(art)}" alt="">' if art else
                        '<span class="node-blank"></span>')
-                items.append(f'''<li>{img}<span class="node"><b>{esc(it["name"])}</b> — {esc(it["note"])}{mark}</span></li>''')
-            trees.append(f'''<div class="tree">
+                items.append(f'<li>{img}<span class="node"><b>{esc(it["name"])}</b> — {esc(it["note"])}{mark}</span></li>')
+            blocks.append(f'''<div class="tree">
   <div class="tree-title">{esc(t["title"])}</div>
-  <div class="tree-root-row">{root_img}<div class="tree-root mono">{esc(t["root"])}</div></div>
+  <div class="tree-root-row">{root_img}<div class="tree-root">{esc(t["root"])}</div></div>
   <ul class="tree-items">{"".join(items)}</ul>
-  <div class="tree-cap hand">{esc(t.get("caption", ""))}</div>
+  <div class="tree-cap">{esc(t.get("caption", ""))}</div>
 </div>''')
-        mode = ed.get("scene_mode") or "lineage"  # legacy editions render as before
-        mode_head = {
-            "lineage":    "THE DEEP DIVE",
-            "living":     "WHO IS MAKING THIS NOW",
-            "moment":     "THE MOMENT",
-            "microgenre": "WHAT DEFINES THE SOUND",
-        }.get(mode, "THE DEEP DIVE")
-        deep_block = f'''<section class="deepdive" data-scene-mode="{esc(mode)}">
-  <h2>{mode_head} — {esc(theme.get("name", "").upper())}</h2>
+    tree_mode = mode not in ("living", "moment", "microgenre")
+    blocks_html = f'<div class="blocks{" trees" if tree_mode else ""}">{"".join(blocks)}</div>' if blocks else ""
+    outro = f'<p class="outro">{esc(deep["outro"])}</p>' if deep.get("outro") else ""
+    mode_head = MODE_HEAD.get(mode, "The deep dive")
+    tname = (theme.get("name") or "").strip()
+    if tname and tname != headline:
+        head = f'<div class="mode">{mode_head}</div><h2>{esc(tname)}</h2>'
+    else:
+        head = f'<h2>{mode_head}</h2>'
+    return f'''<section class="deepdive prose" data-scene-mode="{esc(mode)}">
+  {head}
   <p class="lead">{esc(deep.get("intro", ""))}</p>
   {paras}
-  <div class="trees">{"".join(trees)}</div>
-  <p class="outro">{esc(deep.get("outro", ""))}</p>
+  {blocks_html}
+  {outro}
 </section>'''
-    shelf_map = {}
-    for tr in tracks:
-        shelf_map.setdefault(shelf_for(tr["tag"]), []).append(tr)
-    order = {"prog-metal": 0, "prog-rock": 1, "post-psych": 2, "jazz-fusion": 3, "jazz": 4, "zeuhl-cant": 5, "fringe": 6}
-    parts = [f'''<div class="edhead">
-  <img class="cover" src="{esc(cover)}" alt="playlist cover mosaic">
+
+
+def build_edition(e, artists):
+    ed, tk, tracks = e["ed"], e["tk"], e["tracks"]
+    cover = (tk.get("images") or [{}])[0].get("url", "")
+    if not cover and tracks:
+        cover = tracks[0].get("album_art", "")
+    n = len(tracks)
+    date = ed["date"]
+    title_bit = ed["playlist_title"].split("— ")[-1]
+    headline = headline_of(ed)
+    deck = (ed.get("deck") or "").strip()
+    shelf_notes = ed.get("shelf_notes") or {}
+    deck_html = f'<p class="deck">{esc(deck)}</p>' if deck else ""
+    parts = [f'''<header class="edhead" data-band>
+  <div class="ghost-no" aria-hidden="true">{int(ed["week"]):02d}</div>
+  {record_html(cover, f"Now Spinning · {date}", alt="playlist cover", autoplay=True)}
   <div>
-    <div class="kick" style="font-family:'Courier Prime',monospace;font-size:.66rem;letter-spacing:.3em;color:var(--neon2)">EDITION {ed["week"]} · {esc(date)} · {n} TRACKS</div>
-    <h2>{esc(title_bit)}</h2>
-    <p class="sub">The full log for this week — every entry annotated and sourced.
-    <a href="{esc(ed['playlist_url'])}" style="white-space:nowrap">▶ play the whole edition on Spotify</a></p>
-    <span class="ednote">{esc(ed["editor_note"].split(". ")[0])}. — ed.</span>
+    <div class="kick"><b>Edition {ed["week"]}</b> · {esc(nice_date(date))} · {n} tracks</div>
+    <h1>{esc(headline)}</h1>
+    {deck_html}
+    <p class="standfirst">{esc(intro_text(ed))} — ed.</p>
+    <div class="actions">
+      <a class="btn" href="{esc(ed['playlist_url'])}" target="_blank" rel="noopener"><span class="dot" aria-hidden="true"></span>Listen to the whole edition on Spotify</a>
+    </div>
   </div>
-</div>''']
+</header>''']
     modals = []
     i = 1
     spotlight_uris = set()
@@ -837,37 +1141,54 @@ def build_edition(e, artists):
         sc = [t for t in tracks if t.get("lane") == "scene"]
         spotlight_uris = {t["uri"] for t in sc}
         sleeves = "".join(sleeve_html(t, ed, t["tag"], False) for t in sc)
+        angle = (ed.get("scene_angle") or "").strip()
+        angle_html = f'<p class="angle">{esc(angle)}</p>' if angle else ""
         parts.append(f'''<section class="spotlight" id="spotlight">
-  <h2>★ SPOTLIGHT · FEATURED SCENE ★</h2>
-  <div class="name">{esc(ed["scene"])}</div>
-  <p class="note">Each edition tips the hat to one scene — a geography, a family tree, a moment. This week: {esc(ed["scene"])}.</p>
-  <div class="crate" style="margin-top:1.1rem"><div class="sleeves">{sleeves}</div></div>
+  <div class="divider">★ SPOTLIGHT</div>
+  <h2 class="scene-name">{esc(ed["scene"])}</h2>
+  {angle_html}
+  {crate_html(sleeves, len(sc))}
 </section>''')
         for tr in sc:
             modals.append(modal_html(tr, ed, tr["tag"], i, False, date, artists.get(artist_name(tr)))); i += 1
-    parts.append(deep_block)  # deep dive AFTER the spotlight
-    for key in sorted(shelf_map, key=lambda k: order.get(k, 9)):
+    parts.append(deep_dive_html(ed, tracks, headline))  # deep dive AFTER the spotlight
+    shelf_map = {}
+    for tr in tracks:
+        shelf_map.setdefault(shelf_for(tr["tag"]), []).append(tr)
+    for key in sorted(shelf_map, key=lambda k: SHELF_ORDER.get(k, 9)):
         items = [t for t in shelf_map[key] if t["uri"] not in spotlight_uris]
+        if not items:
+            continue  # 2026-10-05: scene-lane tracks live in the spotlight, not an empty shelf
         label = SHELF_LABEL[key]
         subs = " · ".join(sorted({t["tag"] for t in items}))
+        note = (shelf_notes.get(key) or "").strip()
+        note_html = f'<div class="shelf-note">{esc(note)}</div>' if note else ""
         sleeves = "".join(sleeve_html(t, ed, t["tag"], t.get("lane") == "wildcard") for t in items)
         parts.append(f'''<section class="shelf-section" id="shelf-{esc(key)}">
   <div class="shelf-head">
     <div class="divider">{esc(label)}<span class="count">{len(items)} TRACKS</span></div>
-    <div class="bin-sub">{esc(subs)}</div>
+    <div>{note_html}<div class="bin-sub">{esc(subs)}</div></div>
   </div>
-  <div class="crate"><div class="sleeves">{sleeves}</div></div>
+  {crate_html(sleeves, len(items))}
 </section>''')
         for tr in items:
             modals.append(modal_html(tr, ed, tr["tag"], i, tr.get("lane") == "wildcard", date, artists.get(artist_name(tr)))); i += 1
+    signoff = (ed.get("signoff") or "").strip()
+    if signoff:
+        parts.append(f'<footer class="signoff"><p>{esc(signoff)}</p><span class="sig">— ed.</span></footer>')
     parts.append("".join(modals))
-    return page(f'{title_bit} — {SITE_NAME}', "\n".join(parts),
-                desc=f'Liner notes for the {date} edition: {n} tracks, every source linked.', nav_active="log")
+    page_title = f'{headline} · {title_bit} — {SITE_NAME}' if headline != title_bit else f'{title_bit} — {SITE_NAME}'
+    return page(page_title, "\n".join(parts),
+                desc=deck or f'Liner notes for the {date} edition: {n} tracks, every source linked.', nav_active="log",
+                accent=accent_for(ed))
+
 
 def build_front(editions, artists):
     e = editions[0]
     ed, tk, tracks = e["ed"], e["tk"], e["tracks"]
     cover = (tk.get("images") or [{}])[0].get("url", "")
+    if not cover and tracks:
+        cover = tracks[0].get("album_art", "")
     total_tracks = sum(len(x["tracks"]) for x in editions)
     all_artists = {artist_name(t) for x in editions for t in x["tracks"]}
     tag_count = {}
@@ -881,103 +1202,109 @@ def build_front(editions, artists):
             src_seen.setdefault(s.get("outlet", s["name"]),
                                 f'<a href="{esc(s["url"])}" target="_blank" rel="noopener">{esc(s.get("outlet", s["name"]))}</a>')
     src_str = " · ".join(src_seen.values()) or "the standing pool"
+    headline = headline_of(ed)
+    deck = (ed.get("deck") or "").strip() or intro_text(ed)
 
-    hero = f'''<section class="hero">
-  <div class="hero-grid">
-    <a href="{esc(e['dir'])}/"><img class="cover" src="{esc(cover)}" alt="latest edition cover"></a>
-    <div>
-      <div class="kick">LATEST EDITION · {esc(ed["date"])} · {len(tracks)} TRACKS</div>
-      <h2><a href="{esc(e['dir'])}/">{esc(ed["playlist_title"].split("— ")[-1])}</a></h2>
-      <div class="actions">
-        <a class="spotify-btn" href="{esc(ed['playlist_url'])}">▶ Spotify</a>
-        <a href="{esc(e['dir'])}/" class="ghost-btn">Read the edition →</a>
-      </div>
+    hero = f'''<section class="hero" data-band>
+  <div class="ghost-no" aria-hidden="true">{int(ed["week"]):02d}</div>
+  <a href="{esc(e['dir'])}/" aria-label="open the latest edition">{record_html(cover, f"Now Spinning · {ed['date']}", alt="latest edition cover", autoplay=True)}</a>
+  <div>
+    <div class="kick"><b>Edition {ed["week"]}</b> · {esc(nice_date(ed["date"]))} · {len(tracks)} tracks</div>
+    <h2><a href="{esc(e['dir'])}/">{esc(headline)}</a></h2>
+    <p class="deck">{esc(deck)}</p>
+    <div class="actions">
+      <a class="btn" href="{esc(ed['playlist_url'])}" target="_blank" rel="noopener"><span class="dot" aria-hidden="true"></span>Listen on Spotify</a>
+      <a href="{esc(e['dir'])}/" class="btn ghost">Read the liner notes</a>
     </div>
   </div>
-</section>'''
+</section>
+{belt_html(tracks, f"{len(tracks)} records this week — hover to pause")}'''
 
     stats = f'''<div class="stats-row">
-  <div class="stat"><div class="n">{len(editions)}</div><div class="l">editions</div></div>
-  <div class="stat"><div class="n">{total_tracks}</div><div class="l">tracks logged</div></div>
-  <div class="stat"><div class="n">{len(all_artists)}</div><div class="l">artists</div></div>
-  <div class="stat"><div class="n">{len(tag_count)}</div><div class="l">genre tags</div></div>
+  <span class="lede">In the crate so far:</span>
+  <span class="stat"><span class="n">{len(editions)}</span>{"edition" if len(editions) == 1 else "editions"}</span>
+  <span class="stat"><span class="n">{total_tracks}</span>tracks</span>
+  <span class="stat"><span class="n">{len(all_artists)}</span>artists</span>
+  <span class="stat"><span class="n">{len(tag_count)}</span>genre tags</span>
 </div>'''
 
-    theme_block = ""
     if theme and theme.get("paras"):
         plist = []
         for i, p in enumerate(theme["paras"]):
-            cls = ' class="lead"' if i == 0 else ""
+            cls = ' class="feature-lead"' if i == 0 else ""
             plist.append(f"<p{cls}>{esc(p)}</p>")
         paras = "".join(plist)
-        theme_block = f'''<section class="themeessay">
-  <div class="t-kick">★ {esc(theme.get("kicker", "THE THEME THIS WEEK"))} — {esc(theme.get("origin", ""))}</div>
-  <h3>{esc(theme.get("name", ""))}</h3>
+        rubric = (theme.get("kicker") or "This week’s feature").strip().lower().capitalize()
+        aside = f'<div class="aside"><span class="rubric">{esc(rubric)}</span>{esc(theme.get("origin", ""))}</div>'
+        fname = (theme.get("name") or "").strip()
+        fhead = f"<h3>{esc(fname)}</h3>" if fname and fname != headline else ""
+        theme_block = f'''<section class="feature prose">
+  {aside}
+  {fhead}
   {paras}
-  <div class="srcs mono">Sourced from the week’s writing: {src_str}</div>
+  <div class="srcs">Sourced from the week’s writing: {src_str}</div>
 </section>'''
     else:
-        theme_block = f'''<section class="themeessay">
-  <div class="t-kick">★ {esc(ed["editor_note"].split(". ")[0])}</div>
-  <p class="lead">{esc(ed["editor_note"])}</p>
-  <div class="srcs mono">Sourced from the week’s writing: {src_str}</div>
+        theme_block = f'''<section class="feature prose">
+  <p class="feature-lead">{esc(ed["editor_note"])}</p>
+  <div class="srcs">Sourced from the week’s writing: {src_str}</div>
 </section>'''
 
     rows = []
     for x in editions[1:]:
         cov = (x["tk"].get("images") or [{}])[0].get("url", "")
         xtheme = x["ed"].get("theme", {})
-        theme_line = esc((xtheme.get("paras") or [""])[0])[:170] + "…"
-        rows.append(f'''<div class="arch-row">
-  <a href="{esc(x['dir'])}/"><img src="{esc(cov)}" alt=""></a>
-  <div>
-    <div class="when">EDITION {x["ed"]["week"]} · {esc(x["ed"]["date"])}</div>
-    <h4><a href="{esc(x['dir'])}/">{esc(xtheme.get("name", x["ed"]["playlist_title"].split("— ")[-1]))}</a></h4>
-    <div class="desc">{theme_line}</div>
+        line = (x["ed"].get("deck") or (xtheme.get("paras") or [""])[0] or x["ed"].get("editor_note", "")).strip()
+        if len(line) > 150:
+            line = line[:150].rsplit(" ", 1)[0] + "…"
+        rows.append(f'''<a class="issue" href="{esc(x['dir'])}/" style="{accent_for(x["ed"])}">
+  <div class="cover"><span class="ed">Ed. {x["ed"]["week"]}</span><img loading="lazy" src="{esc(cov)}" alt=""></div>
+  <div class="label">
+    <div class="when">{esc(nice_date(x["ed"]["date"], weekday=False))}</div>
+    <h4>{esc(headline_of(x["ed"]))}</h4>
+    <div class="desc">{esc(line)}</div>
   </div>
-  <div class="go"><a href="{esc(x['dir'])}/">READ →</a></div>
-</div>''')
-    archive = f'''<section class="archive">
+</a>''')
+    archive = f'''<section class="archive" id="back-issues">
   <div class="archive-head">
-    <h3>The Archive</h3>
-    <span class="hint">EVERY EDITION, FOREVER · <a href="/explore/">EXPLORE THE COLLECTION →</a></span>
+    <h3>Back issues</h3>
+    <span class="hint">Every edition stays up. <a href="/explore/">Explore the whole collection</a></span>
   </div>
-  {"".join(rows) if rows else '<p class="desc" style="color:var(--text-dim)">Older editions will collect here as the weeks go on.</p>'}
+  {f'<div class="ledge"><div class="issues">{"".join(rows)}</div></div>' if rows else '<p class="empty">Older editions will collect here as the Mondays go by.</p>'}
 </section>'''
     return page(f'{SITE_NAME} — {TAGLINE}', hero + theme_block + archive,
-                nav_active="log", pre_nav=stats)
+                desc=f"{headline}. {deck}", nav_active="log", pre_nav=stats, accent=accent_for(ed))
+
 
 def build_explore(editions, artists):
-    # ---- genre pane ----
-    shelf_map = {}
+    # ---- genre pane: a wall of sleeves per shelf, tags as stickers ----
+    shelf_map, tag_count = {}, {}
     for x in editions:
         for tr in x["tracks"]:
-            shelf_map.setdefault(shelf_for(tr["tag"]), {}).setdefault(tr["tag"], []).append((tr, x))
-    order = {"prog-metal": 0, "prog-rock": 1, "post-psych": 2, "jazz-fusion": 3, "jazz": 4, "zeuhl-cant": 5, "fringe": 6}
+            shelf_map.setdefault(shelf_for(tr["tag"]), []).append((tr, x))
+            tag_count[tr["tag"]] = tag_count.get(tr["tag"], 0) + 1
+    stickers = [f'<button type="button" class="all">all {sum(tag_count.values())} records</button>']
+    for tag in sorted(tag_count, key=lambda k: (-tag_count[k], k)):
+        stickers.append(f'<button type="button" data-tag="{esc(tag)}" style="{tag_color(tag)}">{esc(tag)} · {tag_count[tag]}</button>')
     gsecs = []
-    for key in sorted(shelf_map, key=lambda k: order.get(k, 9)):
-        tags = shelf_map[key]
-        total = sum(len(v) for v in tags.values())
-        groups = []
-        for tag in sorted(tags, key=lambda t: -len(tags[t])):
-            rows = []
-            for (tr, x) in tags[tag]:
-                art = esc(tr.get("album_art") or "")
-                rows.append(f'''<div class="trow">
-  {f'<img loading="lazy" src="{art}" alt="">' if art else ''}
-  <div class="who"><b>{esc(artist_name(tr))}</b> — <span class="t">{esc(tr.get("name") or tr.get("track"))}</span></div>
-  <div class="which"><a href="/{esc(x['dir'])}/">ED. {x["ed"]["week"]} · {esc(x["ed"]["date"])}</a></div>
-</div>''')
-            groups.append(f'''<div class="taggroup" id="g-{esc(tag)}">
-  <span class="tagname">{esc(tag)} · {len(tags[tag])}</span>
-  {"".join(rows)}
-</div>''')
+    for key in sorted(shelf_map, key=lambda k: SHELF_ORDER.get(k, 9)):
+        items = sorted(shelf_map[key], key=lambda p: (-p[1]["ed"]["week"], artist_name(p[0]).casefold()))
+        tags_here = sorted({tr["tag"] for tr, _x in items})
+        minis = []
+        for tr, x in items:
+            art = tr.get("album_art") or ""
+            find = esc((tr["tag"] + " " + artist_name(tr) + " " + (tr.get("name") or "")).lower())
+            minis.append(f'''<a class="mini" href="/{esc(x['dir'])}/#modal-{esc(tr["uri"].rsplit(":", 1)[-1])}" data-tag="{esc(tr["tag"])}" data-find="{find}" style="{accent_for(x["ed"])}">
+  <span class="tag" style="{tag_color(tr["tag"])}">{esc(tr["tag"])}</span>
+  <img loading="lazy" src="{esc(art)}" alt="">
+  <span class="ed">Ed. {x["ed"]["week"]}</span>
+  <span class="who"><b>{esc(artist_name(tr))}</b><i>{esc(tr.get("name") or tr.get("track"))}</i></span>
+</a>''')
         gsecs.append(f'''<section class="gsec">
-  <h3>{esc(SHELF_LABEL[key])}</h3>
-  <div class="gcount">{total} tracks · {len(tags)} tags</div>
-  {"".join(groups)}
+  <div class="gsec-head"><h3>{esc(SHELF_LABEL[key])}</h3><span class="gcount">{len(items)} records · {len(tags_here)} tags</span></div>
+  <div class="wall">{"".join(minis)}</div>
 </section>''')
-    genre_pane = "".join(gsecs)
+    genre_pane = f'<div class="sticker-wall" aria-label="filter by tag">{"".join(stickers)}</div>' + "".join(gsecs)
     # ---- artist pane ----
     artist_map = {}
     for x in editions:
@@ -997,9 +1324,9 @@ def build_explore(editions, artists):
         L = an[0].upper()
         if not L.isalpha(): L = "#"
         letters.setdefault(L, []).append(an)
-    arows = []
+    groups = []
     for L in sorted(letters):
-        arows.append(f'<div class="alpha">{L}</div>')
+        cards = []
         for an in letters[L]:
             info = artist_map[an]
             tr0 = info["tracks"][0]
@@ -1014,37 +1341,67 @@ def build_explore(editions, artists):
                 la.append(f'<a href="{esc(tr0["artist_spotify"])}" target="_blank" rel="noopener">▶ Spotify</a>')
             tag_chips = "".join(chip(t, href=f"/explore/#g-{t}") for t in sorted(info["tags"]))
             ed_links = " · ".join(
-                f'<a href="/{esc(x["dir"])}/">ED. {x["ed"]["week"]}</a>' for x in sorted(info["editions"], key=lambda z: z["ed"]["week"]))
+                f'<a href="/{esc(x["dir"])}/">Ed. {x["ed"]["week"]}</a>' for x in sorted(info["editions"], key=lambda z: z["ed"]["week"]))
             src_html = ""
             if info["srcs"]:
                 src_html = ' Found via ' + " · ".join(
                     f'<a href="{esc(s["url"])}" target="_blank" rel="noopener">{esc(s["name"])}</a>'
-                    for s in info["srcs"][:3])
-            arows.append(f'''<div class="arow" id="a-{esc(an)}">
-  <div class="top">
-    {f'<img loading="lazy" src="{art}" alt="">' if art else ''}
-    <h4>{esc(an)}</h4>
-    <div class="alinks">{"".join(la)}</div>
-  </div>
-  <div class="meta">
-    {len(info["tracks"])} track{"s" if len(info["tracks"])>1 else ""} · appeared in {ed_links}{src_html}
-    <div class="mini-chips" style="margin-top:.45rem">{tag_chips}</div>
-  </div>
+                    for s in info["srcs"][:2])
+            find = esc((an + " " + " ".join(sorted(info["tags"]))).lower())
+            cards.append(f'''<div class="arow" id="a-{esc(an)}" data-find="{find}">
+  {f'<img loading="lazy" src="{art}" alt="">' if art else '<span></span>'}
+  <div class="top"><h4>{esc(an)}</h4><div class="alinks">{"".join(la)}</div></div>
+  <div class="meta">{len(info["tracks"])} record{"s" if len(info["tracks"])>1 else ""} · {ed_links}.{src_html}<div class="mini-chips">{tag_chips}</div></div>
 </div>''')
-    artist_pane = "".join(arows)
-    body = (f'''<div class="kick" style="font-family:'Courier Prime',monospace;font-size:.66rem;
-  letter-spacing:.3em;color:var(--neon2);margin-bottom:.4rem">THE WHOLE COLLECTION · GROWS EVERY MONDAY</div>
-<h2 style="font-family:'Alfa Slab One',serif;font-weight:400;color:#f2e7cf;font-size:2.1rem;margin-bottom:.3rem">Explore</h2>
-<p style="color:var(--text-dim);font-size:.92rem;max-width:44rem">Every track ever logged, indexed two ways.
-Genres are the fine tags the editors assign; artists carry their verified pages and the articles that
-introduced them.</p>
-<div class="viewtoggle">
-  <button class="vtab on" data-pane="pane-genres">Genres</button>
-  <button class="vtab" data-pane="pane-artists">Artists A–Z</button>
+        groups.append(f'<div class="alpha-group"><div class="alpha">{L}</div><div class="artists">{"".join(cards)}</div></div>')
+    artist_pane = "".join(groups)
+    body = f'''<div class="explore-head">
+<div class="kick"><b>The whole collection</b> · grows every Monday</div>
+<h2>Explore</h2>
+<p>Every record ever logged, two ways in: by the fine genre tags the editor assigns, or
+by artist, with their verified pages and the articles that introduced them. Click a sticker
+to filter; click a sleeve to open its liner notes.</p>
+</div>
+<div class="finder"><input type="search" placeholder="Find an artist, a track or a tag…" aria-label="find an artist, a track or a tag"><span class="hits" aria-live="polite"></span></div>
+<div class="viewtoggle" role="tablist">
+  <button class="vtab on" role="tab" aria-selected="true" data-pane="pane-genres">Genres</button>
+  <button class="vtab" role="tab" aria-selected="false" data-pane="pane-artists">Artists A–Z</button>
 </div>
 <div class="viewpane" id="pane-genres">{genre_pane}</div>
-<div class="viewpane" id="pane-artists" style="display:none">{artist_pane}</div>''')
-    return page(f'Explore — {SITE_NAME}', body, nav_active="explore")
+<div class="viewpane" id="pane-artists" style="display:none">{artist_pane}</div>'''
+    return page(f'Explore — {SITE_NAME}', body, desc="Every track Now Spinning has logged, by genre and by artist.",
+                nav_active="explore", accent=accent_for(editions[0]["ed"]))
+
+
+def build_feed_page(editions):
+    rows = []
+    for x in editions:
+        rows.append(f'''<li><span class="when">Ed. {x["ed"]["week"]} · {esc(nice_date(x["ed"]["date"], weekday=False))}</span>
+  <span><a href="/{esc(x['dir'])}/">{esc(headline_of(x["ed"]))}</a><i>{esc((x["ed"].get("deck") or intro_text(x["ed"]))[:160])}</i></span></li>''')
+    body = f'''<div class="explore-head">
+<div class="kick"><b>Follow the log</b> · one post a week, no newsletter</div>
+<h2>Feed</h2>
+<p>Now Spinning publishes once, on Monday. The RSS feed carries each edition’s headline and
+intro with a link to the liner notes. Paste the address into any reader.</p>
+</div>
+<div class="feedbox">
+  <div class="card">
+    <h3>RSS</h3>
+    <p>Works in Feedly, Inoreader, NetNewsWire, Reeder, Miniflux and anything else that speaks RSS.</p>
+    <div class="copyrow"><input id="feedurl" type="text" readonly value="https://music.hively.dev/feed.xml"><button type="button" data-copy="feedurl">copy</button></div>
+  </div>
+  <div class="card">
+    <h3>Or just come back on Mondays</h3>
+    <p>Every edition stays up forever at its own address, and the <a href="/explore/">Explore</a> page
+    indexes every record ever logged. Corrections are posted at <a href="/corrections/">/corrections/</a>.</p>
+    <p><a class="spotify-btn" href="{esc(editions[0]["ed"]["playlist_url"])}" target="_blank" rel="noopener">▶ This week on Spotify</a></p>
+  </div>
+</div>
+<h3 style="font-size:1.5rem;margin-bottom:.6rem">What has gone out</h3>
+<ul class="feedlist">{"".join(rows)}</ul>'''
+    return page(f'Feed — {SITE_NAME}', body, desc="How to follow Now Spinning: RSS and the archive.",
+                nav_active="feed", accent=accent_for(editions[0]["ed"]))
+
 
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
@@ -1052,17 +1409,22 @@ def main():
     if not editions:
         print("no editions under", DATA); sys.exit(1)
     for e in editions:
-        (OUT / e["dir"]).mkdir(parents=True, exist_ok=True)
-        (OUT / e["dir"] / "index.html").write_text(build_edition(e, artists))
+        edition_out = OUT / e["dir"]
+        ensure_output_dir(edition_out)
+        edition_out.mkdir(parents=True, exist_ok=True)
+        (edition_out / "index.html").write_text(build_edition(e, artists), encoding="utf-8")
         print(f"built edition {e['dir']}")
-    (OUT / "index.html").write_text(build_front(editions, artists))
+    (OUT / "index.html").write_text(build_front(editions, artists), encoding="utf-8")
     (OUT / "explore").mkdir(parents=True, exist_ok=True)
-    (OUT / "explore" / "index.html").write_text(build_explore(editions, artists))
+    (OUT / "explore" / "index.html").write_text(build_explore(editions, artists), encoding="utf-8")
+    (OUT / "feed").mkdir(parents=True, exist_ok=True)
+    (OUT / "feed" / "index.html").write_text(build_feed_page(editions), encoding="utf-8")
     # retire the old /genres/ page — Explore replaces it
     old = OUT / "genres"
     if old.exists():
-        import shutil; shutil.rmtree(old)
+        shutil.rmtree(old)
     print(f"built front + explore ({len(editions)} editions)")
+
 
 if __name__ == "__main__":
     main()
