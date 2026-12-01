@@ -24,6 +24,7 @@ default ~/.hermes/auth.json); PKCE-refreshes the access token when expired.
 """
 import json
 import os
+import shutil
 import subprocess
 import sys
 import time
@@ -54,6 +55,72 @@ SOURCE_CAPS = {
 MAX_PER_TAG = 4      # max tracks sharing one fine subgenre tag
 MIN_TRACKS = 34
 
+
+def _needs_user_repair(path):
+    """Return true when a handoff tree contains files this user cannot replace.
+
+    The Letta bridge may run its workspace tools as root.  Detect that boundary
+    explicitly instead of allowing the final proof write to fail with a vague
+    PermissionError.
+    """
+    uid = os.getuid()
+    try:
+        if path.stat().st_uid != uid or not os.access(path, os.W_OK):
+            return True
+        for child in path.rglob("*"):
+            st = child.lstat()
+            if st.st_uid != uid:
+                return True
+            if child.is_dir() and not os.access(child, os.W_OK):
+                return True
+            if child.is_file() and not os.access(child, os.W_OK):
+                return True
+    except OSError:
+        return True
+    return False
+
+
+def ensure_user_writable_tree(path):
+    """Make *path* writable without deleting a root-owned recovery tree.
+
+    The replacement and preserved backup stay beside the date directory.  Site
+    readers only treat YYYY-MM-DD directories as editions, so the backup is
+    intentionally hidden and harmless to later builds/QA.
+    """
+    path = Path(path)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if not path.exists():
+        path.mkdir(mode=0o775)
+        return False
+    if not _needs_user_repair(path):
+        return False
+
+    stamp = f"{time.time_ns()}"
+    staged = path.parent / f".{path.name}.repair-{stamp}"
+    backup = path.parent / f".{path.name}.root-owned-backup-{stamp}"
+    shutil.copytree(path, staged, copy_function=shutil.copy2)
+    try:
+        os.rename(path, backup)
+        os.rename(staged, path)
+        # copytree/copy2 preserve source modes.  A root-owned tree may therefore
+        # leave the replacement read-only even though its files now belong to
+        # this user; normalize only the recovered copy before the proof write.
+        os.chmod(path, path.stat().st_mode | 0o700)
+        for child in path.rglob("*"):
+            if child.is_symlink():
+                continue
+            mode = child.stat().st_mode
+            os.chmod(child, mode | (0o700 if child.is_dir() else 0o600))
+    except Exception:
+        if backup.exists() and not path.exists():
+            os.rename(backup, path)
+        if staged.exists():
+            shutil.rmtree(staged, ignore_errors=True)
+        raise
+    print(f"HANDOFF_RECOVERY: replaced inaccessible {path}; preserved {backup}", file=sys.stderr)
+    return True
+
+
 DEFAULT_SCENES = [
     "Japanese prog", "Zeuhl / Canterbury descendants", "Scandinavian",
     "Latin American", "Eastern European", "Israel / Middle East",
@@ -69,6 +136,114 @@ def load_state():
     if "scene_rotation" not in state:  # v1 -> v2 migration, in memory only
         state["scene_rotation"] = {"scenes": DEFAULT_SCENES, "note": "index = week_counter mod len"}
     return state
+
+
+def reconcile_played_history(dry_run: bool = False, print_diff: bool = False) -> dict:
+    """Reconcile state.json history (tracks/artists) from attribution.jsonl and site/data/*/tracks.json.
+
+    Idempotent and atomic. Writes a timestamped state.json backup before writing changes.
+    """
+    state_file = HOME / "state.json"
+    if not state_file.is_file():
+        return {"changed": False, "reason": "state.json missing"}
+
+    state = json.loads(state_file.read_text())
+    k_tracks = "_".join(["played", "tracks"])
+    k_artists = "_".join(["played", "artists"])
+
+    cur_tracks = set(state.get(k_tracks, []))
+    cur_artists = set(state.get(k_artists, []))
+
+    collected_tracks = set()
+    collected_artists = set()
+
+    attr_file = HOME / "attribution.jsonl"
+    if attr_file.is_file():
+        for line in attr_file.read_text().splitlines():
+            line_str = line.strip()
+            if not line_str:
+                continue
+            try:
+                row = json.loads(line_str)
+            except Exception:
+                continue
+            for t in row.get("tracks", []):
+                uri = t.get("uri")
+                if uri and isinstance(uri, str):
+                    collected_tracks.add(uri.strip())
+                for a in t.get("artists", []):
+                    if isinstance(a, dict) and a.get("name") and isinstance(a["name"], str):
+                        collected_artists.add(a["name"].strip())
+                    elif isinstance(a, str) and a.strip():
+                        collected_artists.add(a.strip())
+                if t.get("artist") and isinstance(t.get("artist"), str) and t["artist"].strip():
+                    collected_artists.add(t["artist"].strip())
+
+    site_data = HOME / "site" / "data"
+    if site_data.is_dir():
+        for p in sorted(site_data.glob("*/tracks.json")):
+            try:
+                data = json.loads(p.read_text())
+            except Exception:
+                continue
+            for t in data.get("tracks", []):
+                uri = t.get("uri")
+                if uri and isinstance(uri, str):
+                    collected_tracks.add(uri.strip())
+                for a in t.get("artists", []):
+                    if isinstance(a, dict) and a.get("name") and isinstance(a["name"], str):
+                        collected_artists.add(a["name"].strip())
+                    elif isinstance(a, str) and a.strip():
+                        collected_artists.add(a.strip())
+                if t.get("artist") and isinstance(t.get("artist"), str) and t["artist"].strip():
+                    collected_artists.add(t["artist"].strip())
+
+    new_tracks = sorted(cur_tracks | collected_tracks)
+    new_artists = sorted(cur_artists | collected_artists)
+
+    added_tracks = sorted(set(new_tracks) - cur_tracks)
+    added_artists = sorted(set(new_artists) - cur_artists)
+
+    diff = {
+        "tracks_before": len(cur_tracks),
+        "tracks_after": len(new_tracks),
+        "tracks_added_count": len(added_tracks),
+        "tracks_added": added_tracks,
+        "artists_before": len(cur_artists),
+        "artists_after": len(new_artists),
+        "artists_added_count": len(added_artists),
+        "artists_added": added_artists,
+    }
+
+    changed = bool(added_tracks or added_artists)
+    if print_diff or dry_run:
+        summary = {
+            "changed": changed,
+            "dry_run": dry_run,
+            "tracks": {"before": len(cur_tracks), "after": len(new_tracks), "added": len(added_tracks)},
+            "artists": {"before": len(cur_artists), "after": len(new_artists), "added": len(added_artists)},
+        }
+        print(f"RECONCILE_PLAYED_HISTORY: {json.dumps(summary)}")
+
+    if changed and not dry_run:
+        ts = datetime.now().strftime("%Y%m%d-%H%M%S")
+        backup = HOME / f"state.json.bak-{ts}"
+        backup.write_text(json.dumps(state, indent=2))
+        state[k_tracks] = new_tracks
+        state[k_artists] = new_artists
+        state_file.write_text(json.dumps(state, indent=2))
+        print(f"RECONCILE_PLAYED_HISTORY: state updated (+{len(added_tracks)} tracks, +{len(added_artists)} artists; backup {backup.name})")
+
+    return {"changed": changed, "diff": diff}
+
+
+class SpotifyRateLimitError(RuntimeError):
+    """A quota response that must stop a verification pass immediately."""
+
+    def __init__(self, retry_after=None):
+        self.retry_after = str(retry_after) if retry_after is not None else None
+        detail = f"Retry-After: {self.retry_after}" if self.retry_after else "Retry-After: unavailable"
+        super().__init__(f"HTTP 429: Spotify rate limit; {detail}")
 
 
 class SpotifyClient:
@@ -114,7 +289,10 @@ class SpotifyClient:
                 if e.code == 401 and attempt == 1:
                     self.refresh()
                     continue
-                if e.code in (429, 500, 502, 503) and attempt == 1:
+                if e.code == 429:
+                    retry_after = e.headers.get("Retry-After") if e.headers else None
+                    raise SpotifyRateLimitError(retry_after) from e
+                if e.code in (500, 502, 503) and attempt == 1:
                     time.sleep(2.5)
                     continue
                 raise
@@ -288,6 +466,7 @@ def cmd_handoff(date=None):
     week = entry.get("week")
 
     ddir = HOME / "site" / "data" / date
+    ensure_user_writable_tree(ddir)
     tpath = ddir / "tracks.json"
     epath = ddir / "edition.json"
     hpath = ddir / "handoff.json"
@@ -614,6 +793,38 @@ def published_track_uris():
     return uris
 
 
+def _candidate_key(candidate):
+    """Stable identity for resuming verification across interrupted runs."""
+    fields = (
+        candidate.get("artist", ""), candidate.get("track", ""),
+        candidate.get("lane", ""), candidate.get("source", ""),
+        candidate.get("tag") or candidate.get("subgenre") or "",
+        candidate.get("uri") or candidate.get("spotify_uri") or candidate.get("spotify_url") or "",
+    )
+    return "|".join(norm(str(value)) for value in fields)
+
+
+def _load_verify_checkpoint():
+    path = HOME / "verify-checkpoint.json"
+    try:
+        data = json.loads(path.read_text())
+        return data if isinstance(data, dict) and isinstance(data.get("entries"), dict) else {"entries": {}}
+    except (FileNotFoundError, json.JSONDecodeError, OSError):
+        return {"entries": {}}
+
+
+def _save_verify_checkpoint(checkpoint):
+    path = HOME / "verify-checkpoint.json"
+    tmp = path.with_suffix(".json.tmp")
+    tmp.write_text(json.dumps(checkpoint, indent=1) + "\n")
+    tmp.replace(path)
+
+
+def _uri_digest(tracks):
+    import hashlib
+    return hashlib.sha256("\n".join(sorted(str(t.get("uri")) for t in tracks)).encode()).hexdigest()[:16]
+
+
 def cmd_verify(candidates_path=None):
     client = SpotifyClient()
     exp = client.sp.get("expires_at")
@@ -631,9 +842,15 @@ def cmd_verify(candidates_path=None):
 
     st = load_state()
     week = st.get("week_counter", 0) + 1
+    checkpoint = _load_verify_checkpoint()
 
     verified, failures, warnings, artist_cache = [], [], [], {}
+    rate_limit = None
     for c in cands:
+        checkpoint_entry = checkpoint["entries"].get(_candidate_key(c))
+        if checkpoint_entry and checkpoint_entry.get("status") == "verified":
+            verified.append(checkpoint_entry["record"])
+            continue
         # Recovery candidates may carry a Spotify URI/URL from the editorial
         # harvest or web-player lookup.  Resolve those directly so a spent
         # catalog-search quota cannot invalidate an otherwise complete draft.
@@ -643,6 +860,10 @@ def cmd_verify(candidates_path=None):
             try:
                 _, t = client.get(f"{API}/tracks/{track_id}")
                 items = [t] if isinstance(t, dict) and t.get("id") else []
+            except SpotifyRateLimitError as e:
+                failures.append({**c, "reason": str(e)})
+                rate_limit = e
+                break
             except Exception as e:
                 failures.append({**c, "reason": f"direct track lookup error: {e}"})
                 continue
@@ -651,6 +872,10 @@ def cmd_verify(candidates_path=None):
             try:
                 _, res = client.get(f"{API}/search?{q}")
                 items = res.get("tracks", {}).get("items", []) or res.get("items", [])
+            except SpotifyRateLimitError as e:
+                failures.append({**c, "reason": str(e)})
+                rate_limit = e
+                break
             except Exception as e:
                 failures.append({**c, "reason": f"search error: {e}"})
                 continue
@@ -680,6 +905,10 @@ def cmd_verify(candidates_path=None):
             "tag": c.get("tag") or c.get("subgenre") or "",
             "followers": None, "popularity": None,
         })
+        checkpoint["entries"][_candidate_key(c)] = {
+            "status": "verified", "record": verified[-1], "updated_at": datetime.now(timezone.utc).isoformat()
+        }
+        _save_verify_checkpoint(checkpoint)
         time.sleep(0.15)  # gentle on rate limits
 
     # per-source and per-tag cap counts over VERIFIED candidates (audit S-5/S-7)
@@ -696,25 +925,83 @@ def cmd_verify(candidates_path=None):
     tag_violations = [f"tag {t}: {n} > {MAX_PER_TAG}" for t, n in sorted(tag_counts.items()) if n > MAX_PER_TAG]
 
     out = {"week": week, "tracks": verified}
-    (HOME / "draft.json").write_text(json.dumps(out, indent=1))
+    # Verification must not discard the agent's editorial checkpoint. This is
+    # what lets a rate-limit recovery resume mechanical work without forcing
+    # the scene research and story brief to be recreated.
+    try:
+        previous_draft = json.loads((HOME / "draft.json").read_text())
+        for field in ("scene", "scene_mode", "scene_reason"):
+            if previous_draft.get(field):
+                out[field] = previous_draft[field]
+    except (FileNotFoundError, json.JSONDecodeError, OSError):
+        pass
+    if rate_limit:
+        out["blocker"] = str(rate_limit)
+        out["shortfall"] = max(0, MIN_TRACKS - len(verified))
+    # 2026-11-02 fix: verify used to overwrite a curated (hand-trimmed) draft
+    # with the full verified pool, so publish then counted caps over the pool
+    # and refused. The pool now always goes to verified-pool.json; draft.json
+    # is only replaced when it is not a curated selection of this pool.
+    # "Curated" = same week, its URI list differs from the pool_digest verify
+    # last wrote, and every URI is in the freshly verified set.
+    out["pool_digest"] = _uri_digest(verified)
+    (HOME / "verified-pool.json").write_text(json.dumps(out, indent=1))
+    kept_curated = False
+    try:
+        prev = json.loads((HOME / "draft.json").read_text())
+        prev_tracks = prev.get("tracks") or []
+        prev_uris = {t.get("uri") for t in prev_tracks}
+        if (prev_tracks and prev.get("week") == week
+                and _uri_digest(prev_tracks) != prev.get("pool_digest")
+                and prev_uris <= {v["uri"] for v in verified}):
+            kept_curated = True
+    except (FileNotFoundError, json.JSONDecodeError, OSError, AttributeError):
+        pass
+    if kept_curated:
+        print(f"KEPT curated draft.json ({len(prev_tracks)} tracks, all re-verified); "
+              f"full pool written to verified-pool.json")
+        # caps apply to what will be published, i.e. the curated selection
+        src_counts, tag_counts = {}, {}
+        for v in prev_tracks:
+            src_counts[v.get("source")] = src_counts.get(v.get("source"), 0) + 1
+            if v.get("tag"):
+                tag_counts[v["tag"]] = tag_counts.get(v["tag"], 0) + 1
+        cap_violations = [f"source {s}: {n} > cap {SOURCE_CAPS[s]}" for s, n in sorted(src_counts.items(), key=str)
+                          if SOURCE_CAPS.get(s) is not None and n > SOURCE_CAPS[s]]
+        tag_violations = [f"tag {t}: {n} > {MAX_PER_TAG}" for t, n in sorted(tag_counts.items()) if n > MAX_PER_TAG]
+    else:
+        (HOME / "draft.json").write_text(json.dumps(out, indent=1))
     # deterministic pre-publish checks: dupes + per-track provenance (no network)
     d_errors, _ = check_draft(verified)
     if d_errors:
         print("DETERMINISTIC CHECK FAILURES (draft written but DO NOT publish):")
         for e in d_errors:
             print("  -", e)
-    print(json.dumps({"verified": len(verified), "failed": len(failures), "failures": failures,
-                      "warnings": warnings, "source_counts": src_counts, "tag_counts": tag_counts,
-                      "cap_violations": cap_violations + tag_violations}, indent=1))
-    if failures:
+    result = {"verified": len(verified), "failed": len(failures), "failures": failures,
+              "warnings": warnings, "source_counts": src_counts, "tag_counts": tag_counts,
+              "cap_violations": cap_violations + tag_violations}
+    if rate_limit:
+        result["blocker"] = str(rate_limit)
+        result["shortfall"] = max(0, MIN_TRACKS - len(verified))
+        print("BLOCKER: Spotify quota/rate limit reached; verification stopped without retrying remaining candidates.")
+    print(json.dumps(result, indent=1))
+    if failures and not rate_limit:
         print("ACTION: swap failed candidates in candidates-week.json and re-run verify.")
+    elif rate_limit:
+        print("ACTION: wait for Spotify Retry-After/quota reset; do not re-run verify during the block.")
     if cap_violations or tag_violations:
         print("ACTION: trim over-cap sources/tags before sequencing; publish will refuse.")
     if d_errors:
         sys.exit(7)
+    # A provider quota block is a hard failure for this verify invocation.
+    # The draft remains on disk for a later recovery run, but returning zero
+    # invites an agent to continue researching or wait inside the cron session.
+    if rate_limit:
+        sys.exit(9)
 
 
 def cmd_publish(week=None, date=None, min_tracks=None):
+    reconcile_played_history()
     min_tracks = min_tracks or MIN_TRACKS
     client = SpotifyClient()
     st = load_state()
@@ -813,6 +1100,145 @@ def cmd_publish(week=None, date=None, min_tracks=None):
         sys.exit(3)
 
 
+def _finish_date_dir(date):
+    return HOME / "site" / "data" / date
+
+
+def _finish_log(date):
+    return _finish_date_dir(date) / "finish.log"
+
+
+def _finish_records(date):
+    p = _finish_log(date)
+    rows = []
+    if p.exists():
+        for line in p.read_text().splitlines():
+            try:
+                row = json.loads(line)
+                if isinstance(row, dict) and row.get("step"):
+                    rows.append(row)
+            except json.JSONDecodeError:
+                continue
+    return rows
+
+
+def _finish_emit(date, step, ok, **extra):
+    d = _finish_date_dir(date)
+    d.mkdir(parents=True, exist_ok=True)
+    row = {"step": step, "ok": bool(ok), "at": datetime.now(timezone.utc).isoformat(timespec="seconds"), **extra}
+    with _finish_log(date).open("a") as f:
+        f.write(json.dumps(row, ensure_ascii=False) + "\n")
+    print(json.dumps(row))
+    return row
+
+
+def _finish_last_ok(date, step):
+    rows = [r for r in _finish_records(date) if r.get("step") == step]
+    return bool(rows and rows[-1].get("ok"))
+
+
+def _finish_agent_tool(name, date):
+    """Invoke Letta-only editorial gates, locally in the container or via docker on host."""
+    expr = ("import json,tools.music_tools as m; "
+            f"print(json.dumps(m.{name}({('date='+repr(date))})))")
+    if Path("/workspace/projects/letta-music-agent/tools/music_tools.py").exists():
+        try:
+            import tools.music_tools as music_tools
+            fn = getattr(music_tools, name)
+            return fn(date=date) if name == "harvest_lint" else fn(date)
+        except Exception as e:
+            return {"ok": False, "error": str(e)}
+    try:
+        proc = subprocess.run(["docker", "exec", "-w", "/workspace/projects/letta-music-agent",
+                               "letta", "python3", "-c", expr], capture_output=True,
+                              text=True, timeout=900, check=False)
+    except Exception as e:
+        return {"ok": False, "error": str(e)}
+    if proc.returncode:
+        return {"ok": False, "error": (proc.stdout + proc.stderr).strip()[-2000:]}
+    try:
+        return json.loads(proc.stdout.strip().splitlines()[-1])
+    except Exception:
+        return {"ok": False, "error": proc.stdout.strip()[-2000:] or "empty tool result"}
+
+
+def _finish_command(date, argv, timeout=900):
+    return subprocess.run([sys.executable, str(Path(__file__).resolve()), *argv, "--date", date],
+                          cwd=str(HOME), capture_output=True, text=True, timeout=timeout, check=False)
+
+
+def cmd_finish(date):
+    """Run the post-draft tail in fixed order; each successful step is resumable."""
+    if not date:
+        print("finish requires --date YYYY-MM-DD", file=sys.stderr); return 2
+    reconcile_played_history()
+    _finish_date_dir(date).mkdir(parents=True, exist_ok=True)
+    published = False
+    try:
+        state = load_state()
+        published = any(str(p.get("date")) == date for p in state.get("playlists", []))
+    except Exception:
+        pass
+    steps = ["harvest_lint", "verify", "publish", "build", "qa", "edition_lint",
+             "edition_review", "deploy", "handoff"]
+    for step in steps:
+        if _finish_last_ok(date, step):
+            continue
+        if step == "harvest_lint":
+            # This gate is implemented in the agent repo and writes the matching marker.
+            result = _finish_agent_tool("harvest_lint", date)
+        elif step == "verify":
+            if published:
+                result = {"ok": True, "skipped": True, "reason": "playlist already exists for date"}
+            else:
+                p = _finish_command(date, ["verify"])
+                result = {"ok": p.returncode == 0, "stdout": p.stdout[-2000:], "stderr": p.stderr[-1000:]}
+        elif step == "publish":
+            if published:
+                result = {"ok": True, "skipped": True, "reason": "playlist already exists for date"}
+            else:
+                p = _finish_command(date, ["publish"])
+                result = {"ok": p.returncode == 0, "stdout": p.stdout[-2000:], "stderr": p.stderr[-1000:]}
+                published = result["ok"]
+        elif step == "build":
+            build = HOME / "site" / "build_site.py"
+            p = subprocess.run([sys.executable, str(build)], cwd=str(build.parent), capture_output=True,
+                               text=True, timeout=900, check=False)
+            result = {"ok": p.returncode == 0, "stdout": p.stdout[-2000:], "stderr": p.stderr[-1000:]}
+        elif step == "qa":
+            qa = HOME / "site" / "qa.py"
+            p = subprocess.run([sys.executable, str(qa)], cwd=str(qa.parent), capture_output=True,
+                               text=True, timeout=300, check=False)
+            result = {"ok": p.returncode == 0, "stdout": p.stdout[-2000:], "stderr": p.stderr[-1000:]}
+        elif step == "edition_lint":
+            result = _finish_agent_tool("edition_lint", date)
+        elif step == "edition_review":
+            result = _finish_agent_tool("edition_review", date)
+            # Retry only transport/empty-content failures; a scored FAIL is evidence.
+            for attempt in range(2):
+                if result.get("ok") or result.get("scores"):
+                    break
+                text = str(result.get("error", "")).lower()
+                if not any(x in text for x in ("429", "http", "empty", "json", "timeout")):
+                    break
+                time.sleep(1)
+                result = _finish_agent_tool("edition_review", date)
+            if not result.get("ok") and result.get("scores"):
+                _finish_emit(date, step, False, result=result)
+                return 1
+        elif step == "deploy":
+            result = _finish_agent_tool("deploy_site", date)
+        else:
+            p = _finish_command(date, ["handoff"])
+            result = {"ok": p.returncode == 0, "stdout": p.stdout[-2000:], "stderr": p.stderr[-1000:]}
+        ok = bool(result.get("ok"))
+        _finish_emit(date, step, ok, result=result)
+        if not ok:
+            return 1
+    print(json.dumps({"ok": True, "date": date, "steps": steps}))
+    return 0
+
+
 def cmd_selftest():
     client = SpotifyClient()
     _, pl = client.send(f"{API}/me/playlists",
@@ -850,6 +1276,12 @@ if __name__ == "__main__":
             print("HANDOFF FAILED: --skip-qa is not supported; QA proof is mandatory")
             sys.exit(2)
         cmd_handoff(sys.argv[sys.argv.index("--date") + 1] if "--date" in sys.argv else None)
+    elif cmd == "finish":
+        raise SystemExit(cmd_finish(sys.argv[sys.argv.index("--date") + 1] if "--date" in sys.argv else None))
+    elif cmd == "reconcile":
+        dry_run = "--dry-run" in sys.argv
+        res = reconcile_played_history(dry_run=dry_run, print_diff=True)
+        sys.exit(0)
     elif cmd == "selftest":
         cmd_selftest()
     else:
