@@ -35,3 +35,16 @@ Overture first (Orion — literally an overture), organ epic second (Gates of Ki
 - **Luís Vicente 4tet — "Little Dance"** ships via its Spotify album title "Anahata + Little Dance" (URI verified, not in played set).
 
 Final: 36 tracks (core-prog 12, jazz-fusion 8, fringe 8, scene 4, archive 2, wildcard 2), above the 34 floor. Playlist title: "Prog & Jazz Discovery — 2026-12-01 · Dark Jazz". Ordered URI list in draft-v3-final.json.
+
+## Repair addendum (2026-12-01, post-publish QA)
+
+Arthur's Stage 3 verify matched Spotify search results by title only — the partner search API he used exposes no artist names on track items — and four title collisions shipped in the published playlist. Arthur's live-page QA caught all four; Gregory repaired them through his artist-checked tooling:
+
+- Position 9, Sauf les drones "let's go / let's go": wrong URI (Jaden Bojsen) replaced with spotify:track:6w4RPhcEm6w9SKDy1pfGcS.
+- Position 11, Taubenfeld/Vicente/Williams/Formanek "The Village": wrong URI (WRABEL) replaced with spotify:track:3ZeWaw7Co2BM0CPyh7UtwG ("The Village (Dedicated to Abdullah Ibrahim)").
+- Position 30, Shylock "Le Cinquième": DROPPED — Gialorgues is not carried by Spotify; Gregory's artist-checked verify confirmed unresolvable. Archive lane ships 1 (Finch).
+- Position 35, Heith & Tarawangsawelas "Sangkakala Malaikat (Bandung Version)": wrong URI (unrelated Thai track) replaced with spotify:track:7rHEQjJYITsO5Xy1E10xV4.
+
+Final edition: 35 tracks (core-prog 12, jazz-fusion 8, fringe 8, scene 4, archive 1, wildcard 2), playlist 0WDLw07BWBbivZB8O9lqZm, state week_counter 14. A first redeploy briefly served the pre-repair build (deploy ran before the rebuild on gh-ai); Arthur's fresh-fetch check caught it and the corrected build was deployed and re-verified live by Arthur on 2026-12-01.
+
+Lesson recorded for the pipeline's verify stage: a URI is only verified when an artist-checked source confirms artist + title together. Title-only matching against an artist-blind API is not verification. tracks.json for this edition lives with the live state on gh-ai (produced by the publish step there).

@@ -2,7 +2,7 @@
  "week": 14,
  "scene": "Dark Jazz",
  "scene_mode": "microgenre",
- "scene_reason": "Wheel entry for week 14: the microgenre \u2014 Bohren-grade noir: slow horns, funereal tempos and film-noir air, from the founding trio (Bohren, The Kilimanjaro Darkjazz Ensemble, Dale Cooper Quartet) to the practitioners keeping it alive now (Enneads, The Lovecraft Sextet, The Dark Messiahs).",
+ "scene_reason": "Wheel entry for week 14: the microgenre — Bohren-grade noir: slow horns, funereal tempos and film-noir air, from the founding trio (Bohren, The Kilimanjaro Darkjazz Ensemble, Dale Cooper Quartet) to the practitioners keeping it alive now (Enneads, The Lovecraft Sextet, The Dark Messiahs).",
  "tracks": [
   {
    "artist": "Gates of Kiev",
@@ -96,7 +96,7 @@
    "artist": "Sauf les drones",
    "track": "let's go / let's go",
    "album": "Somamorphe",
-   "uri": "spotify:track:6Qr4ufjYXdEd0KNFd7sJxx",
+   "uri": "spotify:track:6w4RPhcEm6w9SKDy1pfGcS",
    "lane": "fringe",
    "source": "postrock",
    "tag": "chamber post-rock",
@@ -118,7 +118,7 @@
    "artist": "Ziv Taubenfeld, Luis Vicente, Jeff Williams & Michael Formanek",
    "track": "The Village",
    "album": "Song Of The Weeds",
-   "uri": "spotify:track:6epvwUINain4iSHCTWA0sj",
+   "uri": "spotify:track:3ZeWaw7Co2BM0CPyh7UtwG",
    "lane": "jazz-fusion",
    "source": "FJC",
    "tag": "free jazz quartet",
@@ -159,7 +159,7 @@
    "popularity": null
   },
   {
-   "artist": "Lu\u00eds Vicente 4tet",
+   "artist": "Luís Vicente 4tet",
    "track": "Anahata + Little Dance",
    "album": "Spirits Moving",
    "uri": "spotify:track:4HGcKzXZrcF6X0HQA75jyk",
@@ -204,8 +204,8 @@
   },
   {
    "artist": "Thy Catafalque",
-   "track": "B\u00facs\u00fa a piros mad\u00e1rt\u00f3l",
-   "album": "XIII: S\u00e1rga erd\u0151",
+   "track": "Búcsú a piros madártól",
+   "album": "XIII: Sárga erdő",
    "uri": "spotify:track:6mLJslKLNdFDn4IcH4khIt",
    "lane": "core-prog",
    "source": "ProgReport",
@@ -324,17 +324,6 @@
    "popularity": null
   },
   {
-   "artist": "Shylock",
-   "track": "Le Cinqui\u00e8me",
-   "album": "Gialorgues",
-   "uri": "spotify:track:7rFKoIQVmZ2LUgs1makR0F",
-   "lane": "archive",
-   "source": "DPRP",
-   "tag": "symphonic prog",
-   "followers": null,
-   "popularity": null
-  },
-  {
    "artist": "Cathedral",
    "track": "The Search",
    "album": "Stained Glass Stories",
@@ -382,7 +371,7 @@
    "artist": "Heith & Tarawangsawelas",
    "track": "Sangkakala Malaikat (Bandung Version)",
    "album": "Duori",
-   "uri": "spotify:track:62lEDiW4FgQiGroQgb3sKN",
+   "uri": "spotify:track:7rHEQjJYITsO5Xy1E10xV4",
    "lane": "fringe",
    "source": "postrock",
    "tag": "fourth-world experimental",
