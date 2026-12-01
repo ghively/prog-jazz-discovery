@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## What this repo is
 
-A Hermes Agent skill plus two Python scripts. There is no build system, package manager, test suite, or linter. Everything is stdlib Python 3 (`urllib`, `json`, `pathlib`).
+A Hermes Agent skill plus two Python scripts. There is no build system, package manager, or linter; there IS a test suite (`scripts/test_pipeline.py`, stdlib `unittest`). Everything is stdlib Python 3 (`urllib`, `json`, `pathlib`).
 
 - `SKILL.md` — the agent-facing procedure for the weekly playlist run. Its YAML frontmatter `version` must stay aligned with the `## Changelog` at the bottom and with README references. Regenerating SKILL.md from another source has previously wiped the `author` field; check it after edits.
 - `scripts/pipeline.py` — ALL Spotify API mechanics for the skill (scene / seeds / verify / publish / selftest).
@@ -31,6 +31,12 @@ Site:
 ```bash
 python3 site/build_site.py     # reads site/data/<date>/{edition,tracks}.json + site/data/artists.json -> site/out/
 python3 site/qa.py             # exit 0 = safe to deploy; run after every build
+```
+
+Tests (runs anywhere — fixtures are self-contained, no live state or API):
+
+```bash
+python3 scripts/test_pipeline.py   # unittest suite for pipeline mechanics, handoff, preferences, and the QA gate
 ```
 
 `site/data/` and `site/out/` are not in the repo. To exercise the generator locally, copy an example into place, e.g. `site/examples/edition-2026-08-31/` to `site/data/2026-08-31/` and `site/examples/artists.json` to `site/data/artists.json`. The directory name under `site/data/` becomes the URL path and must equal `edition.json`'s `date`.
