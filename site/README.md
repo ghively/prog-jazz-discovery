@@ -1,7 +1,11 @@
-# Static Site Builder (Frozen Example)
+# Static Site Builder
 
-This directory contains a frozen snapshot of the Now Spinning static site builder as of late August 2026. 
+The *Now Spinning* static-site generator: `build_site.py` renders one
+vinyl-aesthetic page per published edition plus a front page and an Explore
+index, and `qa.py` is its QA gate (exit 0 = safe to deploy).
 
-> **Notice:** The maintained version of this site builder has moved.
-> It is now developed and maintained in the [ghively/letta-music-agent](https://github.com/ghively/letta-music-agent) repository.
-> The code in this directory is kept only as a public reference example and is no longer updated.
+This directory is maintained in this repository as part of the Prog & Jazz
+Discovery pipeline rebuild. `examples/` holds real edition data
+(`edition.json` + `tracks.json` per date) so the generator can be exercised
+without the live workspace. The published site is
+[music.hively.dev](https://music.hively.dev).
