@@ -57,6 +57,15 @@ def year(rd): return (rd or "")[:4]
 def shelf_for(tag):
     return SHELF_OF.get((tag or "").strip().lower(), "fringe")
 
+LANE_ACCENTS = {
+    "core-prog": "#c8442e",
+    "jazz-fusion": "#1d6f8a",
+    "fringe": "#5b4a86",
+    "archive": "#b39b52",
+    "wildcard": "#3f7d4d",
+    "scene": "#ff5c8a",
+}
+
 CSS = """
 :root{
   --wall:#191009; --wall2:#221609;
@@ -219,6 +228,34 @@ a{color:var(--neon2); text-decoration:none}
   border-top:2px dashed rgba(90,77,58,.5); border-bottom:2px dashed rgba(90,77,58,.5);
 }
 .receipt-paper .r-head{text-align:center; letter-spacing:.28em; font-size:.68rem; color:#6b5b40; margin-bottom:.8rem}
+
+/* ============ FANCY v3: poster header, fanned sleeves, lane colours ============ */
+.platter{display:block; margin:0 auto .6rem; width:96px; height:96px}
+.disc-spin{width:96px; height:96px}
+.edhead{
+  border:3px solid var(--aged); outline:2px solid rgba(200,68,46,.8); outline-offset:5px;
+  background:radial-gradient(ellipse 90% 120% at 50% 0%, #3a1f10, #241708 75%);
+  padding:1.6rem 1.2rem 1.4rem; box-shadow:0 14px 30px rgba(0,0,0,.55);
+}
+.edhead h2{font-size:clamp(1.9rem,6vw,3.2rem)}
+.crate{border-top:5px solid var(--lane-accent, #b39b52)}
+.divider{border-top:4px solid var(--lane-accent, #b39b52); font-size:1.05rem; letter-spacing:.06em}
+.talker{border-left:5px solid var(--lane-accent, #b39b52)}
+.talker::before{
+  content:"STAFF NOTES"; display:block; font-family:'Courier Prime',monospace;
+  font-size:.6rem; letter-spacing:.3em; color:var(--sticker-red); margin-bottom:.25rem;
+}
+.crate .sleeve:nth-of-type(odd){transform:rotate(-1.1deg)}
+.crate .sleeve:nth-of-type(even){transform:rotate(1deg)}
+.crate .sleeve:hover{transform:rotate(0) translateY(-5px)}
+.crate .sleeve{border:3px solid #0d0a06; box-shadow:0 7px 16px rgba(0,0,0,.6)}
+.burst{width:88px; height:88px; font-size:.62rem; animation:burstspin 26s linear infinite}
+@keyframes burstspin{to{transform:rotate(360deg)}}
+.sticker-dur::before{
+  content:""; position:absolute; top:3px; left:50%; transform:translateX(-50%);
+  width:5px; height:5px; border-radius:50%; background:var(--wall2);
+  box-shadow:inset 0 1px 1px rgba(0,0,0,.7);
+}
 .receipt-paper .r-foot{text-align:center; letter-spacing:.2em; font-size:.66rem; color:#6b5b40; margin-top:.9rem}
 .crate{
   background:linear-gradient(180deg,#120b05,#0d0703);
@@ -945,7 +982,7 @@ def build_edition(e, artists):
         if nk and notes.get(nk):
             talker = f'<div class="talker">{esc(notes[nk])}</div>'
         sleeves = "".join(sleeve_html(t, ed, t["tag"], key == "wildcard") for t in items)
-        parts.append(f'''<section class="shelf-section" id="crate-{esc(key)}">
+        parts.append(f'''<section class="shelf-section" id="crate-{esc(key)}" style="--lane-accent:{LANE_ACCENTS.get(key, '#b39b52')}">
   <div class="shelf-head">
     <div class="divider">{esc(label)}<span class="count">{len(items)} TRACKS</span></div>
     <div class="bin-sub">{esc(subs)}</div>
