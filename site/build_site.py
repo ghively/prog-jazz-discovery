@@ -57,6 +57,15 @@ def year(rd): return (rd or "")[:4]
 def shelf_for(tag):
     return SHELF_OF.get((tag or "").strip().lower(), "fringe")
 
+LANE_ACCENTS = {
+    "core-prog": "#c8442e",
+    "jazz-fusion": "#1d6f8a",
+    "fringe": "#5b4a86",
+    "archive": "#b39b52",
+    "wildcard": "#3f7d4d",
+    "scene": "#ff5c8a",
+}
+
 CSS = """
 :root{
   --wall:#191009; --wall2:#221609;
@@ -154,6 +163,100 @@ a{color:var(--neon2); text-decoration:none}
   letter-spacing:.3em; color:var(--ink-soft); margin-top:.2rem;
 }
 .shelf-sub{color:var(--text-dim); font-size:.85rem; font-style:italic; padding-bottom:.5rem}
+.bin-sub{color:var(--text-dim); font-size:.8rem; font-style:italic; padding-bottom:.5rem; letter-spacing:.02em}
+/* shelf talker: the little handwritten card taped to the bin */
+.talker{
+  position:relative; max-width:34rem; margin:.2rem 0 1rem;
+  background:linear-gradient(180deg,#f4ecd7,#eadfc6); color:#3b2f1e;
+  font-family:'Caveat',cursive; font-size:1.28rem; font-weight:500; line-height:1.32;
+  padding:.85rem 1.1rem .7rem; border-radius:3px; transform:rotate(-.5deg);
+  box-shadow:0 4px 10px rgba(0,0,0,.45);
+}
+.talker::before{
+  content:""; position:absolute; top:-9px; left:50%; transform:translateX(-50%) rotate(1.5deg);
+  width:92px; height:20px; background:rgba(240,230,200,.5);
+  border-left:1px dashed rgba(90,77,58,.35); border-right:1px dashed rgba(90,77,58,.35);
+  box-shadow:0 1px 3px rgba(0,0,0,.25);
+}
+.listen-btn{
+  display:inline-block; margin-left:.5rem; padding:.34rem .8rem;
+  background:var(--sticker-red,#c8442e); color:#fff; border-radius:999px;
+  font-family:'Courier Prime',monospace; font-size:.78rem; font-weight:700; letter-spacing:.06em;
+  text-decoration:none; box-shadow:0 3px 8px rgba(0,0,0,.5); transform:rotate(-1deg);
+}
+.listen-btn:hover{transform:rotate(0) scale(1.04); color:#fff}
+
+/* ============ FANCY: turntable, marquee, sheen, receipt ============ */
+.platter{display:inline-block; vertical-align:middle; margin-right:.9rem; width:52px; height:52px}
+.disc-spin{
+  width:52px; height:52px; border-radius:50%;
+  background:
+    radial-gradient(circle, #c8442e 0 26%, #a33324 27%, transparent 28%),
+    repeating-radial-gradient(circle, #141414 0 2px, #202020 2px 4px);
+  box-shadow:0 4px 10px rgba(0,0,0,.6), inset 0 0 0 2px #000;
+  animation:spin 5.5s linear infinite;
+}
+@keyframes spin{to{transform:rotate(360deg)}}
+.bulbs{
+  height:14px; margin:1.1rem auto 0; max-width:44rem;
+  background-image:radial-gradient(circle, #ffd9a0 0 3px, rgba(255,217,160,.25) 5px, transparent 7px);
+  background-size:28px 14px; background-repeat:repeat-x; background-position:center;
+  animation:twinkle 2.6s ease-in-out infinite alternate;
+}
+@keyframes twinkle{from{opacity:.55} to{opacity:1}}
+.sleeve::after{
+  content:""; position:absolute; inset:0; z-index:1; pointer-events:none;
+  background:linear-gradient(115deg, transparent 30%, rgba(255,255,255,.20) 48%, rgba(255,255,255,.03) 55%, transparent 70%);
+  transform:translateX(-120%); transition:transform .7s ease;
+}
+.sleeve:hover::after{transform:translateX(120%)}
+.sleeve .spine{position:relative; z-index:2}
+.divider::before{
+  content:""; position:absolute; top:.42rem; left:50%; transform:translateX(-50%);
+  width:9px; height:9px; border-radius:50%;
+  background:radial-gradient(circle at 35% 35%, #fff8, #0003 70%), var(--wall2);
+  box-shadow:inset 0 1px 2px rgba(0,0,0,.6);
+}
+.shelf-section:nth-of-type(even) .talker{transform:rotate(.7deg)}
+.shelf-section:nth-of-type(odd) .divider{transform:rotate(.5deg)}
+.spotlight .name{text-shadow:3px 3px 0 rgba(200,68,46,.75), 6px 6px 0 rgba(29,111,138,.55), 2px 3px 0 rgba(0,0,0,.55)}
+.receipt{margin:3.6rem auto 0; max-width:30rem; transform:rotate(-.4deg)}
+.receipt-paper{
+  background:linear-gradient(180deg,#f7f1de,#efe6cd); color:#33302a;
+  font-family:'Courier Prime',monospace; font-size:.86rem; line-height:1.6;
+  padding:1.4rem 1.5rem 1.2rem; box-shadow:0 10px 24px rgba(0,0,0,.5);
+  border-top:2px dashed rgba(90,77,58,.5); border-bottom:2px dashed rgba(90,77,58,.5);
+}
+.receipt-paper .r-head{text-align:center; letter-spacing:.28em; font-size:.68rem; color:#6b5b40; margin-bottom:.8rem}
+
+/* ============ FANCY v3: poster header, fanned sleeves, lane colours ============ */
+.platter{display:block; margin:0 auto .6rem; width:96px; height:96px}
+.disc-spin{width:96px; height:96px}
+.edhead{
+  border:3px solid var(--aged); outline:2px solid rgba(200,68,46,.8); outline-offset:5px;
+  background:radial-gradient(ellipse 90% 120% at 50% 0%, #3a1f10, #241708 75%);
+  padding:1.6rem 1.2rem 1.4rem; box-shadow:0 14px 30px rgba(0,0,0,.55);
+}
+.edhead h2{font-size:clamp(1.9rem,6vw,3.2rem)}
+.crate{border-top:5px solid var(--lane-accent, #b39b52)}
+.divider{border-top:4px solid var(--lane-accent, #b39b52); font-size:1.05rem; letter-spacing:.06em}
+.talker{border-left:5px solid var(--lane-accent, #b39b52)}
+.talker::before{
+  content:"STAFF NOTES"; display:block; font-family:'Courier Prime',monospace;
+  font-size:.6rem; letter-spacing:.3em; color:var(--sticker-red); margin-bottom:.25rem;
+}
+.crate .sleeve:nth-of-type(odd){transform:rotate(-1.1deg)}
+.crate .sleeve:nth-of-type(even){transform:rotate(1deg)}
+.crate .sleeve:hover{transform:rotate(0) translateY(-5px)}
+.crate .sleeve{border:3px solid #0d0a06; box-shadow:0 7px 16px rgba(0,0,0,.6)}
+.burst{width:88px; height:88px; font-size:.62rem; animation:burstspin 26s linear infinite}
+@keyframes burstspin{to{transform:rotate(360deg)}}
+.sticker-dur::before{
+  content:""; position:absolute; top:3px; left:50%; transform:translateX(-50%);
+  width:5px; height:5px; border-radius:50%; background:var(--wall2);
+  box-shadow:inset 0 1px 1px rgba(0,0,0,.7);
+}
+.receipt-paper .r-foot{text-align:center; letter-spacing:.2em; font-size:.66rem; color:#6b5b40; margin-top:.9rem}
 .crate{
   background:linear-gradient(180deg,#120b05,#0d0703);
   border:2px solid var(--wood); border-radius:3px;
@@ -205,10 +308,11 @@ a{color:var(--neon2); text-decoration:none}
 .sleeve:hover .tag{transform:rotate(2deg) scale(1.08)}
 .sleeve.vintage .tag{background:var(--sticker-tan); color:#f6ecd6}
 .sleeve .hype{
-  position:absolute; bottom:2.35rem; left:-6px; transform:rotate(-7deg);
-  background:var(--sticker); color:var(--ink);
+  position:absolute; top:10px; left:-7px; transform:rotate(-6deg); z-index:2;
+  background:#f3ead2; color:var(--ink);
+  border:1px dashed rgba(90,77,58,.55); border-radius:2px;
   font-family:'Courier Prime',monospace; font-weight:700; font-size:.66rem;
-  padding:.14rem .42rem; box-shadow:0 2px 4px rgba(0,0,0,.4);
+  padding:.16rem .44rem; box-shadow:0 2px 4px rgba(0,0,0,.4);
 }
 .sleeve.vintage .hype{background:var(--aged); color:#5a4d3a}
 .sleeve .hand-note{
@@ -718,7 +822,8 @@ def page(title, body, desc="", nav_active="", pre_nav=""):
 <div class="wrap">
 <header class="masthead">
   <div class="monday-note hand" style="color:#59e6b3; font-size:1.05rem; transform:rotate(-4deg); text-shadow:0 0 8px rgba(89,230,179,.7)">♪ new edition every monday ♪</div>
-  <div class="tube">NOW SPINNING</div>
+  <div class="tube"><span class="platter"><span class="disc-spin" style="display:block"></span></span>NOW SPINNING</div>
+  <div class="bulbs"></div>
   <div class="under"><span>{TAGLINE.upper()}</span><span class="dot">●</span><span>EST. 2026</span></div>
 </header>
 {pre_nav}
@@ -816,17 +921,23 @@ def build_edition(e, artists):
   <div class="trees">{"".join(trees)}</div>
   <p class="outro">{esc(deep.get("outro", ""))}</p>
 </section>'''
-    shelf_map = {}
-    for tr in tracks:
-        shelf_map.setdefault(shelf_for(tr["tag"]), []).append(tr)
-    order = {"prog-metal": 0, "prog-rock": 1, "post-psych": 2, "jazz-fusion": 3, "jazz": 4, "zeuhl-cant": 5, "fringe": 6}
+    # Crates are the edition's lanes, in playlist order — the bins you flip
+    # through. (The fine-tag shelf taxonomy still drives the Explore page.)
+    LANE_CRATES = [
+        ("core-prog", "Core Prog"),
+        ("jazz-fusion", "Jazz & Fusion"),
+        ("fringe", "The Fringes"),
+        ("archive", "The Archive Bin"),
+        ("wildcard", "Wildcards"),
+    ]
+    NOTE_FOR_LANE = {"core-prog": "prog-metal", "jazz-fusion": "free jazz", "fringe": "fringe"}
     parts = [f'''<div class="edhead">
   <img class="cover" src="{esc(cover)}" alt="playlist cover mosaic">
   <div>
     <div class="kick" style="font-family:'Courier Prime',monospace;font-size:.66rem;letter-spacing:.3em;color:var(--neon2)">EDITION {ed["week"]} · {esc(date)} · {n} TRACKS</div>
     <h2>{esc(title_bit)}</h2>
     <p class="sub">The full log for this week — every entry annotated and sourced.
-    <a href="{esc(ed['playlist_url'])}" style="white-space:nowrap">▶ play the whole edition on Spotify</a></p>
+    <a class="listen-btn" href="{esc(ed['playlist_url'])}">▶ LISTENING POST — play the whole edition</a></p>
     <span class="ednote">{esc(ed["editor_note"].split(". ")[0])}. — ed.</span>
   </div>
 </div>''']
@@ -837,29 +948,58 @@ def build_edition(e, artists):
         sc = [t for t in tracks if t.get("lane") == "scene"]
         spotlight_uris = {t["uri"] for t in sc}
         sleeves = "".join(sleeve_html(t, ed, t["tag"], False) for t in sc)
+        scene_talker = ""
+        for k, v in (ed.get("shelf_notes") or {}).items():
+            if k.strip().lower() == (ed.get("scene") or "").strip().lower() and v:
+                scene_talker = f'<div class="talker" style="margin-top:1rem">{esc(v)}</div>'
+                break
         parts.append(f'''<section class="spotlight" id="spotlight">
   <h2>★ SPOTLIGHT · FEATURED SCENE ★</h2>
   <div class="name">{esc(ed["scene"])}</div>
   <p class="note">Each edition tips the hat to one scene — a geography, a family tree, a moment. This week: {esc(ed["scene"])}.</p>
+  {scene_talker}
   <div class="crate" style="margin-top:1.1rem"><div class="sleeves">{sleeves}</div></div>
 </section>''')
         for tr in sc:
             modals.append(modal_html(tr, ed, tr["tag"], i, False, date, artists.get(artist_name(tr)))); i += 1
     parts.append(deep_block)  # deep dive AFTER the spotlight
-    for key in sorted(shelf_map, key=lambda k: order.get(k, 9)):
-        items = [t for t in shelf_map[key] if t["uri"] not in spotlight_uris]
-        label = SHELF_LABEL[key]
+    notes = ed.get("shelf_notes") or {}
+    lane_map = {}
+    for tr in tracks:
+        if tr["uri"] in spotlight_uris:
+            continue
+        lane_map.setdefault(tr.get("lane") or "fringe", []).append(tr)
+    labels = dict(LANE_CRATES)
+    crate_order = [k for k, _ in LANE_CRATES] + [k for k in lane_map if k not in labels]
+    for key in crate_order:
+        items = lane_map.get(key) or []
+        if not items:
+            continue
+        label = labels.get(key, key.replace("-", " ").title())
         subs = " · ".join(sorted({t["tag"] for t in items}))
-        sleeves = "".join(sleeve_html(t, ed, t["tag"], t.get("lane") == "wildcard") for t in items)
-        parts.append(f'''<section class="shelf-section" id="shelf-{esc(key)}">
+        talker = ""
+        nk = NOTE_FOR_LANE.get(key)
+        if nk and notes.get(nk):
+            talker = f'<div class="talker">{esc(notes[nk])}</div>'
+        sleeves = "".join(sleeve_html(t, ed, t["tag"], key == "wildcard") for t in items)
+        parts.append(f'''<section class="shelf-section" id="crate-{esc(key)}" style="--lane-accent:{LANE_ACCENTS.get(key, '#b39b52')}">
   <div class="shelf-head">
     <div class="divider">{esc(label)}<span class="count">{len(items)} TRACKS</span></div>
     <div class="bin-sub">{esc(subs)}</div>
   </div>
+  {talker}
   <div class="crate"><div class="sleeves">{sleeves}</div></div>
 </section>''')
         for tr in items:
-            modals.append(modal_html(tr, ed, tr["tag"], i, tr.get("lane") == "wildcard", date, artists.get(artist_name(tr)))); i += 1
+            modals.append(modal_html(tr, ed, tr["tag"], i, key == "wildcard", date, artists.get(artist_name(tr)))); i += 1
+    if ed.get("signoff"):
+        parts.append(f'''<section class="receipt">
+  <div class="receipt-paper">
+    <div class="r-head">★ NOW SPINNING · EDITION {esc(ed["week"])} ★</div>
+    {esc(ed["signoff"])}
+    <div class="r-foot">— ED. · THANK YOU FOR DIGGING · NO ALGORITHMS, EVER</div>
+  </div>
+</section>''')
     parts.append("".join(modals))
     return page(f'{title_bit} — {SITE_NAME}', "\n".join(parts),
                 desc=f'Liner notes for the {date} edition: {n} tracks, every source linked.', nav_active="log")
